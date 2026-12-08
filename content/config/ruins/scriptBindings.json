@@ -1,6 +1,6 @@
 {
 	"rn_evasion" : {
-		"implements" : "combatEvent",
+		"implements" : "battleEvent",
 		"script" : "combat/ruinsEvasion.lua",
 		"patches" : [],
 		"schema" : {
@@ -45,7 +45,7 @@
 		}
 	},
 	"rn_combat_wallCrasher" : {
-		"implements" : "combatEvent",
+		"implements" : "battleEvent",
 		"script" : "combat/wallCrasher.lua",
 		"patches" : [],
 		"schema" : {
@@ -56,7 +56,7 @@
 		"description" : "{Wall Crasher}\nDuring a siege, casts Expert Earthquake at the beginning and Basic Earthquake after attacking."
 	},
 	"rn_selfBuffBeforeAttack" : {
-		"implements" : "combatEvent",
+		"implements" : "battleEvent",
 		"script" : "combat/selfBuffBeforeAttack.lua",
 		"patches" : [],
 		"schema" : {

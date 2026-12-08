@@ -2,13 +2,13 @@
 	"name" : "Ruins",
 	"author" : "Fiorin, Stefan Ciobanu",
 	"contact" : "https://fior.in http://heroescommunity.com/viewthread.php3?TID=44951",
-	"version" : "2.0.36",
+	"version" : "2.0.37",
 	"modType" : "Town",
 	"conflicts" : [
 		"ruins-town-var"
 	],
 	"compatibility" : {
-		"min" : "1.7.0"
+		"min" : "1.8.0"
 	},
 	"german" : {
 		"name" : "Ruinen",
@@ -42,6 +42,9 @@
 		]
 	},
 	"changelog" : {
+		"2.0.37" : [
+			"Migrate scripts and bonuses to VCMI 1.8 Battle Events API."
+		],
 		"2.0.36" : [
 			"Updated to VCMI 1.8 format"
 		],

@@ -44,7 +44,7 @@
 				"icon" : "icons/e_fearl.png"
 			},
 			"frenzy" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "rn_selfBuffBeforeAttack",
 				"val" : 70,
 				"addInfo" : {
