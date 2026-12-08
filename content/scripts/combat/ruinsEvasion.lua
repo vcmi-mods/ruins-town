@@ -3,7 +3,7 @@
 --- evadeMelee: melee reduction magnitude, required and validated between 0 and 100 (inclusive)
 --- evadeRanged: ranged reduction magnitude, required and validated between 0 and 100 (inclusive)
 
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, { __index = Base })
 Script.__index = Script
 
@@ -32,7 +32,7 @@ function Script:onBeforeAttacked(server, battle, unit, other, payload)
 	if not self.val or self.val <= 0 then return end
 	local chance = self.val
 
-	if chance < 100 and not server:rollCombatAbility(battle, unit, chance) then return end
+	if chance < 100 and not server:rollAbility(battle, unit, chance) then return end
 
 	server:addUnitBonus(battle, unit, {
 		type = "GENERAL_DAMAGE_REDUCTION",
