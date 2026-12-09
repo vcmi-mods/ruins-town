@@ -1,0 +1,81 @@
+{
+  "rn_creature_lvl6_up": {
+    "name": {
+      "singular": "Feral Wendigo",
+      "plural": "Feral Wendigos"
+    },
+    "level": 6,
+    "special": false,
+    "faction": "ruins",
+    "cost": {
+      "wood": 0,
+      "mercury": 0,
+      "ore": 0,
+      "sulfur": 0,
+      "crystal": 0,
+      "gems": 0,
+      "gold": 900
+    },
+    "fightValue": 1560,
+    "aiValue": 2500,
+    "growth": 2,
+    "attack": 19,
+    "defense": 12,
+    "hitPoints": 90,
+    "shots": 0,
+    "speed": 10,
+    "damage": {
+      "min": 15,
+      "max": 25
+    },
+    "horde": 2,
+    "spellPoints": 0,
+    "advMapAmount": {
+      "max": 9,
+      "min": 4
+    },
+    "doubleWide": false,
+    "abilities": {
+      "fearless": {
+        "type": "FEARFUL",
+        "valueType": "AT_MOST",
+        "val": 0,
+        "description": "{Fearless}\nImmune to Fear.",
+        "icon": "icons/e_fearl.png"
+      },
+      "frenzy": {
+        "type": "BATTLE_EVENT_TRIGGER",
+        "subtype": "ruins-town:rn_selfBuffBeforeAttack",
+        "val": 70,
+        "addInfo": {
+          "spell": "frenzy",
+          "onCounter": true
+        }
+      },
+      "enemyDefenceReduction": {
+        "type": "ENEMY_DEFENCE_REDUCTION",
+        "val": 20
+      }
+    },
+    "hasDoubleWeek": false,
+    "graphics": {
+      "animation": "ruins/creatures/battle/lvl6_up.def",
+      "map": "ruins/creatures/adventure/lvl6_up.def",
+      "iconSmall": "ruins/creatures/icon/lvl6_up.png",
+      "iconLarge": "ruins/creatures/portrait/lvl6_up.png",
+      "timeBetweenFidgets": 1.0,
+      "animationTime": {
+        "walk": 1.2,
+        "idle": 10.0,
+        "attack": 1.5
+      }
+    },
+    "sound": {
+      "attack": "ADVLATTK.wav",
+      "defend": "DHDMDFND.wav",
+      "killed": "DHDMKILL.wav",
+      "move": "DHDMMOVE.wav",
+      "wince": "DHDMWNCE.wav"
+    }
+  }
+}

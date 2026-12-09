@@ -1,0 +1,595 @@
+{
+  "ruins_092": {
+    "town": {
+      "buildingsIcons": "ruins092/townhall.def",
+      "buildings": {
+        "mageGuild1": {
+          "cost": {
+            "gold": 2000,
+            "ore": 5,
+            "wood": 5
+          },
+          "description": "Mage Guild will allow a visiting hero to learn the spells kept within.",
+          "name": "Mage Guild Level 1",
+          "requires": [
+            "allOf",
+            [
+              "fort"
+            ]
+          ]
+        },
+        "mageGuild2": {
+          "cost": {
+            "gold": 1000,
+            "ore": 5,
+            "wood": 5,
+            "crystal": 4,
+            "sulfur": 4,
+            "mercury": 4,
+            "gems": 4
+          },
+          "description": "Mage Guild will allow a visiting hero to learn the spells kept within.",
+          "name": "Mage Guild Level 2",
+          "upgrades": "mageGuild1"
+        },
+        "mageGuild3": {
+          "cost": {
+            "gold": 1000,
+            "ore": 5,
+            "wood": 5,
+            "crystal": 6,
+            "sulfur": 6,
+            "mercury": 6,
+            "gems": 6
+          },
+          "description": "Mage Guild will allow a visiting hero to learn the spells kept within.",
+          "name": "Mage Guild Level 3",
+          "upgrades": "mageGuild2"
+        },
+        "mageGuild4": {
+          "cost": {
+            "gold": 1000,
+            "ore": 5,
+            "wood": 5,
+            "crystal": 8,
+            "sulfur": 8,
+            "mercury": 8,
+            "gems": 8
+          },
+          "description": "Mage Guild will allow a visiting hero to learn the spells kept within.",
+          "name": "Mage Guild Level 4",
+          "upgrades": "mageGuild3"
+        },
+        "mageGuild5": null,
+        "tavern": {
+          "cost": {
+            "gold": 500,
+            "wood": 5
+          },
+          "description": "The Tavern allow recruiting heroes.",
+          "name": "Tavern"
+        },
+        "shipyard": {
+          "cost": {
+            "gold": 2000,
+            "ore": 5,
+            "wood": 5,
+            "crystal": 0,
+            "sulfur": 0,
+            "mercury": 0,
+            "gems": 0
+          },
+          "description": "Ship Wreckage allow restore a boat near the ruins.",
+          "name": "Wreckage"
+        },
+        "fort": {
+          "cost": {
+            "gold": 5000,
+            "ore": 20,
+            "wood": 20
+          },
+          "description": "The Fort provides your ruins with defensive walls.",
+          "name": "Fort"
+        },
+        "citadel": {
+          "cost": {
+            "gold": 2500,
+            "ore": 5
+          },
+          "description": "Including a 50% increase to base creature growth, the Citadel adds a keep, and other terrain obstacles, to a ruins's defenses.",
+          "name": "Citadel",
+          "upgrades": "fort"
+        },
+        "castle": {
+          "cost": {
+            "gold": 5000,
+            "ore": 15,
+            "wood": 5
+          },
+          "description": "The Castle adds two arrow towers, fortifies your ruin's defenses, and doubles base creature growth.",
+          "name": "Castle",
+          "upgrades": "citadel"
+        },
+        "villageHall": {
+          "description": "The Village Hall allows you to purchase town structures and earns your kingdom 500 gold per day.",
+          "mode": "auto",
+          "name": "Village Hall",
+          "produce": {
+            "gold": 500
+          }
+        },
+        "townHall": {
+          "cost": {
+            "gold": 2500
+          },
+          "description": "The Town Hall allows you to purchase town structures and earns your kingdom 1000 gold per day.",
+          "name": "Town Hall",
+          "requires": [
+            "tavern"
+          ],
+          "upgrades": "villageHall",
+          "produce": {
+            "gold": 1000
+          }
+        },
+        "cityHall": {
+          "cost": {
+            "gold": 5000
+          },
+          "description": "The City Hall allows you to purchase town structures and earns your kingdom 2000 gold per day.",
+          "name": "City Hall",
+          "requires": [
+            "allOf",
+            [
+              "mageGuild1"
+            ],
+            [
+              "blacksmith"
+            ],
+            [
+              "marketplace"
+            ]
+          ],
+          "upgrades": "townHall",
+          "produce": {
+            "gold": 2000
+          }
+        },
+        "capitol": {
+          "cost": {
+            "gold": 10000
+          },
+          "description": "The Capitol earns your kingdom 4000 gold per day.",
+          "name": "Capitol",
+          "requires": [
+            "castle"
+          ],
+          "upgrades": "cityHall",
+          "produce": {
+            "gold": 4000
+          }
+        },
+        "marketplace": {
+          "cost": {
+            "gold": 500,
+            "wood": 5
+          },
+          "description": "Merchant Cart, you can buy and sell resources.",
+          "name": "Merchant Cart"
+        },
+        "resourceSilo": {
+          "cost": {
+            "gold": 5000,
+            "wood": 5
+          },
+          "description": "The Barrel Silo provides you with an additional +1 wood and +1 ore each day.",
+          "name": "Barrel Silo",
+          "requires": [
+            "allOf",
+            [
+              "fort"
+            ],
+            [
+              "marketplace"
+            ]
+          ],
+          "produce": {
+            "wood": 1,
+            "ore": 1
+          }
+        },
+        "blacksmith": {
+          "cost": {
+            "gold": 1000,
+            "wood": 5
+          },
+          "description": "The Blacksmith provides your armies with First Aid Tents.",
+          "name": "Blacksmith",
+          "requires": [
+            "allOf",
+            [
+              "tavern"
+            ]
+          ],
+          "warMachine": "firstAidTent"
+        },
+        "face": {
+          "cost": {
+            "gold": 500,
+            "ore": 5
+          },
+          "description": "The Face sculpture grants a visiting hero +1 Knowledge once per hero.",
+          "name": "Face",
+          "requires": [
+            "allOf",
+            [
+              "fort"
+            ]
+          ],
+          "id": 17,
+          "configuration": {
+            "visitMode": "hero",
+            "rewards": [
+              {
+                "message": "The ancient sculpture grants you new knowledge.",
+                "primary": {
+                  "knowledge": 1
+                }
+              }
+            ]
+          }
+        },
+        "horde1": {
+          "cost": {
+            "gold": 1000
+          },
+          "description": "The Pygmy Neighborhood increases Pygmies production by 6 per week.",
+          "name": "Pygmy Neighborhood",
+          "requires": [
+            "allOf",
+            [
+              "dwellingUpLvl1"
+            ]
+          ],
+          "upgrades": "dwellingUpLvl1",
+          "mode": "normal"
+        },
+        "horde1Upgr": {
+          "cost": {},
+          "description": "The Pygmy Community increases Pygmies production by 6 per week.",
+          "name": "Pygmy Community",
+          "requires": [
+            "allOf",
+            [
+              "horde1"
+            ]
+          ],
+          "upgrades": "horde1",
+          "mode": "auto"
+        },
+        "ship": {
+          "upgrades": "shipyard",
+          "requires": [
+            "allOf",
+            [
+              "shipyard"
+            ]
+          ]
+        },
+        "vault": {
+          "cost": {
+            "gold": 2000,
+            "ore": 5,
+            "wood": 5,
+            "gems": 5
+          },
+          "description": "The Vault yields 250 gold per day.",
+          "name": "Vault",
+          "requires": [
+            "allOf",
+            [
+              "citadel"
+            ]
+          ],
+          "id": 21,
+          "produce": {
+            "gold": 250
+          }
+        },
+        "horde2": {
+          "cost": {
+            "gold": 1500
+          },
+          "description": "The Spider Ruins increases Ancient Spider production by 2 per week.",
+          "name": "Spider Ruins",
+          "requires": [
+            "allOf",
+            [
+              "dwellingUpLvl5"
+            ]
+          ],
+          "upgrades": "dwellingUpLvl5",
+          "mode": "normal"
+        },
+        "horde2Upgr": {
+          "cost": {},
+          "description": "The Spider Domain increases Ancient Spider production by 2 per week.",
+          "name": "Spider Domain",
+          "requires": [
+            "allOf",
+            [
+              "horde2"
+            ]
+          ],
+          "upgrades": "horde2",
+          "mode": "auto"
+        },
+        "grail": {
+          "description": "Flying Island increases weekly creature generation by 50% and provides your kingdom with an additional 5000 gold each day.",
+          "mode": "grail",
+          "name": "Flying Island",
+          "produce": {
+            "gold": 5000
+          }
+        },
+        "dwellingLvl1": {
+          "cost": {
+            "gold": 300,
+            "wood": 5,
+            "ore": 5
+          },
+          "description": "Recruitment: Pygmy.",
+          "name": "Pygmy House",
+          "requires": [
+            "fort"
+          ]
+        },
+        "dwellingLvl2": {
+          "cost": {
+            "gold": 1000,
+            "ore": 2,
+            "wood": 2
+          },
+          "description": "Recruitment: Bird Stalker.",
+          "name": "Little Paradise",
+          "requires": [
+            "allOf",
+            [
+              "dwellingLvl1"
+            ]
+          ]
+        },
+        "dwellingLvl3": {
+          "cost": {
+            "gold": 1000,
+            "wood": 5
+          },
+          "description": "Recruitment: Stag.",
+          "name": "Pines",
+          "requires": [
+            "allOf",
+            [
+              "dwellingLvl1"
+            ]
+          ]
+        },
+        "dwellingLvl4": {
+          "cost": {
+            "gold": 2000,
+            "ore": 10,
+            "mercury": 3
+          },
+          "description": "Recruitment: Solitary.",
+          "name": "Lonely Cavern",
+          "requires": [
+            "allOf",
+            [
+              "mageGuild1"
+            ],
+            [
+              "dwellingLvl3"
+            ]
+          ]
+        },
+        "dwellingLvl5": {
+          "cost": {
+            "gold": 2000,
+            "ore": 10
+          },
+          "description": "Recruitment: Giant Spider.",
+          "name": "Mausoleum",
+          "requires": [
+            "allOf",
+            [
+              "dwellingUpLvl3"
+            ]
+          ]
+        },
+        "dwellingLvl6": {
+          "cost": {
+            "gold": 3000,
+            "ore": 15
+          },
+          "description": "Recruitment: Hippogriff.",
+          "name": "Stonehenge",
+          "requires": [
+            "allOf",
+            [
+              "citadel"
+            ],
+            [
+              "dwellingLvl4"
+            ],
+            [
+              "noneOf",
+              [
+                "dwellingUp2Lvl6"
+              ]
+            ]
+          ]
+        },
+        "dwellingLvl7": {
+          "cost": {
+            "gold": 10000,
+            "wood": 15,
+            "ore": 15
+          },
+          "description": "Recruitment: Living Stone.",
+          "name": "Field Ruins",
+          "requires": [
+            "allOf",
+            [
+              "fort"
+            ],
+            [
+              "dwellingLvl4"
+            ],
+            [
+              "dwellingLvl5"
+            ]
+          ]
+        },
+        "dwellingUpLvl1": {
+          "cost": {
+            "gold": 1000,
+            "wood": 5
+          },
+          "description": "Recruitment: Pygmy Warrior.",
+          "name": "Pygmy Village",
+          "upgrades": "dwellingLvl1",
+          "requires": [
+            "allOf",
+            [
+              "fort"
+            ]
+          ]
+        },
+        "dwellingUpLvl2": {
+          "cost": {
+            "gold": 1000,
+            "wood": 5,
+            "ore": 5
+          },
+          "description": "Recruitment: Sky Hunter.",
+          "name": "Paradise",
+          "upgrades": "dwellingLvl2"
+        },
+        "dwellingUpLvl3": {
+          "cost": {
+            "gold": 1000,
+            "wood": 5
+          },
+          "description": "Recruitment: High Stag.",
+          "name": "Forest",
+          "upgrades": "dwellingLvl3"
+        },
+        "dwellingUpLvl4": {
+          "cost": {
+            "gold": 2000,
+            "wood": 5,
+            "mercury": 3,
+            "gems": 1
+          },
+          "description": "Recruitment: Hermit.",
+          "name": "Druidic Cavern",
+          "upgrades": "dwellingLvl4",
+          "requires": [
+            "allOf",
+            [
+              "mageGuild2"
+            ]
+          ]
+        },
+        "dwellingUpLvl5": {
+          "cost": {
+            "gold": 1500,
+            "ore": 5,
+            "gems": 5
+          },
+          "description": "Recruitment: Ancient Spider.",
+          "name": "Abandoned Temple",
+          "upgrades": "dwellingLvl5"
+        },
+        "dwellingUpLvl6": {
+          "cost": {
+            "gold": 3000,
+            "ore": 15
+          },
+          "description": "Recruitment: Great Hippogriff.",
+          "name": "Stonehenge's Nest",
+          "upgrades": "dwellingLvl6",
+          "requires": [
+            "allOf",
+            [
+              "castle"
+            ]
+          ]
+        },
+        "dwellingUpLvl7": {
+          "cost": {
+            "gold": 15000,
+            "ore": 30,
+            "wood": 20
+          },
+          "description": "Recruitment: Living Ruin.",
+          "name": "Ancient Ruins",
+          "upgrades": "dwellingLvl7"
+        },
+        "dwellingUp2Lvl3": {
+          "cost": {
+            "gold": 1000,
+            "wood": 5,
+            "crystal": 5
+          },
+          "description": "Recruitment: Dark Stag.",
+          "name": "Dark Forest",
+          "upgrades": "dwellingUpLvl3",
+          "requires": [
+            "allOf",
+            [
+              "mageGuild1"
+            ]
+          ]
+        },
+        "dwellingUp2Lvl6": {
+          "cost": {
+            "gold": 3000,
+            "wood": 15
+          },
+          "description": "Recruitment: Priestess.",
+          "name": "Temple",
+          "requires": [
+            "allOf",
+            [
+              "dwellingLvl5"
+            ],
+            [
+              "noneOf",
+              [
+                "dwellingLvl6"
+              ]
+            ]
+          ]
+        },
+        "dwellingUp3Lvl6": {
+          "cost": {
+            "gold": 3000,
+            "wood": 15
+          },
+          "description": "Recruitment: High Priestess.",
+          "name": "Godess Temple",
+          "upgrades": "dwellingUp2Lvl6",
+          "requires": [
+            "allOf",
+            [
+              "face"
+            ],
+            [
+              "mageGuild3"
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

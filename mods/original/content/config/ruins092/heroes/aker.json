@@ -1,0 +1,49 @@
+{
+	"rn092_aker": {
+		"army": [
+			{
+				"creature": "dendroidGuard",
+				"max": 6,
+				"min": 3
+			}
+		],
+		"class": "runemaster_092",
+		"spellbook": [
+			"disruptingRay"
+		],
+		"images": {
+			"large": "ruins092/heroes/aker/large.png",
+			"small": "ruins092/heroes/aker/small.png",
+			"specialtyLarge": "ruins092/heroes/aker/slarge.png",
+			"specialtySmall": "ruins092/heroes/aker/ssmall.png"
+		},
+		"skills": [
+			{
+				"level": "basic",
+				"skill": "offence"
+			},
+			{
+				"level": "basic",
+				"skill": "mysticism"
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"effect1": {
+					"type": "ENEMY_DEFENCE_REDUCTION",
+					"val": 5,
+					"effectRange": "ONLY_MELEE_FIGHT"
+				}
+			}
+		},
+		"texts": {
+			"biography": "Aker is master of the rune of weakness. It brings out the negativity it hides in each one. There is no force where there is insecurity. And that's where the battle is lost.",
+			"name": "Aker",
+			"specialty": {
+				"description": "Allied creatures ignore 5% of enemy Defense when attacking in melee. Starts with Disrupting Ray.",
+				"name": "Weakness Rune",
+				"tooltip": "Allied creatures ignore 5% of enemy Defense when attacking in melee. Starts with Disrupting Ray."
+			}
+		}
+	}
+}

@@ -1,0 +1,80 @@
+{
+	"rn092_thar": {
+		"army": [
+			{
+				"creature": "rn092_stag",
+				"max": 13,
+				"min": 9
+			}
+		],
+		"class": "guardian_092",
+		"images": {
+			"large": "ruins092/heroes/thar/large.png",
+			"small": "ruins092/heroes/thar/small.png",
+			"specialtyLarge": "ruins092/heroes/thar/slarge.png",
+			"specialtySmall": "ruins092/heroes/thar/ssmall.png"
+		},
+		"skills": [
+			{
+				"level": "basic",
+				"skill": "leadership"
+			},
+			{
+				"level": "basic",
+				"skill": "earthMagic"
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"ore": {
+					"subtype": "resource.ore",
+					"type": "GENERATE_RESOURCE",
+					"val": 2,
+					"valueType": "BASE_NUMBER"
+				},
+				"stoneGolem": {
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "core:ironGolem",
+							"includeUpgrades": true
+						}
+					],
+					"type": "STACKS_SPEED",
+					"val": 1
+				},
+				"diamondGolem": {
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "diamondGolem",
+							"includeUpgrades": false
+						}
+					],
+					"type": "STACKS_SPEED",
+					"val": 1
+				},
+				"livingStone": {
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "rn092_livingStone",
+							"includeUpgrades": true
+						}
+					],
+					"type": "STACKS_SPEED",
+					"val": 1
+				}
+			}
+		},
+		"texts": {
+			"biography": "Thar is a cowardly stone golem that one day was part of the walls of the ruins, but that preferred not to leave for the fight when the opportunity arose. Instead he urged his stone companions to feed the fervor of battle from a distance.",
+			"name": "Thar",
+			"specialty": {
+				"description": "Generates 2 ore per day. Stone Golems, Iron Golems, Diamond Golems, Living Stones and Living Ruins gain +1 Speed.",
+				"name": "Rocks",
+				"tooltip": "Generates 2 ore per day. Stone Golems, Iron Golems, Diamond Golems, Living Stones and Living Ruins gain +1 Speed."
+			}
+		}
+	}
+}

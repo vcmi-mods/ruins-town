@@ -1,0 +1,45 @@
+{
+	"rn092_cerna": {
+		"army": [
+			{
+				"creature": "rn092_darkStag",
+				"max": 10,
+				"min": 5
+			}
+		],
+		"class": "runemaster_092",
+		"spellbook": [
+			"cure"
+		],
+		"images": {
+			"large": "ruins092/heroes/cerna/large.png",
+			"small": "ruins092/heroes/cerna/small.png",
+			"specialtyLarge": "ruins092/heroes/cerna/slarge.png",
+			"specialtySmall": "ruins092/heroes/cerna/ssmall.png"
+		},
+		"skills": [
+			{
+				"level": "advanced",
+				"skill": "firstAid"
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"growth": {
+					"type": "CREATURE_GROWTH_PERCENT",
+					"val": 15,
+					"propagator": "PLAYER"
+				}
+			}
+		},
+		"texts": {
+			"biography": "Cerna is master of the fertility rune. Strength and growth are ideas that go together. Cerna is an enthusiastic druid of great populations, of absolute dominion through quantity.",
+			"name": "Ehecat",
+			"specialty": {
+				"description": "Increases weekly creature growth in owned towns by 15% of base growth including the Citadel or Castle bonus, rounded down per creature level.",
+				"name": "Fertility Rune",
+				"tooltip": "Increases weekly creature growth in owned towns by 15% of base growth including the Citadel or Castle bonus, rounded down per creature level."
+			}
+		}
+	}
+}

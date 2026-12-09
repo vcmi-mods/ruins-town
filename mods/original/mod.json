@@ -1,0 +1,118 @@
+{
+  "name": "Original 0.92",
+  "description": "Optional historical Original edition (0.92.2). Replaces Modern. Mutually exclusive with Classic and Variation.",
+  "author": "Fiorin",
+  "contact": "https://fior.in",
+  "version": "0.92.2",
+  "modType": "Town",
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "changelog": {
+    "0.92.2": [
+      "VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST, INDEPENDENT_MIN -> AT_MOST.",
+      "Migrated Fear to a 10% FEARFUL aura targeting living enemies.",
+      "Replaced non-evil alignment mixing with good and neutral ALIGNMENT_MIX bonuses.",
+      "Migrated the no-retreat bonus to BATTLE_CAN_FLEE.",
+      "Updated bonus propagators: PLAYER_PROPAGATOR -> PLAYER.",
+      "Updated creature limiters to named creature and includeUpgrades fields."
+    ],
+    "0.92.1": [
+      "Update to vcmi-1.5 format"
+    ],
+    "0.92.0": [
+      "Initial release"
+    ]
+  },
+  "factions": [
+    "config/legacyCollection/disable_factions.json",
+    "config/ruins092/town/buildings.json",
+    "config/ruins092/town/faction.json",
+    "config/ruins092/town/siege.json",
+    "config/ruins092/town/spells.json",
+    "config/ruins092/town/structures.json",
+    "config/ruins092/town/puzzle.json"
+  ],
+  "creatures": [
+    "config/legacyCollection/disable_creatures.json",
+    "config/ruins092/creatures/pygmy.json",
+    "config/ruins092/creatures/pygmyWarrior.json",
+    "config/ruins092/creatures/birdStalker.json",
+    "config/ruins092/creatures/skyHunter.json",
+    "config/ruins092/creatures/stag.json",
+    "config/ruins092/creatures/highStag.json",
+    "config/ruins092/creatures/darkStag.json",
+    "config/ruins092/creatures/solitary.json",
+    "config/ruins092/creatures/hermit.json",
+    "config/ruins092/creatures/giantSpider.json",
+    "config/ruins092/creatures/ancientSpider.json",
+    "config/ruins092/creatures/hippogriff.json",
+    "config/ruins092/creatures/greatHippogriff.json",
+    "config/ruins092/creatures/priestess.json",
+    "config/ruins092/creatures/highPriestess.json",
+    "config/ruins092/creatures/livingStone.json",
+    "config/ruins092/creatures/livingRuin.json",
+    "config/legacyCollection/wiki.json"
+  ],
+  "heroClasses": [
+    "config/legacyCollection/disable_heroClasses.json",
+    "config/ruins092/classes/guardian.json",
+    "config/ruins092/classes/runemaster.json",
+    "config/ruins092/classes/hermit.json"
+  ],
+  "heroes": [
+    "config/legacyCollection/disable_heroes.json",
+    "config/ruins092/heroes/peryt.json",
+    "config/ruins092/heroes/ehecat.json",
+    "config/ruins092/heroes/wuor.json",
+    "config/ruins092/heroes/therid.json",
+    "config/ruins092/heroes/selid.json",
+    "config/ruins092/heroes/colossus.json",
+    "config/ruins092/heroes/oghan.json",
+    "config/ruins092/heroes/thar.json",
+    "config/ruins092/heroes/aker.json",
+    "config/ruins092/heroes/aodh.json",
+    "config/ruins092/heroes/cerna.json",
+    "config/ruins092/heroes/danu.json",
+    "config/ruins092/heroes/lempo.json",
+    "config/ruins092/heroes/ogma.json",
+    "config/ruins092/heroes/tapio.json",
+    "config/ruins092/heroes/inti.json",
+    "config/ruins092/heroes/taloc.json",
+    "config/ruins092/heroes/strib.json",
+    "config/ruins092/heroes/kawa.json",
+    "config/ruins092/heroes/horae.json",
+    "config/ruins092/heroes/leshy.json",
+    "config/ruins092/heroes/moss.json",
+    "config/ruins092/heroes/huldra.json",
+    "config/ruins092/heroes/olun.json"
+  ],
+  "objects": [
+    "config/ruins092/dwellings"
+  ],
+  "spells": [
+    "config/legacyCollection/disable_spells.json",
+    "config/ruins092/spells/summonDendroids.json"
+  ],
+  "keepDisabled": true,
+  "conflicts": [
+    "ruins-town.legacy",
+    "ruins-town.hotahighlandsterrain",
+    "ruins-town.hota",
+    "ruins-town.hotagamebalance",
+    "ruins-town.classic",
+    "ruins-town.variation",
+    "ruins-town.hotafirstaid"
+  ],
+  "skills": [
+    "config/legacyCollection/disable_skills.json"
+  ],
+  "polish": {
+    "translations": [
+      "translation/polish.json"
+    ]
+  },
+  "softDepends": [
+    "ruins-town.bonuses icons"
+  ]
+}

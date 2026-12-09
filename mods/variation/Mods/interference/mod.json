@@ -1,0 +1,36 @@
+{
+  "name": "Variation – interference",
+  "author": "Fiorin, Stefan Ciobanu, Валентин",
+  "version": "1.0",
+  "modType": "Compatibility",
+  "keepDisabled": true,
+  "depends": [
+    "hota.interference"
+  ],
+  "heroes": [
+    "config/heroes.json"
+  ],
+  "heroClasses": [
+    "config/heroClasses.json"
+  ],
+  "polish": {
+    "translations": [
+      "translation/polish.json"
+    ]
+  },
+  "german": {
+    "translations": [
+      "translation/german.json"
+    ]
+  },
+  "chinese": {
+    "translations": [
+      "translation/chinese.json"
+    ]
+  },
+  "russian": {
+    "translations": [
+      "translation/russian.json"
+    ]
+  }
+}

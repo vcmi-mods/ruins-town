@@ -1,1 +1,12 @@
-{}
+{
+  "hero.ruins-town.02rn_gobni.specialty.description": "Cockatrice / Cockatrice Redoutable : +1 en Vitesse ; +20 % en Attaque et Défense par tranche complète de 2 niveau(x) du héros.",
+  "hero.ruins-town.02rn_gobni.specialty.tooltip": "Cockatrice / Cockatrice Redoutable : +1 en Vitesse ; +20 % en Attaque et Défense par tranche complète de 2 niveau(x) du héros.",
+  "hero.ruins-town.05rn_herian.specialty.description": "Traqueur / Chasseur : +1 en Vitesse ; +20 % en Attaque et Défense par tranche complète de 3 niveau(x) du héros.",
+  "hero.ruins-town.05rn_herian.specialty.tooltip": "Traqueur / Chasseur : +1 en Vitesse ; +20 % en Attaque et Défense par tranche complète de 3 niveau(x) du héros.",
+  "hero.ruins-town.06rn_hughes.specialty.description": "Homme Sauvage / Chef Sauvage : +1 en Vitesse ; +10 % en Attaque et Défense par tranche complète de 1 niveau(x) du héros.",
+  "hero.ruins-town.06rn_hughes.specialty.tooltip": "Homme Sauvage / Chef Sauvage : +1 en Vitesse ; +10 % en Attaque et Défense par tranche complète de 1 niveau(x) du héros.",
+  "hero.ruins-town.rn_mogh.specialty.description": "Wendigo / Wendigo Sauvage : +1 en Vitesse ; +20 % en Attaque et Défense par tranche complète de 6 niveau(x) du héros.",
+  "hero.ruins-town.rn_mogh.specialty.tooltip": "Wendigo / Wendigo Sauvage : +1 en Vitesse ; +20 % en Attaque et Défense par tranche complète de 6 niveau(x) du héros.",
+  "hero.ruins-town.rn_neit.specialty.description": "Péryton / Grand Péryton : +1 en Vitesse ; +20 % en Attaque et Défense par tranche complète de 5 niveau(x) du héros.",
+  "hero.ruins-town.rn_neit.specialty.tooltip": "Péryton / Grand Péryton : +1 en Vitesse ; +20 % en Attaque et Défense par tranche complète de 5 niveau(x) du héros."
+}

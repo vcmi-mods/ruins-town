@@ -1,0 +1,46 @@
+{
+	"rn092_horae": {
+		"army": [
+			{
+				"creature": "rn092_solitary",
+				"max": 8,
+				"min": 5
+			}
+		],
+		"class": "hermit_092",
+		"spellbook": [
+			"earthquake"
+		],
+		"images": {
+			"large": "ruins092/heroes/horae/large.png",
+			"small": "ruins092/heroes/horae/small.png",
+			"specialtyLarge": "ruins092/heroes/horae/slarge.png",
+			"specialtySmall": "ruins092/heroes/horae/ssmall.png"
+		},
+		"skills": [
+			{
+				"level": "advanced",
+				"skill": "earthMagic"
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"maxedSpell": {
+					"type": "SPELL",
+					"subtype": "spell.earthquake",
+					"val": 3,
+					"valueType": "AT_LEAST"
+				}
+			}
+		},
+		"texts": {
+			"biography": "Horae is a fanatic druid who does not believe in unnatural buildings. If we come from the land, there is no reason to create barriers between us.",
+			"name": "Horae",
+			"specialty": {
+				"description": "Casts Earthquake at Expert mastery. Starts with Earthquake.",
+				"name": "Earthquake",
+				"tooltip": "Casts Earthquake at Expert mastery. Starts with Earthquake."
+			}
+		}
+	}
+}

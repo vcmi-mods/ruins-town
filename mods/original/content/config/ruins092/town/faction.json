@@ -1,0 +1,267 @@
+{
+  "ruins_092": {
+    "name": "Ruins",
+    "alignment": "neutral",
+    "boat": "boatFortress",
+    "nativeTerrain": [
+      "grass"
+    ],
+    "creatureBackground": {
+      "120px": "ruins092/creaturebg120px",
+      "130px": "ruins092/creaturebg130px"
+    },
+    "town": {
+      "mapObject": {
+        "filter": {
+          "castle": [
+            "allOf",
+            [
+              "castle"
+            ],
+            [
+              "noneOf",
+              [
+                "capitol"
+              ]
+            ]
+          ],
+          "citadel": [
+            "allOf",
+            [
+              "citadel"
+            ],
+            [
+              "noneOf",
+              [
+                "castle"
+              ]
+            ]
+          ],
+          "fort": [
+            "allOf",
+            [
+              "fort"
+            ],
+            [
+              "noneOf",
+              [
+                "citadel"
+              ]
+            ]
+          ]
+        },
+        "templates": {
+          "capitol": {
+            "animation": "ruins092/map/capitol.def"
+          },
+          "castle": {
+            "animation": "ruins092/map/castle.def"
+          },
+          "citadel": {
+            "animation": "ruins092/map/citadel.def"
+          },
+          "fort": {
+            "animation": "ruins092/map/fort.def"
+          },
+          "village": {
+            "animation": "ruins092/map/village.def"
+          }
+        }
+      },
+      "musicTheme": [
+        "music/factions/ruins"
+      ],
+      "creatures": [
+        [
+          "rn092_pygmy",
+          "rn092_pygmyWarrior"
+        ],
+        [
+          "rn092_birdStalker",
+          "rn092_skyHunter"
+        ],
+        [
+          "rn092_stag",
+          "rn092_highStag",
+          "rn092_darkStag"
+        ],
+        [
+          "rn092_solitary",
+          "rn092_hermit"
+        ],
+        [
+          "rn092_giantSpider",
+          "rn092_ancientSpider"
+        ],
+        [
+          "rn092_hippogriff",
+          "rn092_greatHippogriff",
+          "rn092_priestess",
+          "rn092_highPriestess"
+        ],
+        [
+          "rn092_livingStone",
+          "rn092_livingRuin"
+        ]
+      ],
+      "guildWindow": "ruins092/town/mageguild",
+      "names": [
+        "Biruaslum",
+        "Tughlaqabad",
+        "Dunnottar",
+        "Dunluce",
+        "Ogrodzieniec",
+        "Heidelberg",
+        "Fountains Abbey",
+        "Whitby",
+        "Tynemouth",
+        "Corfe",
+        "Witley",
+        "Tioram",
+        "Eilean Donan",
+        "Urquhart",
+        "Lochranza"
+      ],
+      "hallBackground": "TPTHBKDG",
+      "hallSlots": [
+        [
+          [
+            "villageHall",
+            "townHall",
+            "cityHall",
+            "capitol"
+          ],
+          [
+            "fort",
+            "citadel",
+            "castle"
+          ],
+          [
+            "tavern"
+          ],
+          [
+            "blacksmith"
+          ]
+        ],
+        [
+          [
+            "marketplace",
+            "resourceSilo"
+          ],
+          [
+            "mageGuild1",
+            "mageGuild2",
+            "mageGuild3",
+            "mageGuild4"
+          ],
+          [
+            "face",
+            "vault"
+          ],
+          [
+            "shipyard"
+          ]
+        ],
+        [
+          [
+            "horde1",
+            "horde1Upgr"
+          ],
+          [
+            "horde2",
+            "horde2Upgr"
+          ],
+          [
+            "dwellingUp2Lvl6",
+            "dwellingUp3Lvl6"
+          ]
+        ],
+        [
+          [
+            "dwellingLvl1",
+            "dwellingUpLvl1"
+          ],
+          [
+            "dwellingLvl2",
+            "dwellingUpLvl2"
+          ],
+          [
+            "dwellingLvl3",
+            "dwellingUpLvl3",
+            "dwellingUp2Lvl3"
+          ],
+          [
+            "dwellingLvl4",
+            "dwellingUpLvl4"
+          ]
+        ],
+        [
+          [
+            "dwellingLvl5",
+            "dwellingUpLvl5"
+          ],
+          [
+            "dwellingLvl6",
+            "dwellingUpLvl6"
+          ],
+          [
+            "dwellingLvl7",
+            "dwellingUpLvl7"
+          ]
+        ]
+      ],
+      "horde": [
+        0,
+        4
+      ],
+      "icons": {
+        "fort": {
+          "built": {
+            "large": "ruins092/icons/fortbuildedlarge.png",
+            "small": "ruins092/icons/fortbuildedsmall.png"
+          },
+          "normal": {
+            "large": "ruins092/icons/fortlarge.png",
+            "small": "ruins092/icons/fortsmall.png"
+          }
+        },
+        "village": {
+          "built": {
+            "large": "ruins092/icons/hallbuildedlarge.png",
+            "small": "ruins092/icons/hallbuildedsmall.png"
+          },
+          "normal": {
+            "large": "ruins092/icons/halllarge.png",
+            "small": "ruins092/icons/hallsmall.png"
+          }
+        }
+      },
+      "mageGuild": 4,
+      "defaultTavern": 5,
+      "tavern": {
+        "knight": 5,
+        "cleric": 2,
+        "ranger": 6,
+        "druid": 8,
+        "alchemist": 6,
+        "wizard": 3,
+        "demoniac": 1,
+        "heretic": 0,
+        "deathknight": 5,
+        "necromancer": 1,
+        "overlord": 4,
+        "warlock": 2,
+        "barbarian": 6,
+        "battlemage": 5,
+        "beastmaster": 4,
+        "witch": 1,
+        "planeswalker": 2,
+        "elementalist": 3
+      },
+      "tavernVideo": "TAVERN.BIK",
+      "townBackground": "ruins092/town/background",
+      "guildBackground": "TPMAGE.bmp",
+      "moatAbility": "castleMoat"
+    }
+  }
+}

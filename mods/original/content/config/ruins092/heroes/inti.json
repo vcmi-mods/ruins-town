@@ -1,0 +1,102 @@
+{
+	"rn092_inti": {
+		"army": [
+			{
+				"creature": "rn092_pygmy",
+				"max": 17,
+				"min": 10
+			},
+			{
+				"creature": "rn092_highStag",
+				"max": 7,
+				"min": 5
+			}
+		],
+		"class": "runemaster_092",
+		"spellbook": [
+			"forgetfulness"
+		],
+		"images": {
+			"large": "ruins092/heroes/inti/large.png",
+			"small": "ruins092/heroes/inti/small.png",
+			"specialtyLarge": "ruins092/heroes/inti/slarge.png",
+			"specialtySmall": "ruins092/heroes/inti/ssmall.png"
+		},
+		"skills": [
+			{
+				"level": "advanced",
+				"skill": "scholar"
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"bonus1": {
+					"type": "ALIGNMENT_MIX",
+					"subtype": "alignmentGood"
+				},
+				"bonus1V18": {
+					"type": "ALIGNMENT_MIX",
+					"subtype": "alignmentNeutral"
+				},
+				"bonus2": {
+					"type": "LUCK",
+					"val": 0,
+					"valueType": "AT_MOST",
+					"propagator": "BATTLE_WIDE"
+				},
+				"bonus3": {
+					"type": "MORALE",
+					"val": 0,
+					"valueType": "AT_MOST",
+					"propagator": "BATTLE_WIDE"
+				},
+				"bonus4": {
+					"type": "NEGATE_ALL_NATURAL_IMMUNITIES",
+					"subtype": "immunityBattleWide",
+					"val": 0,
+					"valueType": "BASE_NUMBER",
+					"propagator": "BATTLE_WIDE"
+				},
+				"moraleFloor": {
+					"type": "MORALE",
+					"val": 0,
+					"valueType": "AT_LEAST",
+					"propagator": "BATTLE_WIDE"
+				},
+				"luckFloor": {
+					"type": "LUCK",
+					"val": 0,
+					"valueType": "AT_LEAST",
+					"propagator": "BATTLE_WIDE"
+				},
+				"negateOwnImmunity": {
+					"type": "NEGATE_ALL_NATURAL_IMMUNITIES",
+					"subtype": "immunityEnemyHero",
+					"val": 0,
+					"valueType": "BASE_NUMBER"
+				},
+				"noResistance": {
+					"type": "MAGIC_RESISTANCE",
+					"val": 0,
+					"valueType": "AT_MOST",
+					"propagator": "BATTLE_WIDE"
+				},
+				"noResistanceAura": {
+					"type": "SPELL_RESISTANCE_AURA",
+					"val": 0,
+					"valueType": "AT_MOST",
+					"propagator": "BATTLE_WIDE"
+				}
+			}
+		},
+		"texts": {
+			"biography": "Master of the rune of equality, Inti is a priestess and passionate scholar of civilizations. What intrigues him most are the peculiarities of a people that unbalance the powers of an era. As far as possible she tries to balance this nature cheating.",
+			"name": "Inti",
+			"specialty": {
+				"description": "Permits mixed good and neutral armies. Both sides have normal Morale and Luck capped and floored at zero (forced maximum effects may override this). Natural magical immunities and resistance are negated according to the rules of the Orb of Vulnerability. Starts with Forgetfulness.",
+				"name": "Equality Rune",
+				"tooltip": "Permits mixed good and neutral armies. Both sides have normal Morale and Luck capped and floored at zero (forced maximum effects may override this). Natural magical immunities and resistance are negated according to the rules of the Orb of Vulnerability. Starts with Forgetfulness."
+			}
+		}
+	}
+}

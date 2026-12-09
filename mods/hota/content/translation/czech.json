@@ -1,5 +1,7 @@
 {
-	"hero.ruins-town.16rn_woden.specialty.description" : "{Síla vůle}\r\n\r\nZískává bonus 5% na procento dovednosti síla vůle za každou úroveň.",
-	"hero.ruins-town.16rn_woden.specialty.name" : "Síla vůle",
-	"hero.ruins-town.16rn_woden.specialty.tooltip" : "Bonus dovednosti: Síla vůle"
+  "hero.ruins-town.16rn_woden.specialty.description": "{Síla vůle}\r\n\r\nZískává bonus 5% na procento dovednosti síla vůle za každou úroveň.",
+  "hero.ruins-town.16rn_woden.specialty.name": "Síla vůle",
+  "hero.ruins-town.16rn_woden.specialty.tooltip": "Bonus dovednosti: Síla vůle",
+  "hero.ruins-town.15rn_thar.specialty.description": "Sesílá Zpomalení nejméně na pokročilé úrovni. Vlastní armáda je vůči němu imunní. Začíná s tímto kouzlem.",
+  "hero.ruins-town.15rn_thar.specialty.tooltip": "Sesílá Zpomalení nejméně na pokročilé úrovni. Vlastní armáda je vůči němu imunní. Začíná s tímto kouzlem."
 }

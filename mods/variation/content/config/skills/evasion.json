@@ -1,0 +1,80 @@
+{
+  "evasion": {
+    "name": "Evasion",
+    "specialty": [],
+    "gainChance": {
+      "might": 3,
+      "magic": 4
+    },
+    "base": {
+      "effects": {
+        "evasion": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "ruins-town:rn_evasion",
+          "limiters": [
+            "noneOf",
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "SIEGE_WEAPON"
+            }
+          ],
+          "icon": "icons/evasion.png"
+        }
+      }
+    },
+    "basic": {
+      "images": {
+        "small": "skills/evasion/SmallBasic.png",
+        "medium": "skills/evasion/MediumBasic.png",
+        "large": "skills/evasion/LargeBasic.png",
+        "scenarioBonus": "skills/evasion/bonusBasic.png"
+      },
+      "description": "{Basic Evasion}\n\n10% chance to reduce incoming melee damage by 40% and ranged damage by 80%. Excludes siege weapons.",
+      "effects": {
+        "evasion": {
+          "val": 10,
+          "addInfo": {
+            "evadeMelee": 40,
+            "evadeRanged": 80
+          }
+        }
+      }
+    },
+    "advanced": {
+      "images": {
+        "small": "skills/evasion/SmallAdvanced.png",
+        "medium": "skills/evasion/MediumAdvanced.png",
+        "large": "skills/evasion/LargeAdvanced.png",
+        "scenarioBonus": "skills/evasion/bonusAdvanced.png"
+      },
+      "description": "{Advanced Evasion}\n\n15% chance to reduce incoming melee damage by 45% and ranged damage by 90%. Excludes siege weapons.",
+      "effects": {
+        "evasion": {
+          "val": 15,
+          "addInfo": {
+            "evadeMelee": 45,
+            "evadeRanged": 90
+          }
+        }
+      }
+    },
+    "expert": {
+      "images": {
+        "small": "skills/evasion/SmallExpert.png",
+        "medium": "skills/evasion/MediumExpert.png",
+        "large": "skills/evasion/LargeExpert.png",
+        "scenarioBonus": "skills/evasion/bonusExpert.png"
+      },
+      "description": "{Expert Evasion}\n\n20% chance to reduce incoming melee damage by 50% and ranged damage by 100%. Excludes siege weapons. Ranged hits still deal at least 1 damage.",
+      "effects": {
+        "evasion": {
+          "val": 20,
+          "addInfo": {
+            "evadeMelee": 50,
+            "evadeRanged": 100
+          }
+        }
+      }
+    }
+  }
+}

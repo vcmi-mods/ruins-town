@@ -1,0 +1,51 @@
+{
+  "16rn_woden": {
+    "army": [
+      {
+        "creature": "rn_creature_lvl1",
+        "max": 25,
+        "min": 15
+      },
+      {
+        "creature": "rn_creature_lvl2",
+        "max": 9,
+        "min": 7
+      },
+      {
+        "creature": "rn_creature_lvl3",
+        "max": 6,
+        "min": 4
+      }
+    ],
+    "class": "rn_magic",
+    "spellbook": [],
+    "images": {
+      "large": "ruins/heroes/woden_l.png",
+      "small": "ruins/heroes/woden_S.png",
+      "specialtyLarge": "ruins/heroes/woden_sl.png",
+      "specialtySmall": "ruins/heroes/woden_ss.png"
+    },
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "resistance"
+      },
+      {
+        "level": "basic",
+        "skill": "tactics"
+      }
+    ],
+    "specialty": {
+      "secondary": "resistance"
+    },
+    "texts": {
+      "biography": "Born an Erathian, Woden embarked on a journey of knowledge during his youth, enrolling at the esteemed University of Celeste. Despite his innate attraction to natural magic, the institution's curriculum leaned heavily toward elemental disciplines like fire, water, and air. Disheartened by the lack of focus on nature magic, he charted his own path into the verdant depths of the forests, where he painstakingly cultivated his mastery of this ancient art. All the while, Woden maintained his ties to the Empire of Erathia by serving as the royal herbalist, bridging the worlds of academia and the untamed wilds.",
+      "name": "Woden",
+      "specialty": {
+        "tooltip": "Secondary Skill Bonus: Resistance",
+        "name": "Resistance",
+        "description": "Receives a 5% per level bonus to Resistance skill percentage."
+      }
+    }
+  }
+}

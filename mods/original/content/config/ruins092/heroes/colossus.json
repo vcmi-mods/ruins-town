@@ -1,0 +1,50 @@
+{
+  "rn092_colossus": {
+    "army": [
+      {
+        "creature": "stoneGolem",
+        "max": 5,
+        "min": 2
+      },
+      {
+        "creature": "stoneGolem",
+        "max": 4,
+        "min": 1
+      },
+      {
+        "creature": "stoneGolem",
+        "max": 3,
+        "min": 1
+      }
+    ],
+    "class": "guardian_092",
+    "images": {
+      "large": "ruins092/heroes/colossus/large.png",
+      "small": "ruins092/heroes/colossus/small.png",
+      "specialtyLarge": "ruins092/heroes/colossus/slarge.png",
+      "specialtySmall": "ruins092/heroes/colossus/ssmall.png"
+    },
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "armorer"
+      },
+      {
+        "level": "basic",
+        "skill": "resistance"
+      }
+    ],
+    "specialty": {
+      "creature": "rn092_livingStone"
+    },
+    "texts": {
+      "biography": "For hundreds of years Colossus contented himself with merely watching the bandits desecrate the riches of the ruins, until one day he got tired and decided that it was time for the mountain of stones to take back what was taken.",
+      "name": "Colossus",
+      "specialty": {
+        "description": "Living Stone / Living Ruin: +1 Speed; +5% Attack and Defense per 7 full hero levels.",
+        "name": "Living Stones",
+        "tooltip": "Living Stone / Living Ruin: +1 Speed; +5% Attack and Defense per 7 full hero levels."
+      }
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+	"core:creatureGeneratorCommon": {
+		"types": {
+			"rn_creature_lvl1_dwelling#override": {
+				"name": "Pygmy Village",
+				"creatures": [
+					[
+						"rn092_pygmy"
+					]
+				],
+				"templates": {
+					"default": {
+						"animation": "ruins092/map/pygmy",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAA"
+						]
+					}
+				},
+				"compatibilityIdentifiers": [
+					"rn092_pygmyVillage"
+				],
+				"sounds": {
+					"ambient": [
+						"LOOPSWOR"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				}
+			},
+			"rn_creature_lvl2_dwelling#override": {
+				"name": "Paradise",
+				"creatures": [
+					[
+						"rn092_birdStalker"
+					]
+				],
+				"sounds": {
+					"ambient": [
+						"LOOPUNIC"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "ruins092/map/paradise",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAA"
+						]
+					}
+				},
+				"compatibilityIdentifiers": [
+					"rn092_paradise"
+				]
+			},
+			"rn_creature_lvl3_dwelling#override": {
+				"name": "Pine Forest",
+				"creatures": [
+					[
+						"rn092_stag"
+					]
+				],
+				"sounds": {
+					"ambient": [
+						"LOOPGARD"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "ruins092/map/forest",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAA"
+						]
+					}
+				},
+				"compatibilityIdentifiers": [
+					"rn092_forest"
+				]
+			},
+			"rn_creature_lvl4_dwelling#override": {
+				"name": "Hermit Cavern",
+				"creatures": [
+					[
+						"rn092_solitary"
+					]
+				],
+				"sounds": {
+					"ambient": [
+						"LOOPCAVE"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "ruins092/map/cavern",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAA"
+						]
+					}
+				},
+				"compatibilityIdentifiers": [
+					"rn092_hermitCave"
+				]
+			},
+			"rn_creature_lvl5_dwelling#override": {
+				"name": "Spider Domain",
+				"creatures": [
+					[
+						"rn092_giantSpider"
+					]
+				],
+				"sounds": {
+					"ambient": [
+						"LOOPCAVE"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "ruins092/map/temple",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAA"
+						]
+					}
+				},
+				"compatibilityIdentifiers": [
+					"rn092_spiderDomain"
+				]
+			},
+			"rn_creature_lvl6_dwelling#override": {
+				"name": "Ruins Nest",
+				"creatures": [
+					[
+						"rn092_hippogriff"
+					]
+				],
+				"sounds": {
+					"ambient": [
+						"LOOPGRIF"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "ruins092/map/cliff",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAA"
+						]
+					}
+				},
+				"compatibilityIdentifiers": [
+					"rn092_ruinsNest"
+				]
+			},
+			"rn_creature_lvl7_dwelling#override": {
+				"name": "Ancient Ruins",
+				"creatures": [
+					[
+						"rn092_livingStone"
+					]
+				],
+				"sounds": {
+					"ambient": [
+						"LOOPGARD"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "ruins092/map/ruins",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAA"
+						]
+					}
+				},
+				"compatibilityIdentifiers": [
+					"rn092_ruins"
+				]
+			}
+		}
+	}
+}

@@ -1,0 +1,77 @@
+{
+	"guardian_092" : {
+		"animation" : {
+			"battle" : {
+				"female" : "ruins092/classes/guardian/female.def",
+				"male" : "ruins092/classes/guardian/male.def"
+			}
+		},
+		"mapObject" : {
+			"templates" : {
+				"default" : {
+					"animation" : "ruins092/classes/guardian/adventure.def",
+					"editorAnimation" : "ruins092/classes/guardian/editor.def"
+				}
+			}
+		},
+		"name" : "Guardian",
+		"faction" : "ruins_092",
+		"commander" : "rn092_livingStone",
+		"affinity" : "might",
+		"primarySkills" : {
+			"attack" : 2,
+			"defence" : 2,
+			"spellpower" : 1,
+			"knowledge" : 1
+		},
+		"lowLevelChance" : {
+			"attack" : 40,
+			"defence" : 25,
+			"spellpower" : 15,
+			"knowledge" : 20
+		},
+		"highLevelChance" : {
+			"attack" : 25,
+			"defence" : 25,
+			"spellpower" : 20,
+			"knowledge" : 30
+		},
+		"secondarySkills" : {
+			"archery" : 10,
+			"armorer" : 6,
+			"artillery" : 6,
+			"ballistics" : 4,
+			"diplomacy" : 4,
+			"eagleEye" : 2,
+			"estates" : 4,
+			"intelligence" : 2,
+			"leadership" : 4,
+			"learning" : 6,
+			"logistics" : 6,
+			"luck" : 8,
+			"mysticism" : 4,
+			"navigation" : 4,
+			"offence" : 4,
+			"pathfinding" : 6,
+			"resistance" : 4,
+			"scholar" : 2,
+			"scouting" : 8,
+			"tactics" : 9,
+			"wisdom" : 4,
+			"firstAid" : 2
+		},
+		"defaultTavern" : 2,
+		"tavern" : {
+			"castle" : 3,
+			"conflux" : 0,
+			"dungeon" : 5,
+			"fortress" : 4,
+			"necropolis" : 1,
+			"rampart" : 8,
+			"stronghold" : 5,
+			"ruins_092" : 8,
+			"inferno" : 0,
+			"tower" : 0
+		}
+	}
+}

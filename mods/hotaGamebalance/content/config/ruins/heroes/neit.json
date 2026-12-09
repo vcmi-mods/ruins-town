@@ -1,12 +1,13 @@
 {
-	"ruins-town:rn_neit" : {
-		"specialty" : {
-			"stepSize" : 20
-		},
-		"texts" : {
-			"specialty" : {
-				"description" : "Increases the Speed of any Perytons and Grand Perytons by 1 and their Attack and Defense skills by 20% for every 5 levels (rounded up)."
-			}
-		}
-	}
+  "ruins-town:rn_neit": {
+    "specialty": {
+      "stepSize": 20
+    },
+    "texts": {
+      "specialty": {
+        "description": "Peryton / Grand Peryton: +1 Speed; +20% Attack and Defense per 5 full hero levels.",
+        "tooltip": "Peryton / Grand Peryton: +1 Speed; +20% Attack and Defense per 5 full hero levels."
+      }
+    }
+  }
 }
