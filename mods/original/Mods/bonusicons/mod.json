@@ -1,0 +1,17 @@
+{
+  "name": "Original – Additional bonuses icons connector",
+  "description": "Applies existing icon graphics to this edition when Additional bonuses icons is enabled.",
+  "author": "Kurek, VCMI community",
+  "version": "1.0",
+  "modType": "Compatibility",
+  "depends": [
+    "ruins-town.original",
+    "ruins-town.bonuses icons"
+  ],
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "creatures": [
+    "config/bonusIcons.json"
+  ]
+}

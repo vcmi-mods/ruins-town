@@ -1,4 +1,8 @@
 {
-	"hero.ruins-town.15rn_thar.specialty.name": "Lenteur",
-	"hero.ruins-town.15rn_thar.specialty.tooltip": "Bonus de Sort : Lenteur"
+  "hero.ruins-town.15rn_thar.specialty.name": "Lenteur",
+  "hero.ruins-town.15rn_thar.specialty.tooltip": "Lance Lenteur au moins au niveau avancé. Son armée est immunisée contre ce sort. Commence avec Lenteur.",
+  "hero.ruins-town.15rn_thar.specialty.description": "Lance Lenteur au moins au niveau avancé. Son armée est immunisée contre ce sort. Commence avec Lenteur.",
+  "hero.ruins-town.16rn_woden.specialty.name": "Interférence",
+  "hero.ruins-town.16rn_woden.specialty.description": "Confère un bonus de 5 % par niveau au pourcentage de la compétence Interférence.",
+  "hero.ruins-town.16rn_woden.specialty.tooltip": "Bonus de compétence secondaire : Interférence"
 }

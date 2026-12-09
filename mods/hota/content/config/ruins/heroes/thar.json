@@ -1,26 +1,26 @@
 {
-	"ruins-town:15rn_thar" : {
-		"specialty#override" : {
-			"bonuses" : {
-				"maxSlow" : {
-					"val" : 2,
-					"subtype" : "slow",
-					"type" : "SPELL"
-				},
-				"immunity" : {
-					"type" : "SPELL_IMMUNITY",
-					"subtype" : "slow",
-					"addInfo" : 1,
-					"propagator" : "ARMY"
-				}
-			}
-		},
-		"texts" : {
-			"specialty" : {
-				"description" : "Your creatures are immune to Slow. Starts with Advanced Slow spell.",
-				"name" : "Slow",
-				"tooltip" : "Spell Bonus: Slow"
-			}
-		}
-	}
+  "ruins-town:15rn_thar": {
+    "specialty#override": {
+      "bonuses": {
+        "maxSlow": {
+          "val": 2,
+          "subtype": "slow",
+          "type": "SPELL"
+        },
+        "immunity": {
+          "type": "SPELL_IMMUNITY",
+          "subtype": "slow",
+          "addInfo": 1,
+          "propagator": "ARMY"
+        }
+      }
+    },
+    "texts": {
+      "specialty": {
+        "description": "Casts Slow with at least Advanced mastery. Your army is immune to Slow. Starts with Slow.",
+        "name": "Slow",
+        "tooltip": "Casts Slow with at least Advanced mastery. Your army is immune to Slow. Starts with Slow."
+      }
+    }
+  }
 }

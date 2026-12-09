@@ -1,241 +1,71 @@
 {
-	"rn_creature_lvl2" : {
-		"name" : {
-			"singular" : "Cockatrice",
-			"plural" : "Cockatrices"
-		},
-		"upgrades" : [
-			"rn_creature_lvl2_up"
-		],
-		"level" : 2,
-		"special" : false,
-		"faction" : "ruins",
-		"cost" : {
-			"wood" : 0,
-			"mercury" : 0,
-			"ore" : 0,
-			"sulfur" : 0,
-			"crystal" : 0,
-			"gems" : 0,
-			"gold" : 125
-		},
-		"fightValue" : 135,
-		"aiValue" : 133,
-		"growth" : 9,
-		"attack" : 5,
-		"defense" : 4,
-		"hitPoints" : 11,
-		"shots" : 0,
-		"speed" : 8,
-		"damage" : {
-			"min" : 1,
-			"max" : 4
-		},
-		"spellPoints" : 0,
-		"advMapAmount" : {
-			"max" : 32,
-			"min" : 18
-		},
-		"doubleWide" : false,
-		"abilities" : {
-			"fly" : {
-				"type" : "FLYING"
-			},
-			"petrify" : {
-				"type" : "SPELL_AFTER_ATTACK",
-				"subtype" : "stoneGaze",
-				"val" : 10
-			}
-		},
-		"stackExperience" : [
-			{
-				"bonus" : {
-					"type" : "PRIMARY_SKILL",
-					"subtype" : "attack"
-				},
-				"values" : [
-					0,
-					1,
-					1,
-					2,
-					2,
-					2,
-					3,
-					3,
-					3,
-					4
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "PRIMARY_SKILL",
-					"subtype" : "defence"
-				},
-				"values" : [
-					1,
-					1,
-					1,
-					2,
-					2,
-					3,
-					3,
-					3,
-					4,
-					4
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMax"
-				},
-				"values" : [
-					0,
-					1,
-					1,
-					1,
-					2,
-					2,
-					2,
-					3,
-					3,
-					4
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMin"
-				},
-				"values" : [
-					0,
-					0,
-					1,
-					1,
-					1,
-					2,
-					2,
-					3,
-					3,
-					3
-				]
-			},
-			{
-				"bonus" : {
-					"valueType" : "PERCENT_TO_BASE",
-					"type" : "STACK_HEALTH"
-				},
-				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
-					40,
-					45,
-					50
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "SPELL_AFTER_ATTACK",
-					"subtype" : "stoneGaze"
-				},
-				"values" : [
-					3,
-					6,
-					9,
-					12,
-					15,
-					18,
-					21,
-					24,
-					27,
-					30
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "SPELL_AFTER_ATTACK",
-					"subtype" : "paralyze",
-					"addInfo" : [
-						3,
-						1
-					]
-				},
-				"values" : [
-					5,
-					5,
-					5,
-					5,
-					10,
-					10,
-					10,
-					15,
-					15,
-					20
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "BATTLE_EVENT_TRIGGER",
-					"subtype" : "deathStare",
-					"addInfo" : {
-						"situation" : "melee"
-					}
-				},
-				"values" : [
-					1,
-					2,
-					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9,
-					10
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "STACKS_SPEED"
-				},
-				"values" : [
-					0,
-					0,
-					0,
-					0,
-					1,
-					1,
-					1,
-					1,
-					1,
-					2
-				]
-			}
-		],
-		"hasDoubleWeek" : true,
-		"graphics" : {
-			"animation" : "ruins/creatures/battle/lvl2.def",
-			"map" : "ruins/creatures/adventure/lvl2.def",
-			"iconSmall" : "ruins/creatures/icon/lvl2",
-			"iconLarge" : "ruins/creatures/portrait/lvl2",
-			"timeBetweenFidgets" : 1.0,
-			"animationTime" : {
-				"walk" : 1,
-				"idle" : 10.0,
-				"attack" : 1
-			}
-		},
-		"sound" : {
-			"attack" : "ruins/lvl2/CockatricesATTK.wav",
-			"defend" : "ruins/lvl2/CockatricesDFND.wav",
-			"killed" : "ruins/lvl2/CockatricesDEAD.wav",
-			"move" : "ruins/lvl2/CockatricesMOVE.wav",
-			"wince" : "ruins/lvl2/CockatricesWNCE.wav"
-		}
-	}
+  "rn_creature_lvl2": {
+    "name": {
+      "singular": "Cockatrice",
+      "plural": "Cockatrices"
+    },
+    "upgrades": [
+      "rn_creature_lvl2_up"
+    ],
+    "level": 2,
+    "special": false,
+    "faction": "ruins",
+    "cost": {
+      "wood": 0,
+      "mercury": 0,
+      "ore": 0,
+      "sulfur": 0,
+      "crystal": 0,
+      "gems": 0,
+      "gold": 125
+    },
+    "fightValue": 135,
+    "aiValue": 133,
+    "growth": 9,
+    "attack": 5,
+    "defense": 4,
+    "hitPoints": 11,
+    "shots": 0,
+    "speed": 8,
+    "damage": {
+      "min": 1,
+      "max": 4
+    },
+    "spellPoints": 0,
+    "advMapAmount": {
+      "max": 32,
+      "min": 18
+    },
+    "doubleWide": false,
+    "abilities": {
+      "fly": {
+        "type": "FLYING"
+      },
+      "petrify": {
+        "type": "SPELL_AFTER_ATTACK",
+        "subtype": "stoneGaze",
+        "val": 10
+      }
+    },
+    "hasDoubleWeek": true,
+    "graphics": {
+      "animation": "ruins/creatures/battle/lvl2.def",
+      "map": "ruins/creatures/adventure/lvl2.def",
+      "iconSmall": "ruins/creatures/icon/lvl2",
+      "iconLarge": "ruins/creatures/portrait/lvl2",
+      "timeBetweenFidgets": 1.0,
+      "animationTime": {
+        "walk": 1,
+        "idle": 10.0,
+        "attack": 1
+      }
+    },
+    "sound": {
+      "attack": "ruins/lvl2/CockatricesATTK.wav",
+      "defend": "ruins/lvl2/CockatricesDFND.wav",
+      "killed": "ruins/lvl2/CockatricesDEAD.wav",
+      "move": "ruins/lvl2/CockatricesMOVE.wav",
+      "wince": "ruins/lvl2/CockatricesWNCE.wav"
+    }
+  }
 }

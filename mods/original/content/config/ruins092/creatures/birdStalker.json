@@ -1,0 +1,67 @@
+{
+	"rn092_birdStalker" : {
+		"name" : {
+			"singular" : "Bird Stalker",
+			"plural" : "Bird Stalkers"
+		},
+		"upgrades" : [
+			"rn092_skyHunter"
+		],
+		"level" : 2,
+		"special" : false,
+		"faction" : "ruins_092",
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 150
+		},
+		"fightValue" : 187,
+		"aiValue" : 177,
+		"growth" : 9,
+
+		"attack" : 7,
+		"defense" : 4,
+		"hitPoints" : 12,
+		"shots" : 0,
+		"speed" : 7,
+		"damage" : {
+			"min" : 2,
+			"max" : 4
+		},
+		"spellPoints" : 0,
+		"advMapAmount" : {
+			"min" : 15,
+			"max" : 27
+		},
+		"doubleWide" : false,
+		"abilities" : {
+			"fly" : {
+				"type" : "FLYING"
+			}
+		},
+		"hasDoubleWeek" : true,
+		"graphics" : {
+			"animation" : "ruins092/creatures/birdStalker/battle.def",
+			"map" : "ruins092/creatures/birdStalker/adventure.def",
+			"iconSmall" : "ruins092/creatures/birdStalker/small.png",
+			"iconLarge" : "ruins092/creatures/birdStalker/large.png",
+			"timeBetweenFidgets" : 0.8,
+			"animationTime" : {
+				"walk" : 1.0,
+				"idle" : 19.0,
+				"attack" : 1.3
+			}
+		},
+		"sound" : {
+			"attack" : "HARPATTK.wav",
+			"defend" : "HARPDFND.wav",
+			"killed" : "HARPKILL.wav",
+			"move" : "HARPMOVE.wav",
+			"wince" : "HARPWNCE.wav"
+		}
+	}
+}

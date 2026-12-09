@@ -106,7 +106,12 @@
 				},
 				"templates" : {
 					"default" : {
-						"animation" : "ruins/map/lvl4"
+						"animation" : "ruins/map/lvl4",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
 					}
 				},
 				"kingdomOverviewImage" : "ruins/map/flagports/lruinsdw4.def"
@@ -125,7 +130,12 @@
 				},
 				"templates" : {
 					"default" : {
-						"animation" : "ruins/map/lvl5"
+						"animation" : "ruins/map/lvl5",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
 					}
 				},
 				"kingdomOverviewImage" : "ruins/map/flagports/lruinsdw5.def"
@@ -144,7 +154,12 @@
 				},
 				"templates" : {
 					"default" : {
-						"animation" : "ruins/map/lvl6"
+						"animation" : "ruins/map/lvl6",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
 					}
 				},
 				"kingdomOverviewImage" : "ruins/map/flagports/lruinsdw6.def"
@@ -163,7 +178,12 @@
 				},
 				"templates" : {
 					"default" : {
-						"animation" : "ruins/map/lvl7"
+						"animation" : "ruins/map/lvl7",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
 					}
 				},
 				"kingdomOverviewImage" : "ruins/map/flagports/lruinsdw7.def"

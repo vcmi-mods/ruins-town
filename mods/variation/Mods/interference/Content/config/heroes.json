@@ -1,0 +1,58 @@
+{
+  "ruins-town.variation:16rn_woden": {
+    "skills#override": [
+      {
+        "level": "basic",
+        "skill": "hota.interference:interference"
+      },
+      {
+        "level": "basic",
+        "skill": "tactics"
+      }
+    ],
+    "specialty#override": {
+      "secondary": "hota.interference:interference",
+      "bonuses": {
+        "selfCounter": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "spellpower",
+          "val": -5,
+          "targetSourceType": "SECONDARY_SKILL",
+          "valueType": "PERCENT_TO_TARGET_TYPE",
+          "updater": "TIMES_HERO_LEVEL"
+        }
+      }
+    },
+    "texts": {
+      "specialty#override": {
+        "tooltip": "Secondary Skill Bonus: Interference",
+        "name": "Interference",
+        "description": "Receives a 5% per level bonus to Interference skill percentage."
+      }
+    }
+  },
+  "ruins-town.variation:15rn_thar": {
+    "specialty#override": {
+      "bonuses": {
+        "maxSlow": {
+          "type": "SPELL",
+          "subtype": "slow",
+          "val": 2
+        },
+        "immunity": {
+          "type": "SPELL_IMMUNITY",
+          "subtype": "slow",
+          "addInfo": 1,
+          "propagator": "ARMY"
+        }
+      }
+    },
+    "texts": {
+      "specialty#override": {
+        "description": "Casts Slow with at least Advanced mastery. Your army is immune to Slow. Starts with Slow.",
+        "name": "Slow",
+        "tooltip": "Casts Slow with at least Advanced mastery. Your army is immune to Slow. Starts with Slow."
+      }
+    }
+  }
+}

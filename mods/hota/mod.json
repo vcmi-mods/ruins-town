@@ -1,56 +1,64 @@
 {
-	"name" : "HotA connector",
-	"description" : "Connects Ruins with Interference",
-	"author" : "Fiorin, Stefan Ciobanu",
-	"contact" : "https://fior.in",
-	"version" : "1.0",
-	"modType" : "Compatibility",
-	"depends" : [
-		"hota.interference"
-	],
-	"conflicts" : [
-		"ruins-town-var"
-	],
-	"compatibility" : {
-		"min" : "1.7.0"
-	},
-	"changelog" : {
-		"1.0" : [
-			"Initial release"
-		]
-	},
-	"heroes" : [
-		"config/ruins/heroes/thar.json",
-		"config/ruins/heroes/woden.json"
-	],
-	"chinese" : {
-		"translations" : [
-			"translation/chinese.json"
-		]
-	},
-	"czech" : {
-		"translations" : [
-			"translation/czech.json"
-		]
-	},
-	"german" : {
-		"translations" : [
-			"translation/german.json"
-		]
-	},
-	"polish" : {
-		"translations" : [
-			"translation/polish.json"
-		]
-	},
-	"russian" : {
-		"translations" : [
-			"translation/russian.json"
-		]
-	},
-	"french" : {
-		"translations" : [
-			"translation/french.json"
-		]
-	}
+  "name": "HotA connector",
+  "description": "Connects Ruins with Interference",
+  "author": "Fiorin, Stefan Ciobanu",
+  "contact": "https://fior.in",
+  "version": "1.0",
+  "modType": "Compatibility",
+  "depends": [
+    "hota.interference"
+  ],
+  "conflicts": [
+    "ruins-town-var",
+    "ruins-town.original",
+    "ruins-town.variation",
+    "ruins-town.classic"
+  ],
+  "compatibility": {
+    "min": "1.7.0"
+  },
+  "changelog": {
+    "1.0": [
+      "Initial release"
+    ]
+  },
+  "heroes": [
+    "config/ruins/heroes/thar.json",
+    "config/ruins/heroes/woden.json"
+  ],
+  "chinese": {
+    "translations": [
+      "translation/chinese.json"
+    ]
+  },
+  "czech": {
+    "translations": [
+      "translation/czech.json"
+    ]
+  },
+  "german": {
+    "translations": [
+      "translation/german.json"
+    ]
+  },
+  "polish": {
+    "translations": [
+      "translation/polish.json"
+    ]
+  },
+  "russian": {
+    "translations": [
+      "translation/russian.json"
+    ]
+  },
+  "french": {
+    "translations": [
+      "translation/french.json"
+    ]
+  },
+  "softDepends": [
+    "ruins-town.original",
+    "ruins-town.variation",
+    "ruins-town.classic"
+  ]
 }

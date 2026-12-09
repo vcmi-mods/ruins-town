@@ -1,3 +1,9 @@
+# Ruiny - výběr edice
+
+Modern (2.0.37) je výchozí edice. Original (0.92.2), Classic (1.2.5) a Variation (1.0.1) jsou volitelné historické submody, které se vzájemně vylučují. Zapněte nejvýše jeden z nich, nebo všechny tři vypněte pro návrat k Modern. Edici vyberte před zahájením nové hry; neměňte ji u rozehrané hry. Legacy View je samostatná grafická volba pro Modern. Zkušenosti jednotek jsou volitelné v Modern a Variation. Konektory HotA vyžadují odpovídající moduly HotA.
+
+---
+
 Kráčejte zarostlými kamennými kruhy a napůl potopenými citadelami po boku
 kmenových strážců frakce **Ruiny** a přeneste na každé bojiště divoký pakt lesa,
 řeky a hor. Ruiny jsou civilizace pevně spojená s přírodou, která vyrostla z
@@ -26,7 +32,7 @@ výpady i rozhodujícím pozdním tlakem vedeným kolosy.
 
 ---
 
-Pokud je aktivní **Horn of the Abyss**, hrdina Ruin **Woden** používá
+Pokud jsou aktivní modul **HotA Interference** a jeho konektor pro Ruiny, hrdina Ruin **Woden** používá
 alternativní specializaci: **Síla vůle**.
 
 ---

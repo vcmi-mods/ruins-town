@@ -1,0 +1,71 @@
+{
+	"rn092_leshy": {
+		"army": [
+			{
+				"creature": "rn092_darkStag",
+				"max": 10,
+				"min": 5
+			}
+		],
+		"class": "hermit_092",
+		"spellbook": [
+			"deathRipple"
+		],
+		"images": {
+			"large": "ruins092/heroes/leshy/large.png",
+			"small": "ruins092/heroes/leshy/small.png",
+			"specialtyLarge": "ruins092/heroes/leshy/slarge.png",
+			"specialtySmall": "ruins092/heroes/leshy/ssmall.png"
+		},
+		"skills": [
+			{
+				"level": "advanced",
+				"skill": "mysticism"
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"bonus1": {
+					"type": "SPELL",
+					"subtype": "spell.deathRipple",
+					"val": 1
+				},
+				"bonus2": {
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "rn092_birdStalker",
+							"includeUpgrades": true
+						}
+					],
+					"subtype": "spell.deathRipple",
+					"type": "SPELL_IMMUNITY",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"bonus3": {
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "rn092_stag",
+							"includeUpgrades": true
+						}
+					],
+					"subtype": "spell.deathRipple",
+					"type": "SPELL_IMMUNITY",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		},
+		"texts": {
+			"biography": "Leshy is a defending druid of forest creatures who believes in protection through the spread of death.",
+			"name": "Leshy",
+			"specialty": {
+				"description": "Bird Stalkers, Sky Hunters and all three Stag forms in the hero’s army are immune to Death Ripple (normal spell immunity). Starts with Death Ripple.",
+				"name": "Death",
+				"tooltip": "Bird Stalkers, Sky Hunters and all three Stag forms in the hero’s army are immune to Death Ripple (normal spell immunity). Starts with Death Ripple."
+			}
+		}
+	}
+}

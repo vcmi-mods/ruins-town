@@ -1,2 +1,12 @@
 {
+  "hero.ruins-town.02rn_gobni.specialty.description": "Kokatrice / Děsivá kokatrice: +1 k rychlosti; +20 % k útoku a obraně za každé 2 celé úrovně hrdiny.",
+  "hero.ruins-town.02rn_gobni.specialty.tooltip": "Kokatrice / Děsivá kokatrice: +1 k rychlosti; +20 % k útoku a obraně za každé 2 celé úrovně hrdiny.",
+  "hero.ruins-town.05rn_herian.specialty.description": "Stopař / Lovec: +1 k rychlosti; +20 % k útoku a obraně za každé 3 celé úrovně hrdiny.",
+  "hero.ruins-town.05rn_herian.specialty.tooltip": "Stopař / Lovec: +1 k rychlosti; +20 % k útoku a obraně za každé 3 celé úrovně hrdiny.",
+  "hero.ruins-town.06rn_hughes.specialty.description": "Divoký muž / Kmenový náčelník: +1 k rychlosti; +10 % k útoku a obraně za každé 1 celé úrovně hrdiny.",
+  "hero.ruins-town.06rn_hughes.specialty.tooltip": "Divoký muž / Kmenový náčelník: +1 k rychlosti; +10 % k útoku a obraně za každé 1 celé úrovně hrdiny.",
+  "hero.ruins-town.rn_mogh.specialty.description": "Wendigo / Divoký wendigo: +1 k rychlosti; +20 % k útoku a obraně za každé 6 celé úrovně hrdiny.",
+  "hero.ruins-town.rn_mogh.specialty.tooltip": "Wendigo / Divoký wendigo: +1 k rychlosti; +20 % k útoku a obraně za každé 6 celé úrovně hrdiny.",
+  "hero.ruins-town.rn_neit.specialty.description": "Peryton / Velký peryton: +1 k rychlosti; +20 % k útoku a obraně za každé 5 celé úrovně hrdiny.",
+  "hero.ruins-town.rn_neit.specialty.tooltip": "Peryton / Velký peryton: +1 k rychlosti; +20 % k útoku a obraně za každé 5 celé úrovně hrdiny."
 }

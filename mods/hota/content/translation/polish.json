@@ -1,8 +1,8 @@
 {
-	"hero.ruins-town.16rn_woden.specialty.description": "Zwiększa o 5% zdolność {tłumienia} za każdy osiągnięty poziom doświadczenia.",
-	"hero.ruins-town.16rn_woden.specialty.name": "Tłumienie",
-	"hero.ruins-town.16rn_woden.specialty.tooltip": "Premia do zdolności: Tłumienie",
-	"hero.ruins-town.15rn_thar.specialty.name": "Spowolnienie",
-	"hero.ruins-town.15rn_thar.specialty.description": "Wszystkie jednostki w armii bohatera są odporne na Spowolnienie. Bohater rozpoczyna grę ze znajomością zaklęcia Spowolnienie na poziomie zaawansowanym.",
-	"hero.ruins-town.15rn_thar.specialty.tooltip": "Premia do zaklęcia: Spowolnienie"
+  "hero.ruins-town.16rn_woden.specialty.description": "Zwiększa skuteczność umiejętności Zakłócanie o 5% za każdy poziom bohatera.",
+  "hero.ruins-town.16rn_woden.specialty.name": "Zakłócanie",
+  "hero.ruins-town.16rn_woden.specialty.tooltip": "Premia do umiejętności: Zakłócanie",
+  "hero.ruins-town.15rn_thar.specialty.name": "Spowolnienie",
+  "hero.ruins-town.15rn_thar.specialty.description": "Rzuca Spowolnienie co najmniej na poziomie zaawansowanym. Własna armia jest odporna na Spowolnienie. Zaczyna z tym zaklęciem.",
+  "hero.ruins-town.15rn_thar.specialty.tooltip": "Rzuca Spowolnienie co najmniej na poziomie zaawansowanym. Własna armia jest odporna na Spowolnienie. Zaczyna z tym zaklęciem."
 }

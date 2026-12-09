@@ -1,0 +1,907 @@
+{
+  "rn_teutates": {
+    "army": [
+      {
+        "creature": "rn_pygmy",
+        "max": 25,
+        "min": 20
+      },
+      {
+        "creature": "rn_pygmy",
+        "max": 15,
+        "min": 10
+      },
+      {
+        "creature": "rn_pygmySurvivor",
+        "max": 10,
+        "min": 5
+      }
+    ],
+    "class": "rn_hunter",
+    "battleImage": "ruins/heroes/teutates/battle.def",
+    "images": {
+      "large": "ruins/heroes/teutates/large.png",
+      "small": "ruins/heroes/teutates/small.png",
+      "specialtyLarge": "ruins/heroes/teutates/slarge.png",
+      "specialtySmall": "ruins/heroes/teutates/ssmall.png"
+    },
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "leadership"
+      },
+      {
+        "level": "basic",
+        "skill": "offence"
+      }
+    ],
+    "specialty": {
+      "creature": "rn_pygmy"
+    },
+    "texts": {
+      "biography": "In a tribe of Pygmies or you inherit the leadership or you take. Teutates knew what to do. 'Leader' and 'fighter' in the language of the Pygmies is the same word.",
+      "name": "Teutates",
+      "specialty": {
+        "description": "Pygmy / Pygmy Survivor: +1 Speed; +5% Attack and Defense per 1 full hero level.",
+        "name": "Pygmy",
+        "tooltip": "Pygmy / Pygmy Survivor: +1 Speed; +5% Attack and Defense per 1 full hero level."
+      }
+    }
+  },
+  "rn_nodens": {
+    "army": [
+      {
+        "creature": "rn_tracker",
+        "max": 25,
+        "min": 18
+      },
+      {
+        "creature": "rn_tracker",
+        "max": 10,
+        "min": 7
+      },
+      {
+        "creature": "rn_veteranTracker",
+        "max": 7,
+        "min": 5
+      }
+    ],
+    "class": "rn_hunter",
+    "battleImage": "ruins/heroes/nodens/battle.def",
+    "spellbook": [
+      "slow"
+    ],
+    "images": {
+      "large": "ruins/heroes/nodens/large.png",
+      "small": "ruins/heroes/nodens/small.png",
+      "specialtyLarge": "ruins/heroes/nodens/slarge.png",
+      "specialtySmall": "ruins/heroes/nodens/ssmall.png"
+    },
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "earthMagic"
+      },
+      {
+        "level": "basic",
+        "skill": "resistance"
+      }
+    ],
+    "specialty": {
+      "creature": "rn_tracker"
+    },
+    "texts": {
+      "biography": "Native, chief and shaman of the Lost Plateau, Nodens knows how to manage his resources and the lives of his subordinates.",
+      "name": "Nodens",
+      "specialty": {
+        "description": "Tracker / Veteran Tracker: +1 Speed; +5% Attack and Defense per 2 full hero levels.",
+        "name": "Tracker",
+        "tooltip": "Tracker / Veteran Tracker: +1 Speed; +5% Attack and Defense per 2 full hero levels."
+      }
+    }
+  },
+  "rn_langley": {
+    "army": [
+      {
+        "creature": "rn_cockatrice",
+        "max": 5,
+        "min": 3
+      },
+      {
+        "creature": "rn_cockatrice",
+        "max": 5,
+        "min": 3
+      },
+      {
+        "creature": "rn_direCockatrice",
+        "max": 3,
+        "min": 2
+      }
+    ],
+    "class": "rn_hermit",
+    "battleImage": "ruins/heroes/langley/battle.def",
+    "images": {
+      "large": "ruins/heroes/langley/large.png",
+      "small": "ruins/heroes/langley/small.png",
+      "specialtyLarge": "ruins/heroes/langley/slarge.png",
+      "specialtySmall": "ruins/heroes/langley/ssmall.png"
+    },
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "wisdom"
+      },
+      {
+        "level": "basic",
+        "skill": "intelligence"
+      }
+    ],
+    "specialty": {
+      "creature": "rn_cockatrice"
+    },
+    "texts": {
+      "biography": "Ornithologist many years away from contact with civilization, Langley was fascinated to encounter the deadly beauty of the cockatrices. He learned his habits, his characteristics and especially how not to be a victim of penetrating gaze.",
+      "name": "Langley",
+      "specialty": {
+        "description": "Cockatrice / Dire Cockatrice: +1 Speed; +5% Attack and Defense per 3 full hero levels.",
+        "name": "Cockatrice",
+        "tooltip": "Cockatrice / Dire Cockatrice: +1 Speed; +5% Attack and Defense per 3 full hero levels."
+      }
+    }
+  },
+  "rn_thar": {
+    "army": [
+      {
+        "creature": "rn_pygmy",
+        "max": 20,
+        "min": 15
+      },
+      {
+        "creature": "rn_tracker",
+        "max": 10,
+        "min": 7
+      },
+      {
+        "creature": "rn_pygmy",
+        "max": 15,
+        "min": 10
+      }
+    ],
+    "class": "rn_hunter",
+    "battleImage": "ruins/heroes/thar/battle.def",
+    "images": {
+      "large": "ruins/heroes/thar/large.png",
+      "small": "ruins/heroes/thar/small.png",
+      "specialtyLarge": "ruins/heroes/thar/slarge.png",
+      "specialtySmall": "ruins/heroes/thar/ssmall.png"
+    },
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "leadership"
+      },
+      {
+        "level": "basic",
+        "skill": "armorer"
+      }
+    ],
+    "specialty": {
+      "creature": "rn_walkingStones",
+      "bonuses": {
+        "miner": {
+          "subtype": "resource.ore",
+          "type": "GENERATE_RESOURCE",
+          "val": 2,
+          "valueType": "BASE_NUMBER"
+        },
+        "stoneGolem": {
+          "limiters": [
+            {
+              "type": "CREATURE_TYPE_LIMITER",
+              "creature": "stoneGolem",
+              "includeUpgrades": false
+            }
+          ],
+          "type": "STACKS_SPEED",
+          "val": 1
+        }
+      }
+    },
+    "texts": {
+      "biography": "Thar is a cowardly stone golem that one day was part of the walls of the ruins, but that preferred not to leave for the fight when the opportunity arose. Instead he urged his stone companions to feed the fervor of battle from a distance.",
+      "name": "Thar",
+      "specialty": {
+        "description": "Generates 2 ore per day. Walking Stones and Colossus gain +1 Speed and +5% Attack and Defense per 7 full hero levels. Iron Golems (not Stone Golems) gain +1 Speed.",
+        "name": "Rocks",
+        "tooltip": "Generates 2 ore per day. Walking Stones and Colossus gain +1 Speed and +5% Attack and Defense per 7 full hero levels. Iron Golems (not Stone Golems) gain +1 Speed."
+      }
+    }
+  },
+  "rn_bellona": {
+    "army": [
+      {
+        "creature": "rn_pygmy",
+        "max": 20,
+        "min": 12
+      },
+      {
+        "creature": "rn_pygmy",
+        "max": 15,
+        "min": 10
+      },
+      {
+        "creature": "rn_pygmySurvivor",
+        "max": 15,
+        "min": 12
+      }
+    ],
+    "female": true,
+    "class": "rn_hunter",
+    "battleImage": "ruins/heroes/bellona/battle.def",
+    "images": {
+      "large": "ruins/heroes/bellona/large.png",
+      "small": "ruins/heroes/bellona/small.png",
+      "specialtyLarge": "ruins/heroes/bellona/slarge.png",
+      "specialtySmall": "ruins/heroes/bellona/ssmall.png"
+    },
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "offence"
+      },
+      {
+        "level": "basic",
+        "skill": "tactics"
+      }
+    ],
+    "specialty": {
+      "secondary": "offence",
+      "stepSize": 5
+    },
+    "texts": {
+      "biography": "Daughter of a funky pygmy warrior and a human villager, Bellona bears an unusual beauty to her people. Attribute that becomes a burden when having to prove to be as good in combat as any other.",
+      "name": "Bellona",
+      "specialty": {
+        "description": "Secondary Skill Bonus: Offence",
+        "name": "Offence",
+        "tooltip": "{Offence}\r\n\r\nReceives a 5% per level bonus to Offence skill percentage."
+      }
+    }
+  },
+  "rn_grim": {
+    "army": [
+      {
+        "creature": "rn_pygmy",
+        "max": 25,
+        "min": 20
+      },
+      {
+        "creature": "rn_tracker",
+        "max": 15,
+        "min": 10
+      },
+      {
+        "creature": "rn_tracker",
+        "max": 12,
+        "min": 7
+      }
+    ],
+    "class": "rn_hunter",
+    "battleImage": "ruins/heroes/grim/battle.def",
+    "images": {
+      "large": "ruins/heroes/grim/large.png",
+      "small": "ruins/heroes/grim/small.png",
+      "specialtyLarge": "ruins/heroes/grim/slarge.png",
+      "specialtySmall": "ruins/heroes/grim/ssmall.png"
+    },
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "pathfinding"
+      },
+      {
+        "level": "basic",
+        "skill": "armorer"
+      }
+    ],
+    "specialty": {
+      "bonuses": {
+        "pathfinding": {
+          "type": "ROUGH_TERRAIN_DISCOUNT",
+          "val": 5,
+          "valueType": "PERCENT_TO_TARGET_TYPE",
+          "targetSourceType": "SECONDARY_SKILL",
+          "targetSourceID": "pathfinding",
+          "updater": "TIMES_HERO_LEVEL"
+        }
+      }
+    },
+    "texts": {
+      "biography": "A bushman specialized in tracking their prey. Hunter by nature since he was young, his routine taught him that part of the job is to resist adversity. Thick skin lasts longer!",
+      "name": "Grim",
+      "specialty": {
+        "description": "Secondary Skill Bonus: Pathfinding",
+        "name": "Pathfinding",
+        "tooltip": "{Pathfinding}\r\n\r\nReceives a 5% per level bonus to Pathfinding skill percentage."
+      }
+    }
+  },
+  "rn_gobni": {
+    "army": [
+      {
+        "creature": "rn_pygmy",
+        "max": 22,
+        "min": 17
+      },
+      {
+        "creature": "ballista",
+        "max": 1,
+        "min": 1
+      },
+      {
+        "creature": "rn_pygmy",
+        "max": 18,
+        "min": 13
+      }
+    ],
+    "class": "rn_hunter",
+    "battleImage": "ruins/heroes/gobni/battle.def",
+    "images": {
+      "large": "ruins/heroes/gobni/large.png",
+      "small": "ruins/heroes/gobni/small.png",
+      "specialtyLarge": "ruins/heroes/gobni/slarge.png",
+      "specialtySmall": "ruins/heroes/gobni/ssmall.png"
+    },
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "artillery"
+      },
+      {
+        "level": "basic",
+        "skill": "scouting"
+      }
+    ],
+    "specialty": {
+      "creature": "ballista"
+    },
+    "texts": {
+      "biography": "Master of survival and trainer. No one comes near your hut without warning and whole.",
+      "name": "Gobni",
+      "specialty": {
+        "description": "Ballista: +5% Attack and Defense per 5 full hero levels.",
+        "name": "Ballista",
+        "tooltip": "Ballista: +5% Attack and Defense per 5 full hero levels."
+      }
+    }
+  },
+  "rn_rhea": {
+    "army": [
+      {
+        "creature": "rn_pygmy",
+        "max": 25,
+        "min": 20
+      },
+      {
+        "creature": "rn_tracker",
+        "max": 5,
+        "min": 3
+      },
+      {
+        "creature": "rn_pygmy",
+        "max": 10,
+        "min": 5
+      }
+    ],
+    "female": true,
+    "class": "rn_hermit",
+    "battleImage": "ruins/heroes/rhea/battle.def",
+    "spellbook": [
+      "magicArrow"
+    ],
+    "images": {
+      "large": "ruins/heroes/rhea/large.png",
+      "small": "ruins/heroes/rhea/small.png",
+      "specialtyLarge": "ruins/heroes/rhea/slarge.png",
+      "specialtySmall": "ruins/heroes/rhea/ssmall.png"
+    },
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "sorcery"
+      },
+      {
+        "level": "basic",
+        "skill": "mysticism"
+      }
+    ],
+    "specialty": {
+      "secondary": "sorcery",
+      "stepSize": 5
+    },
+    "texts": {
+      "biography": "Banned from her village for practicing witchcraft, Rhea used her gift to survive in the perilous depths of the forests. She never saw magic as something wrong. It's fun, it's survival, and she's always been good at it.",
+      "name": "Rhea",
+      "specialty": {
+        "description": "{Sorcery}\r\nSorcery skill increased 5% for every hero level.",
+        "name": "Sorcery",
+        "tooltip": "Sorcery skill increased 5% for every hero level."
+      }
+    }
+  },
+  "rn_horae": {
+    "army": [
+      {
+        "creature": "rn_tracker",
+        "max": 12,
+        "min": 7
+      },
+      {
+        "creature": "rn_pygmy",
+        "max": 10,
+        "min": 8
+      },
+      {
+        "creature": "rn_pygmy",
+        "max": 12,
+        "min": 8
+      }
+    ],
+    "class": "rn_hermit",
+    "spellbook": [
+      "earthquake"
+    ],
+    "battleImage": "ruins/heroes/horae/battle.def",
+    "images": {
+      "large": "ruins/heroes/horae/large.png",
+      "small": "ruins/heroes/horae/small.png",
+      "specialtyLarge": "ruins/heroes/horae/slarge.png",
+      "specialtySmall": "ruins/heroes/horae/ssmall.png"
+    },
+    "skills": [
+      {
+        "level": "advanced",
+        "skill": "earthMagic"
+      }
+    ],
+    "specialty": {
+      "bonuses": {
+        "maxEarthquake": {
+          "type": "SPELL",
+          "subtype": "spell.earthquake",
+          "val": 3,
+          "valueType": "AT_LEAST"
+        }
+      }
+    },
+    "texts": {
+      "biography": "Horae is a fanatic druid who does not believe in unnatural buildings. If we come from the land, there is no reason to create barriers between us.",
+      "name": "Horae",
+      "specialty": {
+        "description": "{Earthquake}\r\nMaxed earthquake spell.",
+        "name": "Earthquake",
+        "tooltip": "Maxed earthquake spell. Starts with earthquake."
+      }
+    }
+  },
+  "rn_myra": {
+    "army": [
+      {
+        "creature": "firstAidTent",
+        "max": 1,
+        "min": 1
+      },
+      {
+        "creature": "rn_pygmy",
+        "max": 33,
+        "min": 25
+      },
+      {
+        "creature": "rn_tracker",
+        "max": 15,
+        "min": 12
+      }
+    ],
+    "female": true,
+    "class": "rn_hermit",
+    "battleImage": "ruins/heroes/myra/battle.def",
+    "spellbook": [
+      "cure"
+    ],
+    "images": {
+      "large": "ruins/heroes/myra/large.png",
+      "small": "ruins/heroes/myra/small.png",
+      "specialtyLarge": "ruins/heroes/myra/slarge.png",
+      "specialtySmall": "ruins/heroes/myra/ssmall.png"
+    },
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "firstAid"
+      },
+      {
+        "level": "basic",
+        "skill": "earthMagic"
+      }
+    ],
+    "specialty": {
+      "secondary": "firstAid",
+      "stepSize": 5
+    },
+    "texts": {
+      "biography": "Myra learned from her mother the efficiency of plants to feed her siblings, heal the wounds and even eliminate those who threaten you. Today, she knows how to do it, and she did it more than once.",
+      "name": "Myra",
+      "specialty": {
+        "description": "Secondary Skill Bonus: First Aid",
+        "name": "First Aid",
+        "tooltip": "{First Aid}\r\n\r\nReceives a 5% per level bonus to First Aid skill percentage."
+      }
+    }
+  },
+  "rn_mabon": {
+    "army": [
+      {
+        "creature": "ammoCart",
+        "max": 1,
+        "min": 1
+      },
+      {
+        "creature": "rn_pygmy",
+        "max": 25,
+        "min": 20
+      },
+      {
+        "creature": "rn_pygmy",
+        "max": 25,
+        "min": 20
+      }
+    ],
+    "class": "rn_hunter",
+    "battleImage": "ruins/heroes/mabon/battle.def",
+    "images": {
+      "large": "ruins/heroes/mabon/large.png",
+      "small": "ruins/heroes/mabon/small.png",
+      "specialtyLarge": "ruins/heroes/mabon/slarge.png",
+      "specialtySmall": "ruins/heroes/mabon/ssmall.png"
+    },
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "luck"
+      },
+      {
+        "level": "basic",
+        "skill": "diplomacy"
+      }
+    ],
+    "specialty": {
+      "bonuses": {
+        "gold": {
+          "subtype": "resource.gold",
+          "type": "GENERATE_RESOURCE",
+          "val": 350
+        }
+      }
+    },
+    "texts": {
+      "biography": "A gardener proud of his seedlings, the spreading of a decelerated life and peaceful coexistence. Probably influenced by his supernatural luck that guarantees surprises in his days and blossoming of his plants.",
+      "name": "Mabon",
+      "specialty": {
+        "description": "{Gold}\r\n+350 Gold each day",
+        "name": "+350 Gold",
+        "tooltip": "Increases kingdom's income by 350 gold per day."
+      }
+    }
+  },
+  "rn_kali": {
+    "army": [
+      {
+        "creature": "rn_pygmy",
+        "max": 25,
+        "min": 20
+      },
+      {
+        "creature": "rn_tracker",
+        "max": 5,
+        "min": 3
+      },
+      {
+        "creature": "rn_pygmy",
+        "max": 17,
+        "min": 12
+      }
+    ],
+    "female": true,
+    "class": "rn_hermit",
+    "battleImage": "ruins/heroes/kali/battle.def",
+    "spellbook": [
+      "visions",
+      "sacrifice"
+    ],
+    "images": {
+      "large": "ruins/heroes/kali/large.png",
+      "small": "ruins/heroes/kali/small.png",
+      "specialtyLarge": "ruins/heroes/kali/slarge.png",
+      "specialtySmall": "ruins/heroes/kali/ssmall.png"
+    },
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "fireMagic"
+      },
+      {
+        "level": "basic",
+        "skill": "mysticism"
+      }
+    ],
+    "specialty": {
+      "bonuses": {
+        "maxSacrifice": {
+          "type": "SPELL",
+          "subtype": "spell.sacrifice",
+          "val": 3,
+          "valueType": "AT_LEAST"
+        }
+      }
+    },
+    "texts": {
+      "biography": "Priestess of the temple, Kali was responsible for the sacrifices to calm the fury of the lord of the flame. It was not always enough, but your belief remains focused.",
+      "name": "Kali",
+      "specialty": {
+        "description": "Maxed Sacrifice.",
+        "name": "Sacrifice",
+        "tooltip": "{Sacrifice}\r\n\r\nMaxed Sacrifice spell. Start with Sacrifice."
+      }
+    }
+  },
+  "rn_cerri": {
+    "army": [
+      {
+        "creature": "rn_pygmy",
+        "max": 20,
+        "min": 15
+      },
+      {
+        "creature": "rn_tracker",
+        "max": 8,
+        "min": 4
+      },
+      {
+        "creature": "rn_cockatrice",
+        "max": 5,
+        "min": 2
+      }
+    ],
+    "female": true,
+    "class": "rn_hermit",
+    "battleImage": "ruins/heroes/cerri/battle.def",
+    "images": {
+      "large": "ruins/heroes/cerri/large.png",
+      "small": "ruins/heroes/cerri/small.png",
+      "specialtyLarge": "ruins/heroes/cerri/slarge.png",
+      "specialtySmall": "ruins/heroes/cerri/ssmall.png"
+    },
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "mysticism"
+      },
+      {
+        "level": "basic",
+        "skill": "earthMagic"
+      }
+    ],
+    "specialty": {
+      "creature": "rn_witch"
+    },
+    "texts": {
+      "biography": "Cerri made his witchcraft the key to seizing the power of his region. Born for a leader does not taste the same as taking it by force.",
+      "name": "Cerri",
+      "specialty": {
+        "description": "Forest Witch / Priestess: +1 Speed; +5% Attack and Defense per 5 full hero levels.",
+        "name": "Witch",
+        "tooltip": "Forest Witch / Priestess: +1 Speed; +5% Attack and Defense per 5 full hero levels."
+      }
+    }
+  },
+  "rn_kawa": {
+    "army": [
+      {
+        "creature": "rn_tracker",
+        "max": 10,
+        "min": 5
+      },
+      {
+        "creature": "rn_tracker",
+        "max": 4,
+        "min": 2
+      },
+      {
+        "creature": "rn_veteranTracker",
+        "max": 3,
+        "min": 2
+      }
+    ],
+    "female": true,
+    "class": "rn_hermit",
+    "battleImage": "ruins/heroes/kawa/battle.def",
+    "spellbook": [
+      "forceField"
+    ],
+    "images": {
+      "large": "ruins/heroes/kawa/large.png",
+      "small": "ruins/heroes/kawa/small.png",
+      "specialtyLarge": "ruins/heroes/kawa/slarge.png",
+      "specialtySmall": "ruins/heroes/kawa/ssmall.png"
+    },
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "wisdom"
+      },
+      {
+        "level": "basic",
+        "skill": "tactics"
+      }
+    ],
+    "specialty": {
+      "bonuses": {
+        "forcefield": {
+          "type": "SPELL",
+          "subtype": "spell.forceField",
+          "val": 3,
+          "valueType": "AT_LEAST"
+        },
+        "solitary": {
+          "limiters": [
+            {
+              "type": "CREATURE_TYPE_LIMITER",
+              "creature": "rn_tracker",
+              "includeUpgrades": true
+            }
+          ],
+          "type": "NO_WALL_PENALTY"
+        },
+        "witch": {
+          "limiters": [
+            {
+              "type": "CREATURE_TYPE_LIMITER",
+              "creature": "rn_witch",
+              "includeUpgrades": true
+            }
+          ],
+          "type": "NO_WALL_PENALTY"
+        }
+      }
+    },
+    "texts": {
+      "biography": "Kawa is the incarnation of trickery and self preservation. A druid who firmly believes in hand-to-hand combat as dispensable and outdated. Through its charms seeks to favor the legitimate snipers of nature.",
+      "name": "Kawa",
+      "specialty": {
+        "description": "Casts Force Field at Expert mastery. Trackers, Veteran Trackers, Forest Witches and Priestesses in this hero’s army ignore the wall penalty.",
+        "name": "Wall knowledge",
+        "tooltip": "Casts Force Field at Expert mastery. Trackers, Veteran Trackers, Forest Witches and Priestesses in this hero’s army ignore the wall penalty."
+      }
+    }
+  },
+  "rn_huldra": {
+    "army": [
+      {
+        "creature": "rn_pygmy",
+        "max": 25,
+        "min": 20
+      },
+      {
+        "creature": "rn_tracker",
+        "max": 7,
+        "min": 3
+      },
+      {
+        "creature": "rn_pygmy",
+        "max": 17,
+        "min": 7
+      }
+    ],
+    "female": true,
+    "class": "rn_hermit",
+    "battleImage": "ruins/heroes/huldra/battle.def",
+    "spellbook": [
+      "hypnotize"
+    ],
+    "images": {
+      "large": "ruins/heroes/huldra/large.png",
+      "small": "ruins/heroes/huldra/small.png",
+      "specialtyLarge": "ruins/heroes/huldra/slarge.png",
+      "specialtySmall": "ruins/heroes/huldra/ssmall.png"
+    },
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "wisdom"
+      },
+      {
+        "level": "basic",
+        "skill": "logistics"
+      }
+    ],
+    "specialty": {
+      "bonuses": {
+        "hypnotize": {
+          "type": "SPELL",
+          "subtype": "spell.hypnotize",
+          "val": 3,
+          "valueType": "AT_LEAST"
+        }
+      }
+    },
+    "texts": {
+      "biography": "A nature spirit of great beauty, who hypnotizes men and seduces them into the depths of the forest.",
+      "name": "Huldra",
+      "specialty": {
+        "description": "Casts Hypnotize at Expert mastery. Starts with Hypnotize.",
+        "name": "Hypnotize",
+        "tooltip": "Casts Hypnotize at Expert mastery. Starts with Hypnotize."
+      }
+    }
+  },
+  "rn_faye": {
+    "army": [
+      {
+        "creature": "rn_pygmy",
+        "max": 25,
+        "min": 20
+      },
+      {
+        "creature": "rn_tracker",
+        "max": 15,
+        "min": 10
+      },
+      {
+        "creature": "rn_pygmy",
+        "max": 17,
+        "min": 12
+      }
+    ],
+    "female": true,
+    "class": "rn_hermit",
+    "battleImage": "ruins/heroes/faye/battle.def",
+    "spellbook": [
+      "haste"
+    ],
+    "images": {
+      "large": "ruins/heroes/faye/large.png",
+      "small": "ruins/heroes/faye/small.png",
+      "specialtyLarge": "ruins/heroes/faye/slarge.png",
+      "specialtySmall": "ruins/heroes/faye/ssmall.png"
+    },
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "airMagic"
+      },
+      {
+        "level": "basic",
+        "skill": "diplomacy"
+      }
+    ],
+    "specialty": {
+      "bonuses": {
+        "maxHaste": {
+          "type": "SPELL",
+          "subtype": "spell.haste",
+          "val": 3,
+          "valueType": "AT_LEAST"
+        }
+      }
+    },
+    "texts": {
+      "biography": "She fled as a child to live in the forests at the foot of the great mountain calling herself daughter of the breeze. She shaped her youth with the words of the wind and made her learning and skills.",
+      "name": "Faye",
+      "specialty": {
+        "description": "{Haste}\r\nMaxed effect Haste.",
+        "name": "Haste",
+        "tooltip": "Maxed effect Haste. Starts with Haste."
+      }
+    }
+  }
+}

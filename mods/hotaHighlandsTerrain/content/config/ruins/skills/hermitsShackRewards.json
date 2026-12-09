@@ -8,18 +8,18 @@
 							"noneOf" : [
 								{
 									"secondary" : {
-										"evasion" : 3
+										"ruins-town:evasion" : 3
 									}
 								}
 							],
 							"secondary" : {
-								"evasion" : 1
+								"ruins-town:evasion" : 1
 							}
 						},
 						"secondary" : {
-							"evasion" : 1
+							"ruins-town:evasion" : 1
 						},
-						"message" : "{Hermit's Shack}\n\nOn entering the shack you see nobody home, but the walls appear lined with pages from scholarly books. You copy some useful informations from a sheet near the fireplace."
+						"message" : "{Hermit's Shack}\n\nOn entering the shack you see nobody home, but the walls appear lined with pages from scholarly books. You copy some useful information from a sheet near the fireplace."
 					}
 				}
 			}
