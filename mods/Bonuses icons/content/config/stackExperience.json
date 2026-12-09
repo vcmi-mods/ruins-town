@@ -1,286 +1,286 @@
 {
-  "ruins-town:rn_creature_lvl2": {
-    "stackExperience#override": [
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "attack"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "defence"
-        },
-        "values": [
-          0,
-          0,
-          1,
-          1,
-          2,
-          2,
-          2,
-          3,
-          3,
-          4
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACK_HEALTH",
-          "valueType": "PERCENT_TO_BASE"
-        },
-        "values": [
-          3,
-          7,
-          10,
-          14,
-          17,
-          21,
-          24,
-          28,
-          31,
-          35
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMin"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMax"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACKS_SPEED"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "SPELL_AFTER_ATTACK",
-          "subtype": "stoneGaze"
-        },
-        "values": [
-          3,
-          6,
-          9,
-          12,
-          15,
-          18,
-          21,
-          24,
-          27,
-          30
-        ]
-      }
-    ]
-  },
-  "ruins-town:rn_creature_lvl2_up": {
-    "stackExperience#override": [
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "attack"
-        },
-        "values": [
-          0,
-          0,
-          1,
-          1,
-          2,
-          2,
-          2,
-          3,
-          3,
-          4
-        ]
-      },
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "defence"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACK_HEALTH",
-          "valueType": "PERCENT_TO_BASE"
-        },
-        "values": [
-          2,
-          5,
-          7,
-          10,
-          12,
-          15,
-          17,
-          20,
-          22,
-          25
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMin"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMax"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACKS_SPEED"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1
-        ]
-      },
-      {
-        "bonus": {
-          "type": "SPELL_AFTER_ATTACK",
-          "subtype": "paralyze",
-          "addInfo": [
-            3,
-            2
-          ],
-          "icon": "bonuses_ruins/paralysisattack.png"
-        },
-        "values": [
-          2,
-          4,
-          6,
-          8,
-          10,
-          12,
-          14,
-          16,
-          18,
-          20
-        ]
-      },
-      {
-        "bonus": {
-          "type": "BATTLE_EVENT_TRIGGER",
-          "subtype": "deathStare",
-          "addInfo": {
-            "situation": "melee"
-          }
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      }
-    ]
-  }
+	"ruins-town:rn_creature_lvl2" : {
+		"stackExperience#override" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH",
+					"valueType" : "PERCENT_TO_BASE"
+				},
+				"values" : [
+					3,
+					7,
+					10,
+					14,
+					17,
+					21,
+					24,
+					28,
+					31,
+					35
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					1
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					1
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "SPELL_AFTER_ATTACK",
+					"subtype" : "stoneGaze"
+				},
+				"values" : [
+					3,
+					6,
+					9,
+					12,
+					15,
+					18,
+					21,
+					24,
+					27,
+					30
+				]
+			}
+		]
+	},
+	"ruins-town:rn_creature_lvl2_up" : {
+		"stackExperience#override" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH",
+					"valueType" : "PERCENT_TO_BASE"
+				},
+				"values" : [
+					2,
+					5,
+					7,
+					10,
+					12,
+					15,
+					17,
+					20,
+					22,
+					25
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					1
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "SPELL_AFTER_ATTACK",
+					"subtype" : "paralyze",
+					"addInfo" : [
+						3,
+						2
+					],
+					"icon" : "bonuses_ruins/paralysisattack.png"
+				},
+				"values" : [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "deathStare",
+					"addInfo" : {
+						"situation" : "melee"
+					}
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			}
+		]
+	}
 }

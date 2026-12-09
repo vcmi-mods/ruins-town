@@ -1,81 +1,81 @@
 {
-  "rn_creature_lvl4_up": {
-    "name": {
-      "singular": "Eldritch Kelpie",
-      "plural": "Eldritch Kelpies"
-    },
-    "level": 4,
-    "special": false,
-    "faction": "ruins",
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 340
-    },
-    "fightValue": 490,
-    "aiValue": 530,
-    "growth": 5,
-    "attack": 9,
-    "defense": 11,
-    "hitPoints": 40,
-    "shots": 0,
-    "speed": 7,
-    "damage": {
-      "min": 7,
-      "max": 9
-    },
-    "spellPoints": 50,
-    "advMapAmount": {
-      "max": 15,
-      "min": 12
-    },
-    "doubleWide": true,
-    "abilities": {
-      "spirit": {
-        "type": "NON_LIVING"
-      },
-      "slow": {
-        "type": "SPELL_AFTER_ATTACK",
-        "subtype": "rn_seaweedGrapple",
-        "val": 50,
-        "addInfo": 3
-      },
-      "reduction": {
-        "type": "SPELL_DAMAGE_REDUCTION",
-        "subtype": "water",
-        "val": 100
-      },
-      "immunity": {
-        "type": "NEGATIVE_EFFECTS_IMMUNITY",
-        "subtype": "water",
-        "description": "{Bad Water Immunity}\nEldritch Kelpies are immune to all negative water spells.",
-        "icon": "icons/e_spwater1.png"
-      }
-    },
-    "hasDoubleWeek": false,
-    "graphics": {
-      "animation": "ruins/creatures/battle/lvl4_up.def",
-      "map": "ruins/creatures/adventure/lvl4_up.def",
-      "iconSmall": "ruins/creatures/icon/lvl4_up",
-      "iconLarge": "ruins/creatures/portrait/lvl4_up",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1,
-        "idle": 10.0,
-        "attack": 1
-      }
-    },
-    "sound": {
-      "attack": "ruins/lvl4/KelpiesATTK.wav",
-      "defend": "ruins/lvl4/KelpiesDFND.wav",
-      "killed": "ruins/lvl4/KelpiesKILL.wav",
-      "move": "ruins/lvl4/KelpiesMOVE.wav",
-      "shoot": "WUNCSHOT.wav",
-      "wince": "ruins/lvl4/KelpiesWNCE.wav"
-    }
-  }
+	"rn_creature_lvl4_up" : {
+		"name" : {
+			"singular" : "Eldritch Kelpie",
+			"plural" : "Eldritch Kelpies"
+		},
+		"level" : 4,
+		"special" : false,
+		"faction" : "ruins",
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 340
+		},
+		"fightValue" : 490,
+		"aiValue" : 530,
+		"growth" : 5,
+		"attack" : 9,
+		"defense" : 11,
+		"hitPoints" : 40,
+		"shots" : 0,
+		"speed" : 7,
+		"damage" : {
+			"min" : 7,
+			"max" : 9
+		},
+		"spellPoints" : 50,
+		"advMapAmount" : {
+			"max" : 15,
+			"min" : 12
+		},
+		"doubleWide" : true,
+		"abilities" : {
+			"spirit" : {
+				"type" : "NON_LIVING"
+			},
+			"slow" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "rn_seaweedGrapple",
+				"val" : 50,
+				"addInfo" : 3
+			},
+			"reduction" : {
+				"type" : "SPELL_DAMAGE_REDUCTION",
+				"subtype" : "water",
+				"val" : 100
+			},
+			"immunity" : {
+				"type" : "NEGATIVE_EFFECTS_IMMUNITY",
+				"subtype" : "water",
+				"description" : "{Bad Water Immunity}\nEldritch Kelpies are immune to all negative water spells.",
+				"icon" : "icons/e_spwater1.png"
+			}
+		},
+		"hasDoubleWeek" : false,
+		"graphics" : {
+			"animation" : "ruins/creatures/battle/lvl4_up.def",
+			"map" : "ruins/creatures/adventure/lvl4_up.def",
+			"iconSmall" : "ruins/creatures/icon/lvl4_up",
+			"iconLarge" : "ruins/creatures/portrait/lvl4_up",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1,
+				"idle" : 10.0,
+				"attack" : 1
+			}
+		},
+		"sound" : {
+			"attack" : "ruins/lvl4/KelpiesATTK.wav",
+			"defend" : "ruins/lvl4/KelpiesDFND.wav",
+			"killed" : "ruins/lvl4/KelpiesKILL.wav",
+			"move" : "ruins/lvl4/KelpiesMOVE.wav",
+			"shoot" : "WUNCSHOT.wav",
+			"wince" : "ruins/lvl4/KelpiesWNCE.wav"
+		}
+	}
 }

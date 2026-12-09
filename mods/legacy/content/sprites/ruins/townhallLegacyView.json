@@ -1,10 +1,10 @@
 {
-  "basepath": "ruins/frames/",
-  "images": [
-    {
-      "group": 0,
-      "frame": 22,
-      "file": "townhallLegacyView_monument.png"
-    }
-  ]
+	"basepath" : "ruins/frames/",
+	"images" : [
+		{
+			"group" : 0,
+			"frame" : 22,
+			"file" : "townhallLegacyView_monument.png"
+		}
+	]
 }

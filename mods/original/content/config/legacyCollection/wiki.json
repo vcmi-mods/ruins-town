@@ -1,53 +1,53 @@
 {
-  "rn092_pygmy": {
-    "description": "{Pygmy}\n\n{gold|Abilities}\nMelee fighter; no additional innate ability."
-  },
-  "rn092_pygmyWarrior": {
-    "description": "{Pygmy Warrior}\n\n{gold|Abilities}\nMelee fighter; no additional innate ability."
-  },
-  "rn092_birdStalker": {
-    "description": "{Bird Stalker}\n\n{gold|Abilities}\nFlying."
-  },
-  "rn092_skyHunter": {
-    "description": "{Sky Hunter}\n\n{gold|Abilities}\nFlying."
-  },
-  "rn092_stag": {
-    "description": "{Stag}\n\n{gold|Abilities}\nImmune to jousting bonus damage."
-  },
-  "rn092_highStag": {
-    "description": "{High Stag}\n\n{gold|Abilities}\nImmune to jousting bonus damage. Jousting: +5% damage per hex moved before a melee attack."
-  },
-  "rn092_darkStag": {
-    "description": "{Dark Stag}\n\n{gold|Abilities}\nImmune to jousting bonus damage. Jousting: +5% damage per hex moved before a melee attack. Morale at least +1 (subject to morale-blocking effects)."
-  },
-  "rn092_solitary": {
-    "description": "{Solitary}\n\n{gold|Abilities}\nShooter; no melee penalty. Magic Mirror: 10%."
-  },
-  "rn092_hermit": {
-    "description": "{Hermit}\n\n{gold|Abilities}\nShooter; no melee penalty. Magic Mirror: 20%. Can summon Dendroid Guards from eligible fallen creatures once per battle."
-  },
-  "rn092_giantSpider": {
-    "description": "{Giant Spider}\n\n{gold|Abilities}\nNo morale effects. 10% chance to cast Sorrow after attacking."
-  },
-  "rn092_ancientSpider": {
-    "description": "{Ancient Spider}\n\n{gold|Abilities}\nNo morale effects. 15% chance to cast Sorrow after attacking. Fear aura: 10% against living enemy creatures."
-  },
-  "rn092_hippogriff": {
-    "description": "{Hippogriff}\n\n{gold|Abilities}\nFlying. Magic Mirror: 10%."
-  },
-  "rn092_greatHippogriff": {
-    "description": "{Great Hippogriff}\n\n{gold|Abilities}\nFlying. Magic Mirror: 20%. 20% chance to cast Haste on itself before attacking, including retaliation."
-  },
-  "rn092_priestess": {
-    "description": "{Priestess}\n\n{gold|Abilities}\nShooter. Can cast Advanced Prayer once per battle; lasts 2 rounds."
-  },
-  "rn092_highPriestess": {
-    "description": "{High Priestess}\n\n{gold|Abilities}\nShooter. Can cast Expert Prayer once per battle; lasts 2 rounds. 20% chance to cast Curse after attacking."
-  },
-  "rn092_livingStone": {
-    "description": "{Living Stone}\n\n{gold|Abilities}\nNon-living. Reduces Earth spell damage by 100% and all spell damage by 20%; other Earth spell effects are not inherently blocked."
-  },
-  "rn092_livingRuin": {
-    "description": "{Living Ruin}\n\n{gold|Abilities}\nNon-living. Regenerates lost health of the surviving top creature. Immune to negative Earth spell effects; 20% spell damage reduction. Can cast Expert Earthquake once per battle."
-  }
+	"rn092_pygmy" : {
+		"description" : "{Pygmy}\n\n{gold|Abilities}\nMelee fighter; no additional innate ability."
+	},
+	"rn092_pygmyWarrior" : {
+		"description" : "{Pygmy Warrior}\n\n{gold|Abilities}\nMelee fighter; no additional innate ability."
+	},
+	"rn092_birdStalker" : {
+		"description" : "{Bird Stalker}\n\n{gold|Abilities}\nFlying."
+	},
+	"rn092_skyHunter" : {
+		"description" : "{Sky Hunter}\n\n{gold|Abilities}\nFlying."
+	},
+	"rn092_stag" : {
+		"description" : "{Stag}\n\n{gold|Abilities}\nImmune to jousting bonus damage."
+	},
+	"rn092_highStag" : {
+		"description" : "{High Stag}\n\n{gold|Abilities}\nImmune to jousting bonus damage. Jousting: +5% damage per hex moved before a melee attack."
+	},
+	"rn092_darkStag" : {
+		"description" : "{Dark Stag}\n\n{gold|Abilities}\nImmune to jousting bonus damage. Jousting: +5% damage per hex moved before a melee attack. Morale at least +1 (subject to morale-blocking effects)."
+	},
+	"rn092_solitary" : {
+		"description" : "{Solitary}\n\n{gold|Abilities}\nShooter; no melee penalty. Magic Mirror: 10%."
+	},
+	"rn092_hermit" : {
+		"description" : "{Hermit}\n\n{gold|Abilities}\nShooter; no melee penalty. Magic Mirror: 20%. Can summon Dendroid Guards from eligible fallen creatures once per battle."
+	},
+	"rn092_giantSpider" : {
+		"description" : "{Giant Spider}\n\n{gold|Abilities}\nNo morale effects. 10% chance to cast Sorrow after attacking."
+	},
+	"rn092_ancientSpider" : {
+		"description" : "{Ancient Spider}\n\n{gold|Abilities}\nNo morale effects. 15% chance to cast Sorrow after attacking. Fear aura: 10% against living enemy creatures."
+	},
+	"rn092_hippogriff" : {
+		"description" : "{Hippogriff}\n\n{gold|Abilities}\nFlying. Magic Mirror: 10%."
+	},
+	"rn092_greatHippogriff" : {
+		"description" : "{Great Hippogriff}\n\n{gold|Abilities}\nFlying. Magic Mirror: 20%. 20% chance to cast Haste on itself before attacking, including retaliation."
+	},
+	"rn092_priestess" : {
+		"description" : "{Priestess}\n\n{gold|Abilities}\nShooter. Can cast Advanced Prayer once per battle; lasts 2 rounds."
+	},
+	"rn092_highPriestess" : {
+		"description" : "{High Priestess}\n\n{gold|Abilities}\nShooter. Can cast Expert Prayer once per battle; lasts 2 rounds. 20% chance to cast Curse after attacking."
+	},
+	"rn092_livingStone" : {
+		"description" : "{Living Stone}\n\n{gold|Abilities}\nNon-living. Reduces Earth spell damage by 100% and all spell damage by 20%; other Earth spell effects are not inherently blocked."
+	},
+	"rn092_livingRuin" : {
+		"description" : "{Living Ruin}\n\n{gold|Abilities}\nNon-living. Regenerates lost health of the surviving top creature. Immune to negative Earth spell effects; 20% spell damage reduction. Can cast Expert Earthquake once per battle."
+	}
 }

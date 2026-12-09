@@ -238,8 +238,6 @@
 					"z" : 1
 				},
 
-
-
 				"hordeLvl6" : {
 					"animation" : "ruins/buildings/dwellingLvl4",
 					"area" : "ruins/town/area/dwellingLvl4",
@@ -259,8 +257,6 @@
 					"y" : 154,
 					"z" : 2
 				},
-
-
 
 				"dwellingLvl7" : {
 					"animation" : "ruins/buildings/dwellingLvl7",
@@ -284,7 +280,7 @@
 					"border" : "ruins/town/border/well",
 					"x" : 0,
 					"y" : 252,
-					"z" : 1,
+					"z" : 1
 				},
 				"special4" : {
 					"animation" : "ruins/buildings/monument",
@@ -292,7 +288,7 @@
 					"border" : "ruins/town/border/monument",
 					"x" : 471,
 					"y" : 236,
-					"z" : 4,
+					"z" : 4
 				},
 				"grail" : {
 					"animation" : "ruins/buildings/grail",
@@ -302,7 +298,6 @@
 					"y" : 130,
 					"z" : 1
 				},
-
 
 				"dwellingAlternateLvl5" : {
 					"animation" : "ruins/buildings/dwellingLvl5",

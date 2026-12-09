@@ -1,48 +1,48 @@
 {
-	"rn092_taloc": {
-		"army": [
+	"rn092_taloc" : {
+		"army" : [
 			{
-				"creature": "rn092_hermit",
-				"max": 4,
-				"min": 2
+				"creature" : "rn092_hermit",
+				"max" : 4,
+				"min" : 2
 			},
 			{
-				"creature": "rn092_hermit",
-				"max": 2,
-				"min": 1
+				"creature" : "rn092_hermit",
+				"max" : 2,
+				"min" : 1
 			}
 		],
-		"class": "hermit_092",
-		"spellbook": [
+		"class" : "hermit_092",
+		"spellbook" : [
 			"magicMirror"
 		],
-		"images": {
-			"large": "ruins092/heroes/taloc/large.png",
-			"small": "ruins092/heroes/taloc/small.png",
-			"specialtyLarge": "ruins092/heroes/taloc/slarge.png",
-			"specialtySmall": "ruins092/heroes/taloc/ssmall.png"
+		"images" : {
+			"large" : "ruins092/heroes/taloc/large.png",
+			"small" : "ruins092/heroes/taloc/small.png",
+			"specialtyLarge" : "ruins092/heroes/taloc/slarge.png",
+			"specialtySmall" : "ruins092/heroes/taloc/ssmall.png"
 		},
-		"skills": [
+		"skills" : [
 			{
-				"level": "basic",
-				"skill": "sorcery"
+				"level" : "basic",
+				"skill" : "sorcery"
 			},
 			{
-				"level": "basic",
-				"skill": "resistance"
+				"level" : "basic",
+				"skill" : "resistance"
 			}
 		],
-		"specialty": {
-			"spellScalingPercentage": "magicMirror",
-			"spellScalingVal": 10
+		"specialty" : {
+			"spellScalingPercentage" : "magicMirror",
+			"spellScalingVal" : 10
 		},
-		"texts": {
-			"biography": "Taloc is a magical vengeful reactive spirit. He does not believe in the ferocity of an offensive spell, but in consistent protection and even more in effective retaliation.",
-			"name": "Taloc",
-			"specialty": {
-				"description": "Magic Mirror reflection chance is increased by 10% of its base effect per full hero-level/target-tier step. Starts with Magic Mirror.",
-				"name": "Magic Mirror",
-				"tooltip": "Magic Mirror reflection chance is increased by 10% of its base effect per full hero-level/target-tier step. Starts with Magic Mirror."
+		"texts" : {
+			"biography" : "Taloc is a magical vengeful reactive spirit. He does not believe in the ferocity of an offensive spell, but in consistent protection and even more in effective retaliation.",
+			"name" : "Taloc",
+			"specialty" : {
+				"description" : "Magic Mirror reflection chance is increased by 10% of its base effect per full hero-level/target-tier step. Starts with Magic Mirror.",
+				"name" : "Magic Mirror",
+				"tooltip" : "Magic Mirror reflection chance is increased by 10% of its base effect per full hero-level/target-tier step. Starts with Magic Mirror."
 			}
 		}
 	}

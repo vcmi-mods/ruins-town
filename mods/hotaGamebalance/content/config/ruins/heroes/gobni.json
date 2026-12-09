@@ -1,13 +1,13 @@
 {
-  "ruins-town:02rn_gobni": {
-    "specialty": {
-      "stepSize": 20
-    },
-    "texts": {
-      "specialty": {
-        "description": "Cockatrice / Dire Cockatrice: +1 Speed; +20% Attack and Defense per 2 full hero levels.",
-        "tooltip": "Cockatrice / Dire Cockatrice: +1 Speed; +20% Attack and Defense per 2 full hero levels."
-      }
-    }
-  }
+	"ruins-town:02rn_gobni" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Cockatrice / Dire Cockatrice: +1 Speed; +20% Attack and Defense per 2 full hero levels.",
+				"tooltip" : "Cockatrice / Dire Cockatrice: +1 Speed; +20% Attack and Defense per 2 full hero levels."
+			}
+		}
+	}
 }

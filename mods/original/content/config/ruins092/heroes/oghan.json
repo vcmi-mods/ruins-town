@@ -1,62 +1,62 @@
 {
-	"rn092_oghan": {
-		"army": [
+	"rn092_oghan" : {
+		"army" : [
 			{
-				"creature": "dendroidGuard",
-				"max": 5,
-				"min": 3
+				"creature" : "dendroidGuard",
+				"max" : 5,
+				"min" : 3
 			},
 			{
-				"creature": "dendroidGuard",
-				"max": 2,
-				"min": 1
+				"creature" : "dendroidGuard",
+				"max" : 2,
+				"min" : 1
 			}
 		],
-		"class": "guardian_092",
-		"images": {
-			"large": "ruins092/heroes/oghan/large.png",
-			"small": "ruins092/heroes/oghan/small.png",
-			"specialtyLarge": "ruins092/heroes/oghan/slarge.png",
-			"specialtySmall": "ruins092/heroes/oghan/ssmall.png"
+		"class" : "guardian_092",
+		"images" : {
+			"large" : "ruins092/heroes/oghan/large.png",
+			"small" : "ruins092/heroes/oghan/small.png",
+			"specialtyLarge" : "ruins092/heroes/oghan/slarge.png",
+			"specialtySmall" : "ruins092/heroes/oghan/ssmall.png"
 		},
-		"skills": [
+		"skills" : [
 			{
-				"level": "basic",
-				"skill": "earthMagic"
+				"level" : "basic",
+				"skill" : "earthMagic"
 			},
 			{
-				"level": "basic",
-				"skill": "offence"
+				"level" : "basic",
+				"skill" : "offence"
 			}
 		],
-		"specialty": {
-			"bonuses": {
-				"wood": {
-					"subtype": "resource.wood",
-					"type": "GENERATE_RESOURCE",
-					"val": 2,
-					"valueType": "BASE_NUMBER"
+		"specialty" : {
+			"bonuses" : {
+				"wood" : {
+					"subtype" : "resource.wood",
+					"type" : "GENERATE_RESOURCE",
+					"val" : 2,
+					"valueType" : "BASE_NUMBER"
 				},
-				"speed": {
-					"limiters": [
+				"speed" : {
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "dendroidGuard",
-							"includeUpgrades": true
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "dendroidGuard",
+							"includeUpgrades" : true
 						}
 					],
-					"type": "STACKS_SPEED",
-					"val": 1
+					"type" : "STACKS_SPEED",
+					"val" : 1
 				}
 			}
 		},
-		"texts": {
-			"biography": "Wood in the strength of the palisades. Wood on axes cape. Wood in the resistance of the shields. Wood on the ballista arrows. Wood on the aim of catapults. The wood before it suffered, now it beats back.",
-			"name": "Oghan",
-			"specialty": {
-				"description": "Generates 2 wood per day. Dendroid Guards and Dendroid Soldiers gain +1 Speed.",
-				"name": "Wood",
-				"tooltip": "Generates 2 wood per day. Dendroid Guards and Dendroid Soldiers gain +1 Speed."
+		"texts" : {
+			"biography" : "Wood in the strength of the palisades. Wood on axes cape. Wood in the resistance of the shields. Wood on the ballista arrows. Wood on the aim of catapults. The wood before it suffered, now it beats back.",
+			"name" : "Oghan",
+			"specialty" : {
+				"description" : "Generates 2 wood per day. Dendroid Guards and Dendroid Soldiers gain +1 Speed.",
+				"name" : "Wood",
+				"tooltip" : "Generates 2 wood per day. Dendroid Guards and Dendroid Soldiers gain +1 Speed."
 			}
 		}
 	}

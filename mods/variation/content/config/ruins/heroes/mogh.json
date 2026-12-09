@@ -1,53 +1,53 @@
 {
-  "rn_mogh": {
-    "army": [
-      {
-        "creature": "rn_creature_lvl1",
-        "max": 25,
-        "min": 15
-      },
-      {
-        "creature": "rn_creature_lvl2",
-        "max": 9,
-        "min": 7
-      },
-      {
-        "creature": "rn_creature_lvl3",
-        "max": 6,
-        "min": 4
-      }
-    ],
-    "class": "rn_magic",
-    "spellbook": [
-      "dispel"
-    ],
-    "images": {
-      "large": "ruins/heroes/mogh_l.png",
-      "small": "ruins/heroes/mogh_s.png",
-      "specialtyLarge": "ruins/heroes/mogh_sl.png",
-      "specialtySmall": "ruins/heroes/mogh_ss.png"
-    },
-    "skills": [
-      {
-        "level": "basic",
-        "skill": "scholar"
-      },
-      {
-        "level": "basic",
-        "skill": "wisdom"
-      }
-    ],
-    "specialty": {
-      "creature": "rn_creature_lvl6"
-    },
-    "texts": {
-      "biography": "Mogh is among the first Wood Elf druids, taught by the founder of the Circle of Elders. The AvLean kingdom assigned him to safeguard the Emerald Forest.. He chose to live there, spending his life exploring and befriending even the forest's most fearsome creatures. While he still took on students from the empire, teaching them Earth and Nature Magic, his isolation turned him into a quirky old man. He now feels more connected to the forest than to the elven empire.",
-      "name": "Mogh",
-      "specialty": {
-        "description": "Wendigo / Feral Wendigo: +1 Speed; +5% Attack and Defense per 6 full hero levels.",
-        "name": "Wendigo",
-        "tooltip": "Wendigo / Feral Wendigo: +1 Speed; +5% Attack and Defense per 6 full hero levels."
-      }
-    }
-  }
+	"rn_mogh" : {
+		"army" : [
+			{
+				"creature" : "rn_creature_lvl1",
+				"max" : 25,
+				"min" : 15
+			},
+			{
+				"creature" : "rn_creature_lvl2",
+				"max" : 9,
+				"min" : 7
+			},
+			{
+				"creature" : "rn_creature_lvl3",
+				"max" : 6,
+				"min" : 4
+			}
+		],
+		"class" : "rn_magic",
+		"spellbook" : [
+			"dispel"
+		],
+		"images" : {
+			"large" : "ruins/heroes/mogh_l.png",
+			"small" : "ruins/heroes/mogh_s.png",
+			"specialtyLarge" : "ruins/heroes/mogh_sl.png",
+			"specialtySmall" : "ruins/heroes/mogh_ss.png"
+		},
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "scholar"
+			},
+			{
+				"level" : "basic",
+				"skill" : "wisdom"
+			}
+		],
+		"specialty" : {
+			"creature" : "rn_creature_lvl6"
+		},
+		"texts" : {
+			"biography" : "Mogh is among the first Wood Elf druids, taught by the founder of the Circle of Elders. The AvLean kingdom assigned him to safeguard the Emerald Forest.. He chose to live there, spending his life exploring and befriending even the forest's most fearsome creatures. While he still took on students from the empire, teaching them Earth and Nature Magic, his isolation turned him into a quirky old man. He now feels more connected to the forest than to the elven empire.",
+			"name" : "Mogh",
+			"specialty" : {
+				"description" : "Wendigo / Feral Wendigo: +1 Speed; +5% Attack and Defense per 6 full hero levels.",
+				"name" : "Wendigo",
+				"tooltip" : "Wendigo / Feral Wendigo: +1 Speed; +5% Attack and Defense per 6 full hero levels."
+			}
+		}
+	}
 }

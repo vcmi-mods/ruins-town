@@ -1,104 +1,104 @@
 {
-  "rn_evasion": {
-    "implements": "battleEvent",
-    "script": "combat/ruinsEvasion.lua",
-    "patches": [],
-    "schema": {
-      "required": [
-        "evadeMelee",
-        "evadeRanged"
-      ],
-      "properties": {
-        "evadeMelee": {
-          "type": "number",
-          "minimum": 0,
-          "maximum": 100,
-          "description": "magnitude of melee reduction when dodging"
-        },
-        "evadeRanged": {
-          "type": "number",
-          "minimum": 0,
-          "maximum": 100,
-          "description": "magnitude of ranged reduction when dodging"
-        }
-      },
-      "additionalProperties": false
-    },
-    "priority": 0,
-    "description": "{Evasion}\n${val}% chance to reduce incoming Melee Damage by ${evadeMelee}% and Ranged Damage by ${evadeRanged}%."
-  },
-  "rn_spell_wallCrasher": {
-    "implements": "spellEffect",
-    "script": "spells/wallCrasher.lua",
-    "patches": [],
-    "schema": {
-      "properties": {
-        "type": {},
-        "chanceToNormalHit": {
-          "type": "number"
-        },
-        "chanceToCrit": {
-          "type": "number"
-        }
-      },
-      "additionalProperties": false
-    }
-  },
-  "rn_combat_wallCrasher": {
-    "implements": "battleEvent",
-    "script": "combat/wallCrasher.lua",
-    "patches": [],
-    "schema": {
-      "properties": {},
-      "additionalProperties": false
-    },
-    "priority": 0,
-    "description": "{Wall Crasher}\nWhen attacking in a siege, attempts four wall hits at battle start and two after attacking."
-  },
-  "rn_selfBuffBeforeAttack": {
-    "implements": "battleEvent",
-    "script": "combat/selfBuffBeforeAttack.lua",
-    "patches": [],
-    "schema": {
-      "required": [
-        "spell"
-      ],
-      "properties": {
-        "spell": {
-          "type": "string",
-          "entity": "spell",
-          "description": "spell to be cast on self"
-        },
-        "onCounter": {
-          "type": "boolean",
-          "description": "also buff on counterattack"
-        }
-      },
-      "additionalProperties": false
-    },
-    "priority": 0,
-    "description": "{Buff Before Attack}\nHas a ${val}% chance to buff itself with ${spell} before attacking."
-  },
-  "rn_fearAura": {
-    "implements": "battleEvent",
-    "script": "combat/fearAura.lua",
-    "patches": [],
-    "schema": {
-      "properties": {},
-      "additionalProperties": false
-    },
-    "priority": 100,
-    "description": "{Fear Aura}\nLiving enemies have a ${val}% chance to freeze in fear."
-  },
-  "rn_jailRetreat": {
-    "implements": "battleEvent",
-    "script": "combat/jailRetreat.lua",
-    "schema": {
-      "properties": {},
-      "additionalProperties": false
-    },
-    "priority": 0,
-    "description": "{Jail}\nPrevents an attacking hero from retreating or surrendering when a hero defends the town from within.",
-    "patches": []
-  }
+	"rn_evasion" : {
+		"implements" : "battleEvent",
+		"script" : "combat/ruinsEvasion.lua",
+		"patches" : [],
+		"schema" : {
+			"required" : [
+				"evadeMelee",
+				"evadeRanged"
+			],
+			"properties" : {
+				"evadeMelee" : {
+					"type" : "number",
+					"minimum" : 0,
+					"maximum" : 100,
+					"description" : "magnitude of melee reduction when dodging"
+				},
+				"evadeRanged" : {
+					"type" : "number",
+					"minimum" : 0,
+					"maximum" : 100,
+					"description" : "magnitude of ranged reduction when dodging"
+				}
+			},
+			"additionalProperties" : false
+		},
+		"priority" : 0,
+		"description" : "{Evasion}\n${val}% chance to reduce incoming Melee Damage by ${evadeMelee}% and Ranged Damage by ${evadeRanged}%."
+	},
+	"rn_spell_wallCrasher" : {
+		"implements" : "spellEffect",
+		"script" : "spells/wallCrasher.lua",
+		"patches" : [],
+		"schema" : {
+			"properties" : {
+				"type" : {},
+				"chanceToNormalHit" : {
+					"type" : "number"
+				},
+				"chanceToCrit" : {
+					"type" : "number"
+				}
+			},
+			"additionalProperties" : false
+		}
+	},
+	"rn_combat_wallCrasher" : {
+		"implements" : "battleEvent",
+		"script" : "combat/wallCrasher.lua",
+		"patches" : [],
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"priority" : 0,
+		"description" : "{Wall Crasher}\nWhen attacking in a siege, attempts four wall hits at battle start and two after attacking."
+	},
+	"rn_selfBuffBeforeAttack" : {
+		"implements" : "battleEvent",
+		"script" : "combat/selfBuffBeforeAttack.lua",
+		"patches" : [],
+		"schema" : {
+			"required" : [
+				"spell"
+			],
+			"properties" : {
+				"spell" : {
+					"type" : "string",
+					"entity" : "spell",
+					"description" : "spell to be cast on self"
+				},
+				"onCounter" : {
+					"type" : "boolean",
+					"description" : "also buff on counterattack"
+				}
+			},
+			"additionalProperties" : false
+		},
+		"priority" : 0,
+		"description" : "{Buff Before Attack}\nHas a ${val}% chance to buff itself with ${spell} before attacking."
+	},
+	"rn_fearAura" : {
+		"implements" : "battleEvent",
+		"script" : "combat/fearAura.lua",
+		"patches" : [],
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"priority" : 100,
+		"description" : "{Fear Aura}\nLiving enemies have a ${val}% chance to freeze in fear."
+	},
+	"rn_jailRetreat" : {
+		"implements" : "battleEvent",
+		"script" : "combat/jailRetreat.lua",
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"priority" : 0,
+		"description" : "{Jail}\nPrevents an attacking hero from retreating or surrendering when a hero defends the town from within.",
+		"patches" : []
+	}
 }

@@ -1,59 +1,59 @@
 {
-  "rn_creature_lvl1": {
-    "description": "{Wild Man}\n\n{gold|Abilities}\nShooter.\n\n{gold|Optional Stack Experience — R10}\n+6 shots, 20% ranged damage reduction."
-  },
-  "rn_creature_lvl1_up": {
-    "description": "{Wild Chief}\n\n{gold|Abilities}\nShooter. No obstacle penalty when shooting across siege walls.\n\n{gold|Optional Stack Experience — R10}\n+4 shots; no distance penalty from R9."
-  },
-  "rn_creature_lvl2": {
-    "description": "{Cockatrice}\n\n{gold|Abilities}\nFlying. 10% chance of Stone Gaze after attacking.\n\n{gold|Optional Stack Experience — R10}\nStone Gaze rises to 40%."
-  },
-  "rn_creature_lvl2_up": {
-    "description": "{Dire Cockatrice}\n\n{gold|Abilities}\nFlying. 20% chance of Stone Gaze after attacking.\n\n{gold|Optional Stack Experience — R10}\nStone Gaze stays at 20%; adds 20% melee Paralyze and 2% melee Death Stare."
-  },
-  "rn_creature_lvl3": {
-    "description": "{Tracker}\n\n{gold|Abilities}\nShooter. No obstacle penalty when shooting across siege walls.\n\n{gold|Optional Stack Experience — R10}\n+6 shots; no distance penalty from R8."
-  },
-  "rn_creature_lvl3_up": {
-    "description": "{Huntsman}\n\n{gold|Abilities}\nShooter. No obstacle penalty. Guerilla places six Land Mines (Advanced) at the start of battle, once per army even with multiple Huntsman stacks.\n\n{gold|Optional Stack Experience — R10}\nIgnores 20% of target defense; immune to Land Mine detonation at R10."
-  },
-  "rn_creature_lvl4": {
-    "description": "{Kelpie}\n\n{gold|Abilities}\nNon-living. Takes 50% less damage from water spells, not from all schools.\n\n{gold|Optional Stack Experience — R10}\n80% water spell damage reduction, 20% ranged damage reduction."
-  },
-  "rn_creature_lvl4_up": {
-    "description": "{Eldritch Kelpie}\n\n{gold|Abilities}\nNon-living. Takes no damage from water spells and is immune to negative water effects; positive water spells can still affect it. 50% chance of Seaweed Grapple after attacking: binds for one round and reduces speed by 50% for two rounds. Orb of Vulnerability can remove natural immunity to negative effects, but not the damage reduction.\n\n{gold|Optional Stack Experience — R10}\n75% Seaweed Grapple; ignores 15% of target defense."
-  },
-  "rn_creature_lvl5": {
-    "description": "{Peryton}\n\n{gold|Abilities}\nFlying. Enemies do not retaliate against its attacks.\n\n{gold|Optional Stack Experience — R10}\n+4 defense while defending, 20% melee damage reduction."
-  },
-  "rn_creature_lvl5_up": {
-    "description": "{Grand Peryton}\n\n{gold|Abilities}\nFlying. Attacks without enemy retaliation and returns to its starting hex.\n\n{gold|Optional Stack Experience — R10}\nIgnores 15% of target defense."
-  },
-  "rn_creature_lvl6": {
-    "description": "{Wendigo}\n\n{gold|Abilities}\nFearless. Ignores 10% of the target’s defense when attacking.\n\n{gold|Optional Stack Experience — R10}\nFear Aura reaches 10% against living enemies; does not stack and ends when the last bearer dies."
-  },
-  "rn_creature_lvl6_up": {
-    "description": "{Feral Wendigo}\n\n{gold|Abilities}\nFearless. Ignores 20% of the target’s defense. 70% chance to cast Frenzy on itself before attacking, including retaliation.\n\n{gold|Optional Stack Experience — R10}\nFear Aura reaches 10% against living enemies; does not stack and ends when the last bearer dies."
-  },
-  "rn_creature_lvl7": {
-    "description": "{Walking Stones}\n\n{gold|Abilities}\nNon-living. Takes no damage from earth spells and 10% less physical ranged damage. Non-damaging earth spells can still affect it.\n\n{gold|Optional Stack Experience — R10}\n50% general spell damage reduction; no enemy retaliation at R10."
-  },
-  "rn_creature_lvl7_up": {
-    "description": "{Colossus}\n\n{gold|Abilities}\nNon-living. Takes no damage from fire spells and 20% less physical ranged damage. Non-damaging fire spells can still affect it. Wall Crasher works only for the attacker in a siege: attempts four wall hits at battle start and two after attacking (while valid wall targets remain).\n\n{gold|Optional Stack Experience — R10}\n30% general spell damage reduction."
-  },
-  "rn_creature_alternate": {
-    "description": "{Forest Witch}\n\n{gold|Abilities}\nShooter.\n\n{gold|Optional Stack Experience — R10}\n30% Curse and 20% Weakness after attacking."
-  },
-  "rn_creature_alternate_up": {
-    "description": "{Priestess}\n\n{gold|Abilities}\nShooter. Magic Mirror: 50% chance to reflect an eligible spell. Can cast Advanced Force Field twice per battle (three hexes, two rounds).\n\n{gold|Optional Stack Experience — R10}\n65% Magic Mirror, three Force Field casts."
-  },
-  "rn_creature_cm3": {
-    "description": "{Tracker}\n\nHistorical configuration, not assigned as a commander to either Variation class."
-  },
-  "rn_creature_cm3_up": {
-    "description": "{Huntsman}\n\nHistorical configuration, not assigned as a commander to either Variation class."
-  },
-  "trackercommander": {
-    "description": "{Veteran Tracker}\n\nCommander of both Variation hero classes. 5% spell damage reduction; can cast Curse once per battle."
-  }
+	"rn_creature_lvl1" : {
+		"description" : "{Wild Man}\n\n{gold|Abilities}\nShooter.\n\n{gold|Optional Stack Experience — R10}\n+6 shots, 20% ranged damage reduction."
+	},
+	"rn_creature_lvl1_up" : {
+		"description" : "{Wild Chief}\n\n{gold|Abilities}\nShooter. No obstacle penalty when shooting across siege walls.\n\n{gold|Optional Stack Experience — R10}\n+4 shots; no distance penalty from R9."
+	},
+	"rn_creature_lvl2" : {
+		"description" : "{Cockatrice}\n\n{gold|Abilities}\nFlying. 10% chance of Stone Gaze after attacking.\n\n{gold|Optional Stack Experience — R10}\nStone Gaze rises to 40%."
+	},
+	"rn_creature_lvl2_up" : {
+		"description" : "{Dire Cockatrice}\n\n{gold|Abilities}\nFlying. 20% chance of Stone Gaze after attacking.\n\n{gold|Optional Stack Experience — R10}\nStone Gaze stays at 20%; adds 20% melee Paralyze and 2% melee Death Stare."
+	},
+	"rn_creature_lvl3" : {
+		"description" : "{Tracker}\n\n{gold|Abilities}\nShooter. No obstacle penalty when shooting across siege walls.\n\n{gold|Optional Stack Experience — R10}\n+6 shots; no distance penalty from R8."
+	},
+	"rn_creature_lvl3_up" : {
+		"description" : "{Huntsman}\n\n{gold|Abilities}\nShooter. No obstacle penalty. Guerilla places six Land Mines (Advanced) at the start of battle, once per army even with multiple Huntsman stacks.\n\n{gold|Optional Stack Experience — R10}\nIgnores 20% of target defense; immune to Land Mine detonation at R10."
+	},
+	"rn_creature_lvl4" : {
+		"description" : "{Kelpie}\n\n{gold|Abilities}\nNon-living. Takes 50% less damage from water spells, not from all schools.\n\n{gold|Optional Stack Experience — R10}\n80% water spell damage reduction, 20% ranged damage reduction."
+	},
+	"rn_creature_lvl4_up" : {
+		"description" : "{Eldritch Kelpie}\n\n{gold|Abilities}\nNon-living. Takes no damage from water spells and is immune to negative water effects; positive water spells can still affect it. 50% chance of Seaweed Grapple after attacking: binds for one round and reduces speed by 50% for two rounds. Orb of Vulnerability can remove natural immunity to negative effects, but not the damage reduction.\n\n{gold|Optional Stack Experience — R10}\n75% Seaweed Grapple; ignores 15% of target defense."
+	},
+	"rn_creature_lvl5" : {
+		"description" : "{Peryton}\n\n{gold|Abilities}\nFlying. Enemies do not retaliate against its attacks.\n\n{gold|Optional Stack Experience — R10}\n+4 defense while defending, 20% melee damage reduction."
+	},
+	"rn_creature_lvl5_up" : {
+		"description" : "{Grand Peryton}\n\n{gold|Abilities}\nFlying. Attacks without enemy retaliation and returns to its starting hex.\n\n{gold|Optional Stack Experience — R10}\nIgnores 15% of target defense."
+	},
+	"rn_creature_lvl6" : {
+		"description" : "{Wendigo}\n\n{gold|Abilities}\nFearless. Ignores 10% of the target’s defense when attacking.\n\n{gold|Optional Stack Experience — R10}\nFear Aura reaches 10% against living enemies; does not stack and ends when the last bearer dies."
+	},
+	"rn_creature_lvl6_up" : {
+		"description" : "{Feral Wendigo}\n\n{gold|Abilities}\nFearless. Ignores 20% of the target’s defense. 70% chance to cast Frenzy on itself before attacking, including retaliation.\n\n{gold|Optional Stack Experience — R10}\nFear Aura reaches 10% against living enemies; does not stack and ends when the last bearer dies."
+	},
+	"rn_creature_lvl7" : {
+		"description" : "{Walking Stones}\n\n{gold|Abilities}\nNon-living. Takes no damage from earth spells and 10% less physical ranged damage. Non-damaging earth spells can still affect it.\n\n{gold|Optional Stack Experience — R10}\n50% general spell damage reduction; no enemy retaliation at R10."
+	},
+	"rn_creature_lvl7_up" : {
+		"description" : "{Colossus}\n\n{gold|Abilities}\nNon-living. Takes no damage from fire spells and 20% less physical ranged damage. Non-damaging fire spells can still affect it. Wall Crasher works only for the attacker in a siege: attempts four wall hits at battle start and two after attacking (while valid wall targets remain).\n\n{gold|Optional Stack Experience — R10}\n30% general spell damage reduction."
+	},
+	"rn_creature_alternate" : {
+		"description" : "{Forest Witch}\n\n{gold|Abilities}\nShooter.\n\n{gold|Optional Stack Experience — R10}\n30% Curse and 20% Weakness after attacking."
+	},
+	"rn_creature_alternate_up" : {
+		"description" : "{Priestess}\n\n{gold|Abilities}\nShooter. Magic Mirror: 50% chance to reflect an eligible spell. Can cast Advanced Force Field twice per battle (three hexes, two rounds).\n\n{gold|Optional Stack Experience — R10}\n65% Magic Mirror, three Force Field casts."
+	},
+	"rn_creature_cm3" : {
+		"description" : "{Tracker}\n\nHistorical configuration, not assigned as a commander to either Variation class."
+	},
+	"rn_creature_cm3_up" : {
+		"description" : "{Huntsman}\n\nHistorical configuration, not assigned as a commander to either Variation class."
+	},
+	"trackercommander" : {
+		"description" : "{Veteran Tracker}\n\nCommander of both Variation hero classes. 5% spell damage reduction; can cast Curse once per battle."
+	}
 }

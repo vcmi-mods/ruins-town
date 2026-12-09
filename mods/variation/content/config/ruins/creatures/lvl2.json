@@ -1,71 +1,71 @@
 {
-  "rn_creature_lvl2": {
-    "name": {
-      "singular": "Cockatrice",
-      "plural": "Cockatrices"
-    },
-    "upgrades": [
-      "rn_creature_lvl2_up"
-    ],
-    "level": 2,
-    "special": false,
-    "faction": "ruins",
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 125
-    },
-    "fightValue": 135,
-    "aiValue": 133,
-    "growth": 9,
-    "attack": 5,
-    "defense": 4,
-    "hitPoints": 11,
-    "shots": 0,
-    "speed": 8,
-    "damage": {
-      "min": 1,
-      "max": 4
-    },
-    "spellPoints": 0,
-    "advMapAmount": {
-      "max": 32,
-      "min": 18
-    },
-    "doubleWide": false,
-    "abilities": {
-      "fly": {
-        "type": "FLYING"
-      },
-      "petrify": {
-        "type": "SPELL_AFTER_ATTACK",
-        "subtype": "stoneGaze",
-        "val": 10
-      }
-    },
-    "hasDoubleWeek": true,
-    "graphics": {
-      "animation": "ruins/creatures/battle/lvl2.def",
-      "map": "ruins/creatures/adventure/lvl2.def",
-      "iconSmall": "ruins/creatures/icon/lvl2.png",
-      "iconLarge": "ruins/creatures/portrait/lvl2.png",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1,
-        "idle": 10.0,
-        "attack": 1
-      }
-    },
-    "sound": {
-      "attack": "HARPATTK.wav",
-      "defend": "HARPDFND.wav",
-      "killed": "HARPKILL.wav",
-      "move": "HARPMOVE.wav",
-      "wince": "HARPWNCE.wav"
-    }
-  }
+	"rn_creature_lvl2" : {
+		"name" : {
+			"singular" : "Cockatrice",
+			"plural" : "Cockatrices"
+		},
+		"upgrades" : [
+			"rn_creature_lvl2_up"
+		],
+		"level" : 2,
+		"special" : false,
+		"faction" : "ruins",
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 125
+		},
+		"fightValue" : 135,
+		"aiValue" : 133,
+		"growth" : 9,
+		"attack" : 5,
+		"defense" : 4,
+		"hitPoints" : 11,
+		"shots" : 0,
+		"speed" : 8,
+		"damage" : {
+			"min" : 1,
+			"max" : 4
+		},
+		"spellPoints" : 0,
+		"advMapAmount" : {
+			"max" : 32,
+			"min" : 18
+		},
+		"doubleWide" : false,
+		"abilities" : {
+			"fly" : {
+				"type" : "FLYING"
+			},
+			"petrify" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "stoneGaze",
+				"val" : 10
+			}
+		},
+		"hasDoubleWeek" : true,
+		"graphics" : {
+			"animation" : "ruins/creatures/battle/lvl2.def",
+			"map" : "ruins/creatures/adventure/lvl2.def",
+			"iconSmall" : "ruins/creatures/icon/lvl2.png",
+			"iconLarge" : "ruins/creatures/portrait/lvl2.png",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1,
+				"idle" : 10.0,
+				"attack" : 1
+			}
+		},
+		"sound" : {
+			"attack" : "HARPATTK.wav",
+			"defend" : "HARPDFND.wav",
+			"killed" : "HARPKILL.wav",
+			"move" : "HARPMOVE.wav",
+			"wince" : "HARPWNCE.wav"
+		}
+	}
 }

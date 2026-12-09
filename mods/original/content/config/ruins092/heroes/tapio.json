@@ -1,54 +1,54 @@
 {
-	"rn092_tapio": {
-		"army": [
+	"rn092_tapio" : {
+		"army" : [
 			{
-				"creature": "rn092_highStag",
-				"max": 10,
-				"min": 5
+				"creature" : "rn092_highStag",
+				"max" : 10,
+				"min" : 5
 			},
 			{
-				"creature": "rn092_darkStag",
-				"max": 5,
-				"min": 3
+				"creature" : "rn092_darkStag",
+				"max" : 5,
+				"min" : 3
 			}
 		],
-		"class": "runemaster_092",
-		"spellbook": [
+		"class" : "runemaster_092",
+		"spellbook" : [
 			"protectFire",
 			"protectAir",
 			"protectWater"
 		],
-		"images": {
-			"large": "ruins092/heroes/tapio/large.png",
-			"small": "ruins092/heroes/tapio/small.png",
-			"specialtyLarge": "ruins092/heroes/tapio/slarge.png",
-			"specialtySmall": "ruins092/heroes/tapio/ssmall.png"
+		"images" : {
+			"large" : "ruins092/heroes/tapio/large.png",
+			"small" : "ruins092/heroes/tapio/small.png",
+			"specialtyLarge" : "ruins092/heroes/tapio/slarge.png",
+			"specialtySmall" : "ruins092/heroes/tapio/ssmall.png"
 		},
-		"skills": [
+		"skills" : [
 			{
-				"level": "advanced",
-				"skill": "resistance"
+				"level" : "advanced",
+				"skill" : "resistance"
 			}
 		],
-		"specialty": {
-			"bonuses": {
-				"aura": {
-					"type": "SPELL_RESISTANCE_AURA",
-					"val": 5
+		"specialty" : {
+			"bonuses" : {
+				"aura" : {
+					"type" : "SPELL_RESISTANCE_AURA",
+					"val" : 5
 				},
-				"magicRes": {
-					"type": "MAGIC_RESISTANCE",
-					"val": 5
+				"magicRes" : {
+					"type" : "MAGIC_RESISTANCE",
+					"val" : 5
 				}
 			}
 		},
-		"texts": {
-			"biography": "Tapio is master of the protection rune. Tapeworm of a tribe of wizards, Tapio dedicated his youth to prove the evil that his people caused to the others. Defender of the ideal of community, his main weapon is mutual protection.",
-			"name": "Tapio",
-			"specialty": {
-				"description": "Allied creatures gain 5% Magic Resistance and a 5% spell resistance aura. Starts with Protection from Fire, Air and Water.",
-				"name": "Protection Rune",
-				"tooltip": "Allied creatures gain 5% Magic Resistance and a 5% spell resistance aura. Starts with Protection from Fire, Air and Water."
+		"texts" : {
+			"biography" : "Tapio is master of the protection rune. Tapeworm of a tribe of wizards, Tapio dedicated his youth to prove the evil that his people caused to the others. Defender of the ideal of community, his main weapon is mutual protection.",
+			"name" : "Tapio",
+			"specialty" : {
+				"description" : "Allied creatures gain 5% Magic Resistance and a 5% spell resistance aura. Starts with Protection from Fire, Air and Water.",
+				"name" : "Protection Rune",
+				"tooltip" : "Allied creatures gain 5% Magic Resistance and a 5% spell resistance aura. Starts with Protection from Fire, Air and Water."
 			}
 		}
 	}

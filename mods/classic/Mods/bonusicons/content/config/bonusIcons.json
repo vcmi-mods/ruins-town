@@ -1,42 +1,42 @@
 {
-  "ruins-town.classic:rn_cockatrice": {
-    "abilities": {
-      "fly": {
-        "icon": "bonuses_ruins/e_fly2.png"
-      },
-      "petrify": {
-        "icon": "bonuses_ruins/cockatricepetrify_0.png"
-      }
-    }
-  },
-  "ruins-town.classic:rn_direCockatrice": {
-    "abilities": {
-      "fly": {
-        "icon": "bonuses_ruins/e_fly2.png"
-      },
-      "petrify": {
-        "icon": "bonuses_ruins/cockatricepetrify_upg_0.png"
-      }
-    }
-  },
-  "ruins-town.classic:rn_witch": {
-    "abilities": {
-      "magic": {
-        "icon": "bonuses_ruins/bonusmagicmirror2.png"
-      },
-      "spellcaster": {
-        "icon": "bonuses_ruins/forcefield2.png"
-      }
-    }
-  },
-  "ruins-town.classic:rn_priestess": {
-    "abilities": {
-      "magic": {
-        "icon": "bonuses_ruins/bonusmagicmirror2.png"
-      },
-      "spellcaster": {
-        "icon": "bonuses_ruins/forcefield2.png"
-      }
-    }
-  }
+	"ruins-town.classic:rn_cockatrice" : {
+		"abilities" : {
+			"fly" : {
+				"icon" : "bonuses_ruins/e_fly2.png"
+			},
+			"petrify" : {
+				"icon" : "bonuses_ruins/cockatricepetrify_0.png"
+			}
+		}
+	},
+	"ruins-town.classic:rn_direCockatrice" : {
+		"abilities" : {
+			"fly" : {
+				"icon" : "bonuses_ruins/e_fly2.png"
+			},
+			"petrify" : {
+				"icon" : "bonuses_ruins/cockatricepetrify_upg_0.png"
+			}
+		}
+	},
+	"ruins-town.classic:rn_witch" : {
+		"abilities" : {
+			"magic" : {
+				"icon" : "bonuses_ruins/bonusmagicmirror2.png"
+			},
+			"spellcaster" : {
+				"icon" : "bonuses_ruins/forcefield2.png"
+			}
+		}
+	},
+	"ruins-town.classic:rn_priestess" : {
+		"abilities" : {
+			"magic" : {
+				"icon" : "bonuses_ruins/bonusmagicmirror2.png"
+			},
+			"spellcaster" : {
+				"icon" : "bonuses_ruins/forcefield2.png"
+			}
+		}
+	}
 }

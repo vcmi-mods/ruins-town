@@ -1,78 +1,78 @@
 {
-  "rn_creature_lvl7_up": {
-    "name": {
-      "singular": "Colossus",
-      "plural": "Colossus"
-    },
-    "level": 7,
-    "special": false,
-    "faction": "ruins",
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 3,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 1,
-      "gold": 3000
-    },
-    "fightValue": 4860,
-    "aiValue": 6200,
-    "growth": 1,
-    "attack": 18,
-    "defense": 32,
-    "hitPoints": 300,
-    "shots": 0,
-    "speed": 8,
-    "damage": {
-      "min": 40,
-      "max": 50
-    },
-    "spellPoints": 0,
-    "advMapAmount": {
-      "max": 7,
-      "min": 3
-    },
-    "doubleWide": true,
-    "abilities": {
-      "immunity": {
-        "type": "SPELL_DAMAGE_REDUCTION",
-        "subtype": "fire",
-        "val": 100
-      },
-      "nonliving": {
-        "type": "NON_LIVING"
-      },
-      "resistance": {
-        "type": "GENERAL_DAMAGE_REDUCTION",
-        "subtype": "damageTypeRanged",
-        "val": 20
-      },
-      "wallCrasher": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "rn_combat_wallCrasher",
-        "icon": "icons/wallcrasher.png"
-      }
-    },
-    "hasDoubleWeek": false,
-    "graphics": {
-      "animation": "ruins/creatures/battle/lvl7_up.def",
-      "map": "ruins/creatures/adventure/lvl7_up.def",
-      "iconSmall": "ruins/creatures/icon/lvl7_up",
-      "iconLarge": "ruins/creatures/portrait/lvl7_up",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1,
-        "idle": 10.0,
-        "attack": 1
-      }
-    },
-    "sound": {
-      "attack": "ruins/lvl7/WalkingStonesATTK.wav",
-      "defend": "ruins/lvl7/WalkingStonesDFND.wav",
-      "killed": "ruins/lvl7/WalkingStonesKILL.wav",
-      "move": "ruins/lvl7/WalkingStonesMOVE.wav",
-      "wince": "ruins/lvl7/WalkingStonesWNCE.wav"
-    }
-  }
+	"rn_creature_lvl7_up" : {
+		"name" : {
+			"singular" : "Colossus",
+			"plural" : "Colossus"
+		},
+		"level" : 7,
+		"special" : false,
+		"faction" : "ruins",
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 3,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 1,
+			"gold" : 3000
+		},
+		"fightValue" : 4860,
+		"aiValue" : 6200,
+		"growth" : 1,
+		"attack" : 18,
+		"defense" : 32,
+		"hitPoints" : 300,
+		"shots" : 0,
+		"speed" : 8,
+		"damage" : {
+			"min" : 40,
+			"max" : 50
+		},
+		"spellPoints" : 0,
+		"advMapAmount" : {
+			"max" : 7,
+			"min" : 3
+		},
+		"doubleWide" : true,
+		"abilities" : {
+			"immunity" : {
+				"type" : "SPELL_DAMAGE_REDUCTION",
+				"subtype" : "fire",
+				"val" : 100
+			},
+			"nonliving" : {
+				"type" : "NON_LIVING"
+			},
+			"resistance" : {
+				"type" : "GENERAL_DAMAGE_REDUCTION",
+				"subtype" : "damageTypeRanged",
+				"val" : 20
+			},
+			"wallCrasher" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "rn_combat_wallCrasher",
+				"icon" : "icons/wallcrasher.png"
+			}
+		},
+		"hasDoubleWeek" : false,
+		"graphics" : {
+			"animation" : "ruins/creatures/battle/lvl7_up.def",
+			"map" : "ruins/creatures/adventure/lvl7_up.def",
+			"iconSmall" : "ruins/creatures/icon/lvl7_up",
+			"iconLarge" : "ruins/creatures/portrait/lvl7_up",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1,
+				"idle" : 10.0,
+				"attack" : 1
+			}
+		},
+		"sound" : {
+			"attack" : "ruins/lvl7/WalkingStonesATTK.wav",
+			"defend" : "ruins/lvl7/WalkingStonesDFND.wav",
+			"killed" : "ruins/lvl7/WalkingStonesKILL.wav",
+			"move" : "ruins/lvl7/WalkingStonesMOVE.wav",
+			"wince" : "ruins/lvl7/WalkingStonesWNCE.wav"
+		}
+	}
 }

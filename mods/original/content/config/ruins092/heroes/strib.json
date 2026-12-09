@@ -1,48 +1,48 @@
 {
-	"rn092_strib": {
-		"army": [
+	"rn092_strib" : {
+		"army" : [
 			{
-				"creature": "rn092_skyHunter",
-				"max": 15,
-				"min": 10
+				"creature" : "rn092_skyHunter",
+				"max" : 15,
+				"min" : 10
 			},
 			{
-				"creature": "rn092_highStag",
-				"max": 7,
-				"min": 3
+				"creature" : "rn092_highStag",
+				"max" : 7,
+				"min" : 3
 			}
 		],
-		"class": "hermit_092",
-		"spellbook": [
+		"class" : "hermit_092",
+		"spellbook" : [
 			"iceBolt"
 		],
-		"images": {
-			"large": "ruins092/heroes/strib/large.png",
-			"small": "ruins092/heroes/strib/small.png",
-			"specialtyLarge": "ruins092/heroes/strib/slarge.png",
-			"specialtySmall": "ruins092/heroes/strib/ssmall.png"
+		"images" : {
+			"large" : "ruins092/heroes/strib/large.png",
+			"small" : "ruins092/heroes/strib/small.png",
+			"specialtyLarge" : "ruins092/heroes/strib/slarge.png",
+			"specialtySmall" : "ruins092/heroes/strib/ssmall.png"
 		},
-		"skills": [
+		"skills" : [
 			{
-				"level": "basic",
-				"skill": "airMagic"
+				"level" : "basic",
+				"skill" : "airMagic"
 			},
 			{
-				"level": "basic",
-				"skill": "waterMagic"
+				"level" : "basic",
+				"skill" : "waterMagic"
 			}
 		],
-		"specialty": {
-			"spellScalingPercentage": "iceBolt",
-			"spellScalingVal": 5
+		"specialty" : {
+			"spellScalingPercentage" : "iceBolt",
+			"spellScalingVal" : 5
 		},
-		"texts": {
-			"biography": "Strib is a controversial spirit about the vigor of the forest. Main defender of a cold and static existence, he avoids coexistence with other leaders, while he secretly joins his private forces.",
-			"name": "Strib",
-			"specialty": {
-				"description": "Ice Bolt damage increases by 5% per full hero-level/target-tier step. Starts with Ice Bolt.",
-				"name": "Cold",
-				"tooltip": "Ice Bolt damage increases by 5% per full hero-level/target-tier step. Starts with Ice Bolt."
+		"texts" : {
+			"biography" : "Strib is a controversial spirit about the vigor of the forest. Main defender of a cold and static existence, he avoids coexistence with other leaders, while he secretly joins his private forces.",
+			"name" : "Strib",
+			"specialty" : {
+				"description" : "Ice Bolt damage increases by 5% per full hero-level/target-tier step. Starts with Ice Bolt.",
+				"name" : "Cold",
+				"tooltip" : "Ice Bolt damage increases by 5% per full hero-level/target-tier step. Starts with Ice Bolt."
 			}
 		}
 	}

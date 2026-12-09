@@ -1,44 +1,44 @@
 {
-  "rn_pygmy": {
-    "description": "{Pygmy}\n\n{gold|Abilities}\nFearless; immune to Sorrow."
-  },
-  "rn_pygmySurvivor": {
-    "description": "{Pygmy Survivor}\n\n{gold|Abilities}\nFearless; immune to Sorrow. 10% chance to cast Bloodlust on itself before attacking, including retaliation."
-  },
-  "rn_tracker": {
-    "description": "{Tracker}\n\n{gold|Abilities}\nShooter."
-  },
-  "rn_veteranTracker": {
-    "description": "{Veteran Tracker}\n\n{gold|Abilities}\nShooter; no melee penalty."
-  },
-  "rn_cockatrice": {
-    "description": "{Cockatrice}\n\n{gold|Abilities}\nFlying. 5% chance of Stone Gaze after attacking."
-  },
-  "rn_direCockatrice": {
-    "description": "{Dire Cockatrice}\n\n{gold|Abilities}\nFlying. 10% chance of Stone Gaze after attacking."
-  },
-  "rn_witch": {
-    "description": "{Forest Witch}\n\n{gold|Abilities}\nShooter. Magic Mirror: 20%. One Basic Force Field per battle: 2 hexes, 2 rounds."
-  },
-  "rn_priestess": {
-    "description": "{Priestess}\n\n{gold|Abilities}\nShooter. Magic Mirror: 30%. Two Advanced Force Fields per battle: 3 hexes, 2 rounds."
-  },
-  "rn_peryton": {
-    "description": "{Peryton}\n\n{gold|Abilities}\nFlying. Returns to its starting hex after a melee attack."
-  },
-  "rn_grandPeryton": {
-    "description": "{Grand Peryton}\n\n{gold|Abilities}\nFlying. Returns after a melee attack. Jousting: +5% damage per hex moved before a melee attack."
-  },
-  "rn_riverSpirit": {
-    "description": "{River Spirit}\n\n{gold|Abilities}\nNon-living; immune to mind spells and negative Water effects. Reduces Water spell damage by 100%."
-  },
-  "rn_kelpie": {
-    "description": "{Kelpie}\n\n{gold|Abilities}\nNon-living; immune to mind spells and negative Water effects. Reduces Water spell damage by 100%. 50% chance of Seaweed Grapple after attacking: binds for 1 round, -50% Speed for 2 rounds."
-  },
-  "rn_walkingStones": {
-    "description": "{Walking Stones}\n\n{gold|Abilities}\nNon-living. 100% Earth spell damage reduction; 20% ranged damage reduction."
-  },
-  "rn_colossus": {
-    "description": "{Colossus}\n\n{gold|Abilities}\nNon-living. Blocks retaliation. 100% Earth spell damage reduction, immunity to negative Earth effects and 30% ranged damage reduction."
-  }
+	"rn_pygmy" : {
+		"description" : "{Pygmy}\n\n{gold|Abilities}\nFearless; immune to Sorrow."
+	},
+	"rn_pygmySurvivor" : {
+		"description" : "{Pygmy Survivor}\n\n{gold|Abilities}\nFearless; immune to Sorrow. 10% chance to cast Bloodlust on itself before attacking, including retaliation."
+	},
+	"rn_tracker" : {
+		"description" : "{Tracker}\n\n{gold|Abilities}\nShooter."
+	},
+	"rn_veteranTracker" : {
+		"description" : "{Veteran Tracker}\n\n{gold|Abilities}\nShooter; no melee penalty."
+	},
+	"rn_cockatrice" : {
+		"description" : "{Cockatrice}\n\n{gold|Abilities}\nFlying. 5% chance of Stone Gaze after attacking."
+	},
+	"rn_direCockatrice" : {
+		"description" : "{Dire Cockatrice}\n\n{gold|Abilities}\nFlying. 10% chance of Stone Gaze after attacking."
+	},
+	"rn_witch" : {
+		"description" : "{Forest Witch}\n\n{gold|Abilities}\nShooter. Magic Mirror: 20%. One Basic Force Field per battle: 2 hexes, 2 rounds."
+	},
+	"rn_priestess" : {
+		"description" : "{Priestess}\n\n{gold|Abilities}\nShooter. Magic Mirror: 30%. Two Advanced Force Fields per battle: 3 hexes, 2 rounds."
+	},
+	"rn_peryton" : {
+		"description" : "{Peryton}\n\n{gold|Abilities}\nFlying. Returns to its starting hex after a melee attack."
+	},
+	"rn_grandPeryton" : {
+		"description" : "{Grand Peryton}\n\n{gold|Abilities}\nFlying. Returns after a melee attack. Jousting: +5% damage per hex moved before a melee attack."
+	},
+	"rn_riverSpirit" : {
+		"description" : "{River Spirit}\n\n{gold|Abilities}\nNon-living; immune to mind spells and negative Water effects. Reduces Water spell damage by 100%."
+	},
+	"rn_kelpie" : {
+		"description" : "{Kelpie}\n\n{gold|Abilities}\nNon-living; immune to mind spells and negative Water effects. Reduces Water spell damage by 100%. 50% chance of Seaweed Grapple after attacking: binds for 1 round, -50% Speed for 2 rounds."
+	},
+	"rn_walkingStones" : {
+		"description" : "{Walking Stones}\n\n{gold|Abilities}\nNon-living. 100% Earth spell damage reduction; 20% ranged damage reduction."
+	},
+	"rn_colossus" : {
+		"description" : "{Colossus}\n\n{gold|Abilities}\nNon-living. Blocks retaliation. 100% Earth spell damage reduction, immunity to negative Earth effects and 30% ranged damage reduction."
+	}
 }

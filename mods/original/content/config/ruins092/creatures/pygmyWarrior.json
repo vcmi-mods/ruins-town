@@ -1,60 +1,60 @@
 {
-	"rn092_pygmyWarrior": {
-		"name": {
-			"singular": "Pygmy Warrior",
-			"plural": "Pygmies Warrior"
+	"rn092_pygmyWarrior" : {
+		"name" : {
+			"singular" : "Pygmy Warrior",
+			"plural" : "Pygmies Warrior"
 		},
-		"level": 1,
-		"special": false,
-		"faction": "ruins_092",
-		"cost": {
-			"wood": 0,
-			"mercury": 0,
-			"ore": 0,
-			"sulfur": 0,
-			"crystal": 0,
-			"gems": 0,
-			"gold": 55
+		"level" : 1,
+		"special" : false,
+		"faction" : "ruins_092",
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 55
 		},
-		"fightValue": 106,
-		"aiValue": 95,
-		"growth": 14,
-		"attack": 5,
-		"defense": 3,
-		"hitPoints": 7,
-		"shots": 0,
-		"speed": 6,
-		"damage": {
-			"min": 1,
-			"max": 3
+		"fightValue" : 106,
+		"aiValue" : 95,
+		"growth" : 14,
+		"attack" : 5,
+		"defense" : 3,
+		"hitPoints" : 7,
+		"shots" : 0,
+		"speed" : 6,
+		"damage" : {
+			"min" : 1,
+			"max" : 3
 		},
-		"spellPoints": 0,
-		"advMapAmount": {
-			"min": 25,
-			"max": 40
+		"spellPoints" : 0,
+		"advMapAmount" : {
+			"min" : 25,
+			"max" : 40
 		},
-		"doubleWide": false,
-		"abilities": {},
-		"hasDoubleWeek": false,
-		"graphics": {
-			"animation": "ruins092/creatures/pygmyWarrior/battle.def",
-			"map": "ruins092/creatures/pygmyWarrior/adventure.def",
-			"iconSmall": "ruins092/creatures/pygmyWarrior/small.png",
-			"iconLarge": "ruins092/creatures/pygmyWarrior/large.png",
-			"timeBetweenFidgets": 1.0,
-			"animationTime": {
-				"walk": 1.0,
-				"idle": 10.0,
-				"attack": 1.0
+		"doubleWide" : false,
+		"abilities" : {},
+		"hasDoubleWeek" : false,
+		"graphics" : {
+			"animation" : "ruins092/creatures/pygmyWarrior/battle.def",
+			"map" : "ruins092/creatures/pygmyWarrior/adventure.def",
+			"iconSmall" : "ruins092/creatures/pygmyWarrior/small.png",
+			"iconLarge" : "ruins092/creatures/pygmyWarrior/large.png",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"idle" : 10.0,
+				"attack" : 1.0
 			}
 		},
-		"sound": {
-			"attack": "HGOBATTK.wav",
-			"defend": "HGOBDFND.wav",
-			"killed": "HGOBKILL.wav",
-			"move": "HGOBMOVE.wav",
-			"wince": "HGOBWNCE.wav"
+		"sound" : {
+			"attack" : "HGOBATTK.wav",
+			"defend" : "HGOBDFND.wav",
+			"killed" : "HGOBKILL.wav",
+			"move" : "HGOBMOVE.wav",
+			"wince" : "HGOBWNCE.wav"
 		},
-		"horde": 6
+		"horde" : 6
 	}
 }

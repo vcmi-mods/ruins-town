@@ -1,49 +1,49 @@
 {
-	"rn092_danu": {
-		"army": [
+	"rn092_danu" : {
+		"army" : [
 			{
-				"creature": "rn092_pygmy",
-				"max": 20,
-				"min": 13
+				"creature" : "rn092_pygmy",
+				"max" : 20,
+				"min" : 13
 			},
 			{
-				"creature": "rn092_stag",
-				"max": 7,
-				"min": 2
+				"creature" : "rn092_stag",
+				"max" : 7,
+				"min" : 2
 			}
 		],
-		"class": "runemaster_092",
-		"spellbook": [
+		"class" : "runemaster_092",
+		"spellbook" : [
 			"bless"
 		],
-		"images": {
-			"large": "ruins092/heroes/danu/large.png",
-			"small": "ruins092/heroes/danu/small.png",
-			"specialtyLarge": "ruins092/heroes/danu/slarge.png",
-			"specialtySmall": "ruins092/heroes/danu/ssmall.png"
+		"images" : {
+			"large" : "ruins092/heroes/danu/large.png",
+			"small" : "ruins092/heroes/danu/small.png",
+			"specialtyLarge" : "ruins092/heroes/danu/slarge.png",
+			"specialtySmall" : "ruins092/heroes/danu/ssmall.png"
 		},
-		"skills": [
+		"skills" : [
 			{
-				"level": "advanced",
-				"skill": "waterMagic"
+				"level" : "advanced",
+				"skill" : "waterMagic"
 			}
 		],
-		"specialty": {
-			"bonuses": {
-				"mana": {
-					"val": 3,
-					"type": "MANA_REGENERATION",
-					"valueType": "BASE_NUMBER"
+		"specialty" : {
+			"bonuses" : {
+				"mana" : {
+					"val" : 3,
+					"type" : "MANA_REGENERATION",
+					"valueType" : "BASE_NUMBER"
 				}
 			}
 		},
-		"texts": {
-			"biography": "Danu is master of the mana rune. Born the banks of a sacred river, it was initiated in the ritualistic arts of the water goddess. It preaches about the purity of the element and the renewal it provides.",
-			"name": "Danu",
-			"specialty": {
-				"description": "Regenerates 3 additional mana points per day outside full mana restoration. Starts with Bless.",
-				"name": "Mana Rune",
-				"tooltip": "Regenerates 3 additional mana points per day outside full mana restoration. Starts with Bless."
+		"texts" : {
+			"biography" : "Danu is master of the mana rune. Born the banks of a sacred river, it was initiated in the ritualistic arts of the water goddess. It preaches about the purity of the element and the renewal it provides.",
+			"name" : "Danu",
+			"specialty" : {
+				"description" : "Regenerates 3 additional mana points per day outside full mana restoration. Starts with Bless.",
+				"name" : "Mana Rune",
+				"tooltip" : "Regenerates 3 additional mana points per day outside full mana restoration. Starts with Bless."
 			}
 		}
 	}

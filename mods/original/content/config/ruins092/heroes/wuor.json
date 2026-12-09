@@ -1,45 +1,45 @@
 {
-  "rn092_wuor": {
-    "army": [
-      {
-        "creature": "rn092_pygmy",
-        "max": 21,
-        "min": 17
-      },
-      {
-        "creature": "rn092_pygmyWarrior",
-        "max": 13,
-        "min": 5
-      }
-    ],
-    "class": "guardian_092",
-    "images": {
-      "large": "ruins092/heroes/wuor/large.png",
-      "small": "ruins092/heroes/wuor/small.png",
-      "specialtyLarge": "ruins092/heroes/wuor/slarge.png",
-      "specialtySmall": "ruins092/heroes/wuor/ssmall.png"
-    },
-    "skills": [
-      {
-        "level": "basic",
-        "skill": "offence"
-      },
-      {
-        "level": "basic",
-        "skill": "leadership"
-      }
-    ],
-    "specialty": {
-      "creature": "rn092_pygmy"
-    },
-    "texts": {
-      "biography": "In a tribe of Pygmies or you inherit the leadership or you take. Wuor was not born to be a leader, but he was born good in a fight. 'Boss' and 'fighter' in the language of the Pygmies is the same word.",
-      "name": "Wuor",
-      "specialty": {
-        "description": "Pygmy / Pygmy Warrior: +1 Speed; +5% Attack and Defense per 1 full hero level.",
-        "name": "Pygmy Chief",
-        "tooltip": "Pygmy / Pygmy Warrior: +1 Speed; +5% Attack and Defense per 1 full hero level."
-      }
-    }
-  }
+	"rn092_wuor" : {
+		"army" : [
+			{
+				"creature" : "rn092_pygmy",
+				"max" : 21,
+				"min" : 17
+			},
+			{
+				"creature" : "rn092_pygmyWarrior",
+				"max" : 13,
+				"min" : 5
+			}
+		],
+		"class" : "guardian_092",
+		"images" : {
+			"large" : "ruins092/heroes/wuor/large.png",
+			"small" : "ruins092/heroes/wuor/small.png",
+			"specialtyLarge" : "ruins092/heroes/wuor/slarge.png",
+			"specialtySmall" : "ruins092/heroes/wuor/ssmall.png"
+		},
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "offence"
+			},
+			{
+				"level" : "basic",
+				"skill" : "leadership"
+			}
+		],
+		"specialty" : {
+			"creature" : "rn092_pygmy"
+		},
+		"texts" : {
+			"biography" : "In a tribe of Pygmies or you inherit the leadership or you take. Wuor was not born to be a leader, but he was born good in a fight. 'Boss' and 'fighter' in the language of the Pygmies is the same word.",
+			"name" : "Wuor",
+			"specialty" : {
+				"description" : "Pygmy / Pygmy Warrior: +1 Speed; +5% Attack and Defense per 1 full hero level.",
+				"name" : "Pygmy Chief",
+				"tooltip" : "Pygmy / Pygmy Warrior: +1 Speed; +5% Attack and Defense per 1 full hero level."
+			}
+		}
+	}
 }

@@ -1,329 +1,329 @@
 {
-	"ruins_092": {
-		"town": {
-			"structures": {
-				"castle": {
-					"animation": "ruins092/buildings/castle",
-					"area": "ruins092/town/area/castle",
-					"border": "ruins092/town/border/castle",
-					"x": 77,
-					"y": 73,
-					"z": 2
+	"ruins_092" : {
+		"town" : {
+			"structures" : {
+				"castle" : {
+					"animation" : "ruins092/buildings/castle",
+					"area" : "ruins092/town/area/castle",
+					"border" : "ruins092/town/border/castle",
+					"x" : 77,
+					"y" : 73,
+					"z" : 2
 				},
-				"citadel": {
-					"animation": "ruins092/buildings/citadel",
-					"area": "ruins092/town/area/citadel",
-					"border": "ruins092/town/border/citadel",
-					"x": 82,
-					"y": 72,
-					"z": 1
+				"citadel" : {
+					"animation" : "ruins092/buildings/citadel",
+					"area" : "ruins092/town/area/citadel",
+					"border" : "ruins092/town/border/citadel",
+					"x" : 82,
+					"y" : 72,
+					"z" : 1
 				},
-				"fort": {
-					"animation": "ruins092/buildings/fort",
-					"area": "ruins092/town/area/fort",
-					"border": "ruins092/town/border/fort",
-					"x": 108,
-					"y": 76,
-					"z": 0
+				"fort" : {
+					"animation" : "ruins092/buildings/fort",
+					"area" : "ruins092/town/area/fort",
+					"border" : "ruins092/town/border/fort",
+					"x" : 108,
+					"y" : 76,
+					"z" : 0
 				},
-				"blacksmith": {
-					"animation": "ruins092/buildings/blacksmith",
-					"area": "ruins092/town/area/blacksmith",
-					"border": "ruins092/town/border/blacksmith",
-					"x": 366,
-					"y": 230,
-					"z": 4
+				"blacksmith" : {
+					"animation" : "ruins092/buildings/blacksmith",
+					"area" : "ruins092/town/area/blacksmith",
+					"border" : "ruins092/town/border/blacksmith",
+					"x" : 366,
+					"y" : 230,
+					"z" : 4
 				},
-				"marketplace": {
-					"animation": "ruins092/buildings/marketplace",
-					"area": "ruins092/town/area/marketplace",
-					"border": "ruins092/town/border/marketplace",
-					"x": 198,
-					"y": 292,
-					"z": 8
+				"marketplace" : {
+					"animation" : "ruins092/buildings/marketplace",
+					"area" : "ruins092/town/area/marketplace",
+					"border" : "ruins092/town/border/marketplace",
+					"x" : 198,
+					"y" : 292,
+					"z" : 8
 				},
-				"resourceSilo": {
-					"animation": "ruins092/buildings/resourceSilo",
-					"area": "ruins092/town/area/resourceSilo",
-					"border": "ruins092/town/border/resourceSilo",
-					"x": 269,
-					"y": 321,
-					"z": 9
+				"resourceSilo" : {
+					"animation" : "ruins092/buildings/resourceSilo",
+					"area" : "ruins092/town/area/resourceSilo",
+					"border" : "ruins092/town/border/resourceSilo",
+					"x" : 269,
+					"y" : 321,
+					"z" : 9
 				},
-				"mageGuild1": {
-					"animation": "ruins092/buildings/mageguild1",
-					"area": "ruins092/town/area/mageguild1",
-					"border": "ruins092/town/border/mageguild1",
-					"x": 102,
-					"y": 304,
-					"z": 8
+				"mageGuild1" : {
+					"animation" : "ruins092/buildings/mageguild1",
+					"area" : "ruins092/town/area/mageguild1",
+					"border" : "ruins092/town/border/mageguild1",
+					"x" : 102,
+					"y" : 304,
+					"z" : 8
 				},
-				"mageGuild2": {
-					"animation": "ruins092/buildings/mageguild2",
-					"area": "ruins092/town/area/mageguild2",
-					"border": "ruins092/town/border/mageguild2",
-					"x": 103,
-					"y": 271,
-					"z": 9
+				"mageGuild2" : {
+					"animation" : "ruins092/buildings/mageguild2",
+					"area" : "ruins092/town/area/mageguild2",
+					"border" : "ruins092/town/border/mageguild2",
+					"x" : 103,
+					"y" : 271,
+					"z" : 9
 				},
-				"mageGuild3": {
-					"animation": "ruins092/buildings/mageguild3",
-					"area": "ruins092/town/area/mageguild3",
-					"border": "ruins092/town/border/mageguild3",
-					"x": 102,
-					"y": 235,
-					"z": 10
+				"mageGuild3" : {
+					"animation" : "ruins092/buildings/mageguild3",
+					"area" : "ruins092/town/area/mageguild3",
+					"border" : "ruins092/town/border/mageguild3",
+					"x" : 102,
+					"y" : 235,
+					"z" : 10
 				},
-				"mageGuild4": {
-					"animation": "ruins092/buildings/mageguild4",
-					"area": "ruins092/town/area/mageguild4",
-					"border": "ruins092/town/border/mageguild4",
-					"x": 100,
-					"y": 203,
-					"z": 11
+				"mageGuild4" : {
+					"animation" : "ruins092/buildings/mageguild4",
+					"area" : "ruins092/town/area/mageguild4",
+					"border" : "ruins092/town/border/mageguild4",
+					"x" : 100,
+					"y" : 203,
+					"z" : 11
 				},
-				"shipyard": {
-					"animation": "ruins092/buildings/shipyard",
-					"area": "ruins092/town/area/shipyard",
-					"border": "ruins092/town/border/shipyard",
-					"x": 493,
-					"y": 280,
-					"z": 9
+				"shipyard" : {
+					"animation" : "ruins092/buildings/shipyard",
+					"area" : "ruins092/town/area/shipyard",
+					"border" : "ruins092/town/border/shipyard",
+					"x" : 493,
+					"y" : 280,
+					"z" : 9
 				},
-				"tavern": {
-					"animation": "ruins092/buildings/tavern",
-					"area": "ruins092/town/area/tavern",
-					"border": "ruins092/town/border/tavern",
-					"x": 399,
-					"y": 244,
-					"z": 8
+				"tavern" : {
+					"animation" : "ruins092/buildings/tavern",
+					"area" : "ruins092/town/area/tavern",
+					"border" : "ruins092/town/border/tavern",
+					"x" : 399,
+					"y" : 244,
+					"z" : 8
 				},
-				"grail": {
-					"animation": "ruins092/buildings/grail",
-					"area": "ruins092/town/area/grail",
-					"border": "ruins092/town/border/grail",
-					"x": 567,
-					"y": 30,
-					"z": 5,
-					"hidden": true
+				"grail" : {
+					"animation" : "ruins092/buildings/grail",
+					"area" : "ruins092/town/area/grail",
+					"border" : "ruins092/town/border/grail",
+					"x" : 567,
+					"y" : 30,
+					"z" : 5,
+					"hidden" : true
 				},
-				"capitol": {
-					"animation": "ruins092/buildings/capitol",
-					"area": "ruins092/town/area/capitol",
-					"border": "ruins092/town/border/capitol",
-					"x": 488,
-					"y": 185,
-					"z": 3
+				"capitol" : {
+					"animation" : "ruins092/buildings/capitol",
+					"area" : "ruins092/town/area/capitol",
+					"border" : "ruins092/town/border/capitol",
+					"x" : 488,
+					"y" : 185,
+					"z" : 3
 				},
-				"cityHall": {
-					"animation": "ruins092/buildings/cityHall",
-					"area": "ruins092/town/area/cityHall",
-					"border": "ruins092/town/border/cityHall",
-					"x": 490,
-					"y": 185,
-					"z": 2
+				"cityHall" : {
+					"animation" : "ruins092/buildings/cityHall",
+					"area" : "ruins092/town/area/cityHall",
+					"border" : "ruins092/town/border/cityHall",
+					"x" : 490,
+					"y" : 185,
+					"z" : 2
 				},
-				"townHall": {
-					"animation": "ruins092/buildings/townHall",
-					"area": "ruins092/town/area/townHall",
-					"border": "ruins092/town/border/townHall",
-					"x": 491,
-					"y": 219,
-					"z": 1
+				"townHall" : {
+					"animation" : "ruins092/buildings/townHall",
+					"area" : "ruins092/town/area/townHall",
+					"border" : "ruins092/town/border/townHall",
+					"x" : 491,
+					"y" : 219,
+					"z" : 1
 				},
-				"villageHall": {
-					"animation": "ruins092/buildings/villageHall",
-					"area": "ruins092/town/area/villageHall",
-					"border": "ruins092/town/border/villageHall",
-					"x": 602,
-					"y": 219,
-					"z": 0
+				"villageHall" : {
+					"animation" : "ruins092/buildings/villageHall",
+					"area" : "ruins092/town/area/villageHall",
+					"border" : "ruins092/town/border/villageHall",
+					"x" : 602,
+					"y" : 219,
+					"z" : 0
 				},
-				"dwellingLvl1": {
-					"animation": "ruins092/buildings/dwellingLvl1",
-					"area": "ruins092/town/area/dwellingLvl1",
-					"border": "ruins092/town/border/dwellingLvl1",
-					"x": 29,
-					"y": 207,
-					"z": 0
+				"dwellingLvl1" : {
+					"animation" : "ruins092/buildings/dwellingLvl1",
+					"area" : "ruins092/town/area/dwellingLvl1",
+					"border" : "ruins092/town/border/dwellingLvl1",
+					"x" : 29,
+					"y" : 207,
+					"z" : 0
 				},
-				"dwellingUpLvl1": {
-					"animation": "ruins092/buildings/dwellingUpLvl1",
-					"area": "ruins092/town/area/dwellingUpLvl1",
-					"border": "ruins092/town/border/dwellingUpLvl1",
-					"x": 10,
-					"y": 196,
-					"z": 1
+				"dwellingUpLvl1" : {
+					"animation" : "ruins092/buildings/dwellingUpLvl1",
+					"area" : "ruins092/town/area/dwellingUpLvl1",
+					"border" : "ruins092/town/border/dwellingUpLvl1",
+					"x" : 10,
+					"y" : 196,
+					"z" : 1
 				},
-				"horde1": {
-					"animation": "ruins092/buildings/dwellingHordeLvl1",
-					"area": "ruins092/town/area/dwellingHordeLvl1",
-					"border": "ruins092/town/border/dwellingHordeLvl1",
-					"hidden": true,
-					"x": 0,
-					"y": 196,
-					"z": 2
+				"horde1" : {
+					"animation" : "ruins092/buildings/dwellingHordeLvl1",
+					"area" : "ruins092/town/area/dwellingHordeLvl1",
+					"border" : "ruins092/town/border/dwellingHordeLvl1",
+					"hidden" : true,
+					"x" : 0,
+					"y" : 196,
+					"z" : 2
 				},
-				"horde1Upgr": {
-					"animation": "ruins092/buildings/dwellingHordeUpLvl1",
-					"area": "ruins092/town/area/dwellingHordeUpLvl1",
-					"border": "ruins092/town/border/dwellingHordeUpLvl1",
-					"hidden": true,
-					"x": 0,
-					"y": 196,
-					"z": 3
+				"horde1Upgr" : {
+					"animation" : "ruins092/buildings/dwellingHordeUpLvl1",
+					"area" : "ruins092/town/area/dwellingHordeUpLvl1",
+					"border" : "ruins092/town/border/dwellingHordeUpLvl1",
+					"hidden" : true,
+					"x" : 0,
+					"y" : 196,
+					"z" : 3
 				},
-				"dwellingLvl2": {
-					"animation": "ruins092/buildings/dwellingLvl2",
-					"area": "ruins092/town/area/dwellingLvl2",
-					"border": "ruins092/town/border/dwellingLvl2",
-					"x": 181,
-					"y": 179,
-					"z": 3
+				"dwellingLvl2" : {
+					"animation" : "ruins092/buildings/dwellingLvl2",
+					"area" : "ruins092/town/area/dwellingLvl2",
+					"border" : "ruins092/town/border/dwellingLvl2",
+					"x" : 181,
+					"y" : 179,
+					"z" : 3
 				},
-				"dwellingUpLvl2": {
-					"animation": "ruins092/buildings/dwellingUpLvl2",
-					"area": "ruins092/town/area/dwellingUpLvl2",
-					"border": "ruins092/town/border/dwellingUpLvl2",
-					"x": 87,
-					"y": 179,
-					"z": 4
+				"dwellingUpLvl2" : {
+					"animation" : "ruins092/buildings/dwellingUpLvl2",
+					"area" : "ruins092/town/area/dwellingUpLvl2",
+					"border" : "ruins092/town/border/dwellingUpLvl2",
+					"x" : 87,
+					"y" : 179,
+					"z" : 4
 				},
-				"dwellingLvl3": {
-					"animation": "ruins092/buildings/dwellingLvl3",
-					"area": "ruins092/town/area/dwellingLvl3",
-					"border": "ruins092/town/border/dwellingLvl3",
-					"x": 281,
-					"y": 269,
-					"z": 5
+				"dwellingLvl3" : {
+					"animation" : "ruins092/buildings/dwellingLvl3",
+					"area" : "ruins092/town/area/dwellingLvl3",
+					"border" : "ruins092/town/border/dwellingLvl3",
+					"x" : 281,
+					"y" : 269,
+					"z" : 5
 				},
-				"dwellingUpLvl3": {
-					"animation": "ruins092/buildings/dwellingUpLvl3",
-					"area": "ruins092/town/area/dwellingUpLvl3",
-					"border": "ruins092/town/border/dwellingUpLvl3",
-					"x": 207,
-					"y": 268,
-					"z": 6
+				"dwellingUpLvl3" : {
+					"animation" : "ruins092/buildings/dwellingUpLvl3",
+					"area" : "ruins092/town/area/dwellingUpLvl3",
+					"border" : "ruins092/town/border/dwellingUpLvl3",
+					"x" : 207,
+					"y" : 268,
+					"z" : 6
 				},
-				"dwellingUp2Lvl3": {
-					"animation": "ruins092/buildings/dwellingUpUpUpLvl3",
-					"area": "ruins092/town/area/dwellingUpUpUpLvl3",
-					"border": "ruins092/town/border/dwellingUpUpUpLvl3",
-					"x": 113,
-					"y": 240,
-					"z": 7
+				"dwellingUp2Lvl3" : {
+					"animation" : "ruins092/buildings/dwellingUpUpUpLvl3",
+					"area" : "ruins092/town/area/dwellingUpUpUpLvl3",
+					"border" : "ruins092/town/border/dwellingUpUpUpLvl3",
+					"x" : 113,
+					"y" : 240,
+					"z" : 7
 				},
-				"dwellingLvl4": {
-					"animation": "ruins092/buildings/dwellingLvl4",
-					"area": "ruins092/town/area/dwellingLvl4",
-					"border": "ruins092/town/border/dwellingLvl4",
-					"x": 30,
-					"y": 118,
-					"z": 3
+				"dwellingLvl4" : {
+					"animation" : "ruins092/buildings/dwellingLvl4",
+					"area" : "ruins092/town/area/dwellingLvl4",
+					"border" : "ruins092/town/border/dwellingLvl4",
+					"x" : 30,
+					"y" : 118,
+					"z" : 3
 				},
-				"dwellingUpLvl4": {
-					"animation": "ruins092/buildings/dwellingUpLvl4",
-					"area": "ruins092/town/area/dwellingUpLvl4",
-					"border": "ruins092/town/border/dwellingUpLvl4",
-					"x": 30,
-					"y": 118,
-					"z": 4
+				"dwellingUpLvl4" : {
+					"animation" : "ruins092/buildings/dwellingUpLvl4",
+					"area" : "ruins092/town/area/dwellingUpLvl4",
+					"border" : "ruins092/town/border/dwellingUpLvl4",
+					"x" : 30,
+					"y" : 118,
+					"z" : 4
 				},
-				"dwellingLvl5": {
-					"animation": "ruins092/buildings/dwellingLvl5",
-					"area": "ruins092/town/area/dwellingLvl5",
-					"border": "ruins092/town/border/dwellingLvl5",
-					"x": 358,
-					"y": 182,
-					"z": 0
+				"dwellingLvl5" : {
+					"animation" : "ruins092/buildings/dwellingLvl5",
+					"area" : "ruins092/town/area/dwellingLvl5",
+					"border" : "ruins092/town/border/dwellingLvl5",
+					"x" : 358,
+					"y" : 182,
+					"z" : 0
 				},
-				"dwellingUpLvl5": {
-					"animation": "ruins092/buildings/dwellingUpLvl5",
-					"area": "ruins092/town/area/dwellingUpLvl5",
-					"border": "ruins092/town/border/dwellingUpLvl5",
-					"x": 334,
-					"y": 173,
-					"z": 1
+				"dwellingUpLvl5" : {
+					"animation" : "ruins092/buildings/dwellingUpLvl5",
+					"area" : "ruins092/town/area/dwellingUpLvl5",
+					"border" : "ruins092/town/border/dwellingUpLvl5",
+					"x" : 334,
+					"y" : 173,
+					"z" : 1
 				},
-				"horde2": {
-					"animation": "ruins092/buildings/dwellingHordeLvl5",
-					"area": "ruins092/town/area/dwellingHordeLvl5",
-					"border": "ruins092/town/border/dwellingHordeLvl5",
-					"x": 358,
-					"y": 178,
-					"z": 2
+				"horde2" : {
+					"animation" : "ruins092/buildings/dwellingHordeLvl5",
+					"area" : "ruins092/town/area/dwellingHordeLvl5",
+					"border" : "ruins092/town/border/dwellingHordeLvl5",
+					"x" : 358,
+					"y" : 178,
+					"z" : 2
 				},
-				"horde2Upgr": {
-					"animation": "ruins092/buildings/dwellingHordeUpLvl5",
-					"area": "ruins092/town/area/dwellingHordeUpLvl5",
-					"border": "ruins092/town/border/dwellingHordeUpLvl5",
-					"x": 358,
-					"y": 178,
-					"z": 3
+				"horde2Upgr" : {
+					"animation" : "ruins092/buildings/dwellingHordeUpLvl5",
+					"area" : "ruins092/town/area/dwellingHordeUpLvl5",
+					"border" : "ruins092/town/border/dwellingHordeUpLvl5",
+					"x" : 358,
+					"y" : 178,
+					"z" : 3
 				},
-				"dwellingLvl6": {
-					"animation": "ruins092/buildings/dwellingLvl6",
-					"area": "ruins092/town/area/dwellingLvl6",
-					"border": "ruins092/town/border/dwellingLvl6",
-					"x": 0,
-					"y": 43,
-					"z": 0
+				"dwellingLvl6" : {
+					"animation" : "ruins092/buildings/dwellingLvl6",
+					"area" : "ruins092/town/area/dwellingLvl6",
+					"border" : "ruins092/town/border/dwellingLvl6",
+					"x" : 0,
+					"y" : 43,
+					"z" : 0
 				},
-				"dwellingUpLvl6": {
-					"animation": "ruins092/buildings/dwellingUpLvl6",
-					"area": "ruins092/town/area/dwellingUpLvl6",
-					"border": "ruins092/town/border/dwellingUpLvl6",
-					"x": 0,
-					"y": 43,
-					"z": 1
+				"dwellingUpLvl6" : {
+					"animation" : "ruins092/buildings/dwellingUpLvl6",
+					"area" : "ruins092/town/area/dwellingUpLvl6",
+					"border" : "ruins092/town/border/dwellingUpLvl6",
+					"x" : 0,
+					"y" : 43,
+					"z" : 1
 				},
-				"dwellingUp2Lvl6": {
-					"animation": "ruins092/buildings/dwellingAlternateLvl6",
-					"area": "ruins092/town/area/dwellingAlternateLvl6",
-					"border": "ruins092/town/border/dwellingAlternateLvl6",
-					"x": 259,
-					"y": 203,
-					"z": 5
+				"dwellingUp2Lvl6" : {
+					"animation" : "ruins092/buildings/dwellingAlternateLvl6",
+					"area" : "ruins092/town/area/dwellingAlternateLvl6",
+					"border" : "ruins092/town/border/dwellingAlternateLvl6",
+					"x" : 259,
+					"y" : 203,
+					"z" : 5
 				},
-				"dwellingUp3Lvl6": {
-					"animation": "ruins092/buildings/dwellingAlternateUpLvl6",
-					"area": "ruins092/town/area/dwellingAltUpLvl6",
-					"border": "ruins092/town/border/dwellingAltUpLvl6",
-					"x": 259,
-					"y": 169,
-					"z": 6
+				"dwellingUp3Lvl6" : {
+					"animation" : "ruins092/buildings/dwellingAlternateUpLvl6",
+					"area" : "ruins092/town/area/dwellingAltUpLvl6",
+					"border" : "ruins092/town/border/dwellingAltUpLvl6",
+					"x" : 259,
+					"y" : 169,
+					"z" : 6
 				},
-				"dwellingLvl7": {
-					"animation": "ruins092/buildings/dwellingLvl7",
-					"area": "ruins092/town/area/dwellingLvl7",
-					"border": "ruins092/town/border/dwellingLvl7",
-					"x": 683,
-					"y": 242,
-					"z": 4
+				"dwellingLvl7" : {
+					"animation" : "ruins092/buildings/dwellingLvl7",
+					"area" : "ruins092/town/area/dwellingLvl7",
+					"border" : "ruins092/town/border/dwellingLvl7",
+					"x" : 683,
+					"y" : 242,
+					"z" : 4
 				},
-				"dwellingUpLvl7": {
-					"animation": "ruins092/buildings/dwellingUpLvl7",
-					"area": "ruins092/town/area/dwellingUpLvl7",
-					"border": "ruins092/town/border/dwellingUpLvl7",
-					"x": 683,
-					"y": 171,
-					"z": 5
+				"dwellingUpLvl7" : {
+					"animation" : "ruins092/buildings/dwellingUpLvl7",
+					"area" : "ruins092/town/area/dwellingUpLvl7",
+					"border" : "ruins092/town/border/dwellingUpLvl7",
+					"x" : 683,
+					"y" : 171,
+					"z" : 5
 				},
-				"vault": {
-					"animation": "ruins092/buildings/vault",
-					"area": "ruins092/town/area/vault",
-					"border": "ruins092/town/border/vault",
-					"x": 660,
-					"y": 320,
-					"z": 6
+				"vault" : {
+					"animation" : "ruins092/buildings/vault",
+					"area" : "ruins092/town/area/vault",
+					"border" : "ruins092/town/border/vault",
+					"x" : 660,
+					"y" : 320,
+					"z" : 6
 				},
-				"face": {
-					"animation": "ruins092/buildings/face",
-					"area": "ruins092/town/area/face",
-					"border": "ruins092/town/border/face",
-					"x": 37,
-					"y": 282,
-					"z": 10
+				"face" : {
+					"animation" : "ruins092/buildings/face",
+					"area" : "ruins092/town/area/face",
+					"border" : "ruins092/town/border/face",
+					"x" : 37,
+					"y" : 282,
+					"z" : 10
 				}
 			}
 		}

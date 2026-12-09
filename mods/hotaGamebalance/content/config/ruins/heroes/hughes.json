@@ -1,13 +1,13 @@
 {
-  "ruins-town:06rn_hughes": {
-    "specialty": {
-      "stepSize": 10
-    },
-    "texts": {
-      "specialty": {
-        "description": "Wild Man / Wild Chief: +1 Speed; +10% Attack and Defense per 1 full hero level.",
-        "tooltip": "Wild Man / Wild Chief: +1 Speed; +10% Attack and Defense per 1 full hero level."
-      }
-    }
-  }
+	"ruins-town:06rn_hughes" : {
+		"specialty" : {
+			"stepSize" : 10
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Wild Man / Wild Chief: +1 Speed; +10% Attack and Defense per 1 full hero level.",
+				"tooltip" : "Wild Man / Wild Chief: +1 Speed; +10% Attack and Defense per 1 full hero level."
+			}
+		}
+	}
 }

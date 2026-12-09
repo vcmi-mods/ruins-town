@@ -1,50 +1,50 @@
 {
-  "05rn_herian": {
-    "army": [
-      {
-        "creature": "rn_creature_lvl1",
-        "max": 25,
-        "min": 20
-      },
-      {
-        "creature": "rn_creature_lvl3",
-        "max": 6,
-        "min": 4
-      },
-      {
-        "creature": "rn_creature_lvl3",
-        "max": 6,
-        "min": 4
-      }
-    ],
-    "class": "rn_might",
-    "images": {
-      "large": "ruins/heroes/herian_l.png",
-      "small": "ruins/heroes/herian_s.png",
-      "specialtyLarge": "ruins/heroes/herian_sl.png",
-      "specialtySmall": "ruins/heroes/herian_ss.png"
-    },
-    "skills": [
-      {
-        "level": "basic",
-        "skill": "archery"
-      },
-      {
-        "level": "basic",
-        "skill": "evasion"
-      }
-    ],
-    "specialty": {
-      "creature": "rn_creature_lvl3"
-    },
-    "texts": {
-      "biography": "Herian, renowned throughout the AvLean Empire as its finest archer and the embodiment of loyalty, faced an extraordinary twist of fate during his missions to safeguard the realm. Cursed to shed his mortal flesh, he transformed into a spectral being. Determined to safeguard his reputation, he sought refuge within the sanctuary of the forests, revealing his presence only to a select few whom he held dear as true friends.",
-      "name": "Herian",
-      "specialty": {
-        "description": "Tracker / Huntsman: +1 Speed; +5% Attack and Defense per 3 full hero levels.",
-        "name": "Hunter",
-        "tooltip": "Tracker / Huntsman: +1 Speed; +5% Attack and Defense per 3 full hero levels."
-      }
-    }
-  }
+	"05rn_herian" : {
+		"army" : [
+			{
+				"creature" : "rn_creature_lvl1",
+				"max" : 25,
+				"min" : 20
+			},
+			{
+				"creature" : "rn_creature_lvl3",
+				"max" : 6,
+				"min" : 4
+			},
+			{
+				"creature" : "rn_creature_lvl3",
+				"max" : 6,
+				"min" : 4
+			}
+		],
+		"class" : "rn_might",
+		"images" : {
+			"large" : "ruins/heroes/herian_l.png",
+			"small" : "ruins/heroes/herian_s.png",
+			"specialtyLarge" : "ruins/heroes/herian_sl.png",
+			"specialtySmall" : "ruins/heroes/herian_ss.png"
+		},
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "archery"
+			},
+			{
+				"level" : "basic",
+				"skill" : "evasion"
+			}
+		],
+		"specialty" : {
+			"creature" : "rn_creature_lvl3"
+		},
+		"texts" : {
+			"biography" : "Herian, renowned throughout the AvLean Empire as its finest archer and the embodiment of loyalty, faced an extraordinary twist of fate during his missions to safeguard the realm. Cursed to shed his mortal flesh, he transformed into a spectral being. Determined to safeguard his reputation, he sought refuge within the sanctuary of the forests, revealing his presence only to a select few whom he held dear as true friends.",
+			"name" : "Herian",
+			"specialty" : {
+				"description" : "Tracker / Huntsman: +1 Speed; +5% Attack and Defense per 3 full hero levels.",
+				"name" : "Hunter",
+				"tooltip" : "Tracker / Huntsman: +1 Speed; +5% Attack and Defense per 3 full hero levels."
+			}
+		}
+	}
 }

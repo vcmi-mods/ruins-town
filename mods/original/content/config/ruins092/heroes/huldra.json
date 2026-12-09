@@ -1,46 +1,46 @@
 {
-	"rn092_huldra": {
-		"army": [
+	"rn092_huldra" : {
+		"army" : [
 			{
-				"creature": "rn092_darkStag",
-				"max": 10,
-				"min": 5
+				"creature" : "rn092_darkStag",
+				"max" : 10,
+				"min" : 5
 			}
 		],
-		"class": "hermit_092",
-		"spellbook": [],
-		"images": {
-			"large": "ruins092/heroes/huldra/large.png",
-			"small": "ruins092/heroes/huldra/small.png",
-			"specialtyLarge": "ruins092/heroes/huldra/slarge.png",
-			"specialtySmall": "ruins092/heroes/huldra/ssmall.png"
+		"class" : "hermit_092",
+		"spellbook" : [],
+		"images" : {
+			"large" : "ruins092/heroes/huldra/large.png",
+			"small" : "ruins092/heroes/huldra/small.png",
+			"specialtyLarge" : "ruins092/heroes/huldra/slarge.png",
+			"specialtySmall" : "ruins092/heroes/huldra/ssmall.png"
 		},
-		"skills": [
+		"skills" : [
 			{
-				"level": "basic",
-				"skill": "wisdom"
+				"level" : "basic",
+				"skill" : "wisdom"
 			},
 			{
-				"level": "basic",
-				"skill": "diplomacy"
+				"level" : "basic",
+				"skill" : "diplomacy"
 			}
 		],
-		"specialty": {
-			"bonuses": {
-				"noFlee": {
-					"type": "BATTLE_CAN_FLEE",
-					"propagator": "BATTLE_WIDE",
-					"val": -100
+		"specialty" : {
+			"bonuses" : {
+				"noFlee" : {
+					"type" : "BATTLE_CAN_FLEE",
+					"propagator" : "BATTLE_WIDE",
+					"val" : -100
 				}
 			}
 		},
-		"texts": {
-			"biography": "Huldra is a beautiful and lovely creature that inhabits the forest. Whenever an adventurous adventurer enters his domains it seduces him into the deep loops of his charm.",
-			"name": "Huldra",
-			"specialty": {
-				"description": "Neither hero can retreat or surrender in a battle against another hero involving Huldra, subject to engine retreat-permission rules.",
-				"name": "Lure",
-				"tooltip": "Neither hero can retreat or surrender in a battle against another hero involving Huldra, subject to engine retreat-permission rules."
+		"texts" : {
+			"biography" : "Huldra is a beautiful and lovely creature that inhabits the forest. Whenever an adventurous adventurer enters his domains it seduces him into the deep loops of his charm.",
+			"name" : "Huldra",
+			"specialty" : {
+				"description" : "Neither hero can retreat or surrender in a battle against another hero involving Huldra, subject to engine retreat-permission rules.",
+				"name" : "Lure",
+				"tooltip" : "Neither hero can retreat or surrender in a battle against another hero involving Huldra, subject to engine retreat-permission rules."
 			}
 		}
 	}

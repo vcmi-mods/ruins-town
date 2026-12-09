@@ -1,25 +1,25 @@
 {
-  "name": "HotA First Aid connector",
-  "author": "Fiorin, Stefan Ciobanu, VCMI community",
-  "version": "1.0",
-  "modType": "Compatibility",
-  "depends": [
-    "hota.gamebalance.skills.firstaid"
-  ],
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "heroes": [
-    "config/myra.json"
-  ],
-  "german": {
-    "translations": [
-      "translation/german.json"
-    ]
-  },
-  "chinese": {
-    "translations": [
-      "translation/chinese.json"
-    ]
-  }
+	"name" : "HotA First Aid connector",
+	"author" : "Fiorin, Stefan Ciobanu, VCMI community",
+	"version" : "1.0",
+	"modType" : "Compatibility",
+	"depends" : [
+		"hota.gamebalance.skills.firstaid"
+	],
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"heroes" : [
+		"config/myra.json"
+	],
+	"german" : {
+		"translations" : [
+			"translation/german.json"
+		]
+	},
+	"chinese" : {
+		"translations" : [
+			"translation/chinese.json"
+		]
+	}
 }

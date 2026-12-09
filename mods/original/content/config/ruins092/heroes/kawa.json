@@ -1,93 +1,93 @@
 {
-	"rn092_kawa": {
-		"army": [
+	"rn092_kawa" : {
+		"army" : [
 			{
-				"creature": "rn092_solitary",
-				"max": 6,
-				"min": 3
+				"creature" : "rn092_solitary",
+				"max" : 6,
+				"min" : 3
 			},
 			{
-				"creature": "rn092_hermit",
-				"max": 3,
-				"min": 2
+				"creature" : "rn092_hermit",
+				"max" : 3,
+				"min" : 2
 			}
 		],
-		"class": "hermit_092",
-		"spellbook": [
+		"class" : "hermit_092",
+		"spellbook" : [
 			"forceField"
 		],
-		"images": {
-			"large": "ruins092/heroes/kawa/large.png",
-			"small": "ruins092/heroes/kawa/small.png",
-			"specialtyLarge": "ruins092/heroes/kawa/slarge.png",
-			"specialtySmall": "ruins092/heroes/kawa/ssmall.png"
+		"images" : {
+			"large" : "ruins092/heroes/kawa/large.png",
+			"small" : "ruins092/heroes/kawa/small.png",
+			"specialtyLarge" : "ruins092/heroes/kawa/slarge.png",
+			"specialtySmall" : "ruins092/heroes/kawa/ssmall.png"
 		},
-		"skills": [
+		"skills" : [
 			{
-				"level": "basic",
-				"skill": "wisdom"
+				"level" : "basic",
+				"skill" : "wisdom"
 			},
 			{
-				"level": "basic",
-				"skill": "tactics"
+				"level" : "basic",
+				"skill" : "tactics"
 			}
 		],
-		"specialty": {
-			"bonuses": {
-				"bonus1": {
-					"subtype": "spell.forceField",
-					"type": "SPELL",
-					"val": 3
+		"specialty" : {
+			"bonuses" : {
+				"bonus1" : {
+					"subtype" : "spell.forceField",
+					"type" : "SPELL",
+					"val" : 3
 				},
-				"bonus2": {
-					"limiters": [
+				"bonus2" : {
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "rn092_solitary",
-							"includeUpgrades": true
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "rn092_solitary",
+							"includeUpgrades" : true
 						}
 					],
-					"type": "NO_WALL_PENALTY"
+					"type" : "NO_WALL_PENALTY"
 				},
-				"bonus3": {
-					"limiters": [
+				"bonus3" : {
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "sharpshooter",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "sharpshooter",
+							"includeUpgrades" : false
 						}
 					],
-					"type": "NO_WALL_PENALTY"
+					"type" : "NO_WALL_PENALTY"
 				},
-				"bonus4": {
-					"limiters": [
+				"bonus4" : {
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "woodElf",
-							"includeUpgrades": true
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "woodElf",
+							"includeUpgrades" : true
 						}
 					],
-					"type": "NO_WALL_PENALTY"
+					"type" : "NO_WALL_PENALTY"
 				},
-				"bonus5": {
-					"limiters": [
+				"bonus5" : {
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "lizardman",
-							"includeUpgrades": true
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "lizardman",
+							"includeUpgrades" : true
 						}
 					],
-					"type": "NO_WALL_PENALTY"
+					"type" : "NO_WALL_PENALTY"
 				}
 			}
 		},
-		"texts": {
-			"biography": "Kawa is the incarnation of trickery and self preservation. A druid who firmly believes in hand-to-hand combat as dispensable and outdated. Through its charms seeks to favor the legitimate snipers of nature.",
-			"name": "Kawa",
-			"specialty": {
-				"description": "Casts Force Field at Expert mastery. Solitaries, Hermits, Sharpshooters, Wood Elves, Grand Elves, Lizardmen and Lizard Warriors ignore wall penalties.",
-				"name": "Wall knowledge",
-				"tooltip": "Casts Force Field at Expert mastery. Solitaries, Hermits, Sharpshooters, Wood Elves, Grand Elves, Lizardmen and Lizard Warriors ignore wall penalties."
+		"texts" : {
+			"biography" : "Kawa is the incarnation of trickery and self preservation. A druid who firmly believes in hand-to-hand combat as dispensable and outdated. Through its charms seeks to favor the legitimate snipers of nature.",
+			"name" : "Kawa",
+			"specialty" : {
+				"description" : "Casts Force Field at Expert mastery. Solitaries, Hermits, Sharpshooters, Wood Elves, Grand Elves, Lizardmen and Lizard Warriors ignore wall penalties.",
+				"name" : "Wall knowledge",
+				"tooltip" : "Casts Force Field at Expert mastery. Solitaries, Hermits, Sharpshooters, Wood Elves, Grand Elves, Lizardmen and Lizard Warriors ignore wall penalties."
 			}
 		}
 	}

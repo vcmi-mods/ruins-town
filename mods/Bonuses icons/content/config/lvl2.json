@@ -1,12 +1,12 @@
 {
-  "ruins-town:rn_creature_lvl2": {
-    "abilities": {
-      "fly": {
-        "icon": "bonuses_ruins/e_fly2.png"
-      },
-      "petrify": {
-        "icon": "bonuses_ruins/cockatricepetrify_0.png"
-      }
-    }
-  }
+	"ruins-town:rn_creature_lvl2" : {
+		"abilities" : {
+			"fly" : {
+				"icon" : "bonuses_ruins/e_fly2.png"
+			},
+			"petrify" : {
+				"icon" : "bonuses_ruins/cockatricepetrify_0.png"
+			}
+		}
+	}
 }

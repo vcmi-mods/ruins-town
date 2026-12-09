@@ -1,76 +1,76 @@
 {
-	"rn092_greatHippogriff": {
-		"name": {
-			"singular": "Great Hippogriff",
-			"plural": "Great Hippogriffins"
+	"rn092_greatHippogriff" : {
+		"name" : {
+			"singular" : "Great Hippogriff",
+			"plural" : "Great Hippogriffins"
 		},
-		"level": 6,
-		"special": false,
-		"faction": "ruins_092",
-		"cost": {
-			"wood": 0,
-			"mercury": 0,
-			"ore": 0,
-			"sulfur": 0,
-			"crystal": 0,
-			"gems": 0,
-			"gold": 1150
+		"level" : 6,
+		"special" : false,
+		"faction" : "ruins_092",
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 1150
 		},
-		"fightValue": 1600,
-		"aiValue": 1854,
-		"growth": 2,
-		"attack": 15,
-		"defense": 14,
-		"hitPoints": 90,
-		"shots": 0,
-		"speed": 10,
-		"damage": {
-			"min": 16,
-			"max": 23
+		"fightValue" : 1600,
+		"aiValue" : 1854,
+		"growth" : 2,
+		"attack" : 15,
+		"defense" : 14,
+		"hitPoints" : 90,
+		"shots" : 0,
+		"speed" : 10,
+		"damage" : {
+			"min" : 16,
+			"max" : 23
 		},
-		"spellPoints": 0,
-		"advMapAmount": {
-			"min": 5,
-			"max": 10
+		"spellPoints" : 0,
+		"advMapAmount" : {
+			"min" : 5,
+			"max" : 10
 		},
-		"doubleWide": true,
-		"abilities": {
-			"flying": {
-				"type": "FLYING"
+		"doubleWide" : true,
+		"abilities" : {
+			"flying" : {
+				"type" : "FLYING"
 			},
-			"magicMirror": {
-				"type": "MAGIC_MIRROR",
-				"val": 20
+			"magicMirror" : {
+				"type" : "MAGIC_MIRROR",
+				"val" : 20
 			},
-			"haste": {
-				"type": "BATTLE_EVENT_TRIGGER",
-				"subtype": "ruins-town:rn_selfBuffBeforeAttack",
-				"val": 20,
-				"addInfo": {
-					"spell": "haste",
-					"onCounter": true
+			"haste" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "ruins-town:rn_selfBuffBeforeAttack",
+				"val" : 20,
+				"addInfo" : {
+					"spell" : "haste",
+					"onCounter" : true
 				}
 			}
 		},
-		"hasDoubleWeek": false,
-		"graphics": {
-			"animation": "ruins092/creatures/greatHippogriff/battle.def",
-			"map": "ruins092/creatures/greatHippogriff/adventure.def",
-			"iconSmall": "ruins092/creatures/greatHippogriff/small.png",
-			"iconLarge": "ruins092/creatures/greatHippogriff/large.png",
-			"timeBetweenFidgets": 1.0,
-			"animationTime": {
-				"walk": 1.0,
-				"idle": 22.0,
-				"attack": 1.0
+		"hasDoubleWeek" : false,
+		"graphics" : {
+			"animation" : "ruins092/creatures/greatHippogriff/battle.def",
+			"map" : "ruins092/creatures/greatHippogriff/adventure.def",
+			"iconSmall" : "ruins092/creatures/greatHippogriff/small.png",
+			"iconLarge" : "ruins092/creatures/greatHippogriff/large.png",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"idle" : 22.0,
+				"attack" : 1.0
 			}
 		},
-		"sound": {
-			"attack": "RGRFATTK.wav",
-			"defend": "RGRFDFND.wav",
-			"killed": "RGRFKILL.wav",
-			"move": "RGRFMOVE.wav",
-			"wince": "RGRFWNCE.wav"
+		"sound" : {
+			"attack" : "RGRFATTK.wav",
+			"defend" : "RGRFDFND.wav",
+			"killed" : "RGRFKILL.wav",
+			"move" : "RGRFMOVE.wav",
+			"wince" : "RGRFWNCE.wav"
 		}
 	}
 }

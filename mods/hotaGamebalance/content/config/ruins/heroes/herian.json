@@ -1,13 +1,13 @@
 {
-  "ruins-town:05rn_herian": {
-    "specialty": {
-      "stepSize": 20
-    },
-    "texts": {
-      "specialty": {
-        "description": "Tracker / Huntsman: +1 Speed; +20% Attack and Defense per 3 full hero levels.",
-        "tooltip": "Tracker / Huntsman: +1 Speed; +20% Attack and Defense per 3 full hero levels."
-      }
-    }
-  }
+	"ruins-town:05rn_herian" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Tracker / Huntsman: +1 Speed; +20% Attack and Defense per 3 full hero levels.",
+				"tooltip" : "Tracker / Huntsman: +1 Speed; +20% Attack and Defense per 3 full hero levels."
+			}
+		}
+	}
 }

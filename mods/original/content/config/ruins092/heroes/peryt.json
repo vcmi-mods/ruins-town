@@ -1,45 +1,45 @@
 {
-  "rn092_peryt": {
-    "army": [
-      {
-        "creature": "rn092_stag",
-        "max": 10,
-        "min": 5
-      },
-      {
-        "creature": "rn092_highStag",
-        "max": 5,
-        "min": 2
-      }
-    ],
-    "class": "guardian_092",
-    "images": {
-      "large": "ruins092/heroes/peryt/large.png",
-      "small": "ruins092/heroes/peryt/small.png",
-      "specialtyLarge": "ruins092/heroes/peryt/slarge.png",
-      "specialtySmall": "ruins092/heroes/peryt/ssmall.png"
-    },
-    "skills": [
-      {
-        "level": "basic",
-        "skill": "pathfinding"
-      },
-      {
-        "level": "basic",
-        "skill": "firstAid"
-      }
-    ],
-    "specialty": {
-      "creature": "rn092_stag"
-    },
-    "texts": {
-      "biography": "In the form of a warrior with deer's head and glittering wings, Peryt is venerated as the embodiment of a protective spirit and commands the forest animals against invaders. Though imposing, his wings no longer allow him to fly because of a combat injury decades ago.",
-      "name": "Peryt",
-      "specialty": {
-        "description": "Stag / High Stag / Dark Stag: +1 Speed; +5% Attack and Defense per 3 full hero levels.",
-        "name": "Stag Spirit",
-        "tooltip": "Stag / High Stag / Dark Stag: +1 Speed; +5% Attack and Defense per 3 full hero levels."
-      }
-    }
-  }
+	"rn092_peryt" : {
+		"army" : [
+			{
+				"creature" : "rn092_stag",
+				"max" : 10,
+				"min" : 5
+			},
+			{
+				"creature" : "rn092_highStag",
+				"max" : 5,
+				"min" : 2
+			}
+		],
+		"class" : "guardian_092",
+		"images" : {
+			"large" : "ruins092/heroes/peryt/large.png",
+			"small" : "ruins092/heroes/peryt/small.png",
+			"specialtyLarge" : "ruins092/heroes/peryt/slarge.png",
+			"specialtySmall" : "ruins092/heroes/peryt/ssmall.png"
+		},
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "pathfinding"
+			},
+			{
+				"level" : "basic",
+				"skill" : "firstAid"
+			}
+		],
+		"specialty" : {
+			"creature" : "rn092_stag"
+		},
+		"texts" : {
+			"biography" : "In the form of a warrior with deer's head and glittering wings, Peryt is venerated as the embodiment of a protective spirit and commands the forest animals against invaders. Though imposing, his wings no longer allow him to fly because of a combat injury decades ago.",
+			"name" : "Peryt",
+			"specialty" : {
+				"description" : "Stag / High Stag / Dark Stag: +1 Speed; +5% Attack and Defense per 3 full hero levels.",
+				"name" : "Stag Spirit",
+				"tooltip" : "Stag / High Stag / Dark Stag: +1 Speed; +5% Attack and Defense per 3 full hero levels."
+			}
+		}
+	}
 }

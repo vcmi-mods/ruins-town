@@ -1,50 +1,50 @@
 {
-  "rn092_ehecat": {
-    "army": [
-      {
-        "creature": "rn092_birdStalker",
-        "max": 10,
-        "min": 5
-      },
-      {
-        "creature": "rn092_birdStalker",
-        "max": 6,
-        "min": 3
-      },
-      {
-        "creature": "rn092_birdStalker",
-        "max": 5,
-        "min": 2
-      }
-    ],
-    "class": "guardian_092",
-    "images": {
-      "large": "ruins092/heroes/ehecat/large.png",
-      "small": "ruins092/heroes/ehecat/small.png",
-      "specialtyLarge": "ruins092/heroes/ehecat/slarge.png",
-      "specialtySmall": "ruins092/heroes/ehecat/ssmall.png"
-    },
-    "skills": [
-      {
-        "level": "basic",
-        "skill": "leadership"
-      },
-      {
-        "level": "basic",
-        "skill": "scouting"
-      }
-    ],
-    "specialty": {
-      "creature": "rn092_birdStalker"
-    },
-    "texts": {
-      "biography": "The position of watchman assured Ehecat knowledge about the importance of the paradise where the bird people live. Hard to imagine leadership in a chaotic people, but in the midst of so much chaos a little knowledge is enough.",
-      "name": "Ehecat",
-      "specialty": {
-        "description": "Bird Stalker / Sky Hunter: +1 Speed; +5% Attack and Defense per 2 full hero levels.",
-        "name": "Bird Stalker",
-        "tooltip": "Bird Stalker / Sky Hunter: +1 Speed; +5% Attack and Defense per 2 full hero levels."
-      }
-    }
-  }
+	"rn092_ehecat" : {
+		"army" : [
+			{
+				"creature" : "rn092_birdStalker",
+				"max" : 10,
+				"min" : 5
+			},
+			{
+				"creature" : "rn092_birdStalker",
+				"max" : 6,
+				"min" : 3
+			},
+			{
+				"creature" : "rn092_birdStalker",
+				"max" : 5,
+				"min" : 2
+			}
+		],
+		"class" : "guardian_092",
+		"images" : {
+			"large" : "ruins092/heroes/ehecat/large.png",
+			"small" : "ruins092/heroes/ehecat/small.png",
+			"specialtyLarge" : "ruins092/heroes/ehecat/slarge.png",
+			"specialtySmall" : "ruins092/heroes/ehecat/ssmall.png"
+		},
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "leadership"
+			},
+			{
+				"level" : "basic",
+				"skill" : "scouting"
+			}
+		],
+		"specialty" : {
+			"creature" : "rn092_birdStalker"
+		},
+		"texts" : {
+			"biography" : "The position of watchman assured Ehecat knowledge about the importance of the paradise where the bird people live. Hard to imagine leadership in a chaotic people, but in the midst of so much chaos a little knowledge is enough.",
+			"name" : "Ehecat",
+			"specialty" : {
+				"description" : "Bird Stalker / Sky Hunter: +1 Speed; +5% Attack and Defense per 2 full hero levels.",
+				"name" : "Bird Stalker",
+				"tooltip" : "Bird Stalker / Sky Hunter: +1 Speed; +5% Attack and Defense per 2 full hero levels."
+			}
+		}
+	}
 }

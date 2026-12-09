@@ -1,188 +1,188 @@
 {
-  "core:creatureGeneratorCommon": {
-    "types": {
-      "rn_creature_lvl1_dwelling#override": {
-        "name": "Shirefolk",
-        "creatures": [
-          [
-            "rn_creature_lvl1"
-          ]
-        ],
-        "sounds": {
-          "ambient": [
-            "LOOPELF"
-          ],
-          "visit": [
-            "MILITARY"
-          ]
-        },
-        "templates": {
-          "default": {
-            "animation": "ruins/map/lvl1",
-            "mask": [
-              "VVV",
-              "VVV",
-              "VBA"
-            ]
-          }
-        }
-      },
-      "rn_creature_lvl2_dwelling#override": {
-        "name": "Scalecrest Roost",
-        "creatures": [
-          [
-            "rn_creature_lvl2"
-          ]
-        ],
-        "sounds": {
-          "ambient": [
-            "LOOPCAVE"
-          ],
-          "visit": [
-            "MILITARY"
-          ]
-        },
-        "templates": {
-          "default": {
-            "animation": "ruins/map/lvl2",
-            "mask": [
-              "VVV",
-              "VVV",
-              "VBA"
-            ]
-          }
-        }
-      },
-      "rn_creature_lvl3_dwelling#override": {
-        "name": "Trapcrafters Headquarter",
-        "creatures": [
-          [
-            "rn_creature_lvl3"
-          ]
-        ],
-        "sounds": {
-          "ambient": [
-            "LOOPDWAR"
-          ],
-          "visit": [
-            "MILITARY"
-          ]
-        },
-        "templates": {
-          "default": {
-            "animation": "ruins/map/lvl3",
-            "mask": [
-              "VVV",
-              "VVV",
-              "VBA"
-            ]
-          }
-        }
-      },
-      "rn_creature_lvl4_dwelling#override": {
-        "name": "Old spring",
-        "creatures": [
-          [
-            "rn_creature_lvl4"
-          ]
-        ],
-        "sounds": {
-          "ambient": [
-            "LOOPHYDR"
-          ],
-          "visit": [
-            "MILITARY"
-          ]
-        },
-        "templates": {
-          "default": {
-            "animation": "ruins/map/lvl4",
-            "mask": [
-              "VVV",
-              "VVV",
-              "VBA"
-            ]
-          }
-        }
-      },
-      "rn_creature_lvl5_dwelling#override": {
-        "name": "High Altar",
-        "creatures": [
-          [
-            "rn_creature_lvl5"
-          ]
-        ],
-        "sounds": {
-          "ambient": [
-            "LOOPAIR"
-          ],
-          "visit": [
-            "MILITARY"
-          ]
-        },
-        "templates": {
-          "default": {
-            "animation": "ruins/map/lvl5",
-            "mask": [
-              "VVV",
-              "VVV",
-              "VBA"
-            ]
-          }
-        }
-      },
-      "rn_creature_lvl6_dwelling#override": {
-        "name": "River forest",
-        "creatures": [
-          [
-            "rn_creature_lvl6"
-          ]
-        ],
-        "sounds": {
-          "ambient": [
-            "LOOPBEHE"
-          ],
-          "visit": [
-            "MILITARY"
-          ]
-        },
-        "templates": {
-          "default": {
-            "animation": "ruins/map/lvl6",
-            "mask": [
-              "VVV",
-              "VVV",
-              "VBA"
-            ]
-          }
-        }
-      },
-      "rn_creature_lvl7_dwelling#override": {
-        "name": "Stonehenge",
-        "creatures": [
-          [
-            "rn_creature_lvl7"
-          ]
-        ],
-        "sounds": {
-          "ambient": [
-            "LOOPEART"
-          ],
-          "visit": [
-            "MILITARY"
-          ]
-        },
-        "templates": {
-          "default": {
-            "animation": "ruins/map/lvl7",
-            "mask": [
-              "VVV",
-              "VVV",
-              "VBA"
-            ]
-          }
-        }
-      }
-    }
-  }
+	"core:creatureGeneratorCommon" : {
+		"types" : {
+			"rn_creature_lvl1_dwelling#override" : {
+				"name" : "Shirefolk",
+				"creatures" : [
+					[
+						"rn_creature_lvl1"
+					]
+				],
+				"sounds" : {
+					"ambient" : [
+						"LOOPELF"
+					],
+					"visit" : [
+						"MILITARY"
+					]
+				},
+				"templates" : {
+					"default" : {
+						"animation" : "ruins/map/lvl1",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				}
+			},
+			"rn_creature_lvl2_dwelling#override" : {
+				"name" : "Scalecrest Roost",
+				"creatures" : [
+					[
+						"rn_creature_lvl2"
+					]
+				],
+				"sounds" : {
+					"ambient" : [
+						"LOOPCAVE"
+					],
+					"visit" : [
+						"MILITARY"
+					]
+				},
+				"templates" : {
+					"default" : {
+						"animation" : "ruins/map/lvl2",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				}
+			},
+			"rn_creature_lvl3_dwelling#override" : {
+				"name" : "Trapcrafters Headquarter",
+				"creatures" : [
+					[
+						"rn_creature_lvl3"
+					]
+				],
+				"sounds" : {
+					"ambient" : [
+						"LOOPDWAR"
+					],
+					"visit" : [
+						"MILITARY"
+					]
+				},
+				"templates" : {
+					"default" : {
+						"animation" : "ruins/map/lvl3",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				}
+			},
+			"rn_creature_lvl4_dwelling#override" : {
+				"name" : "Old spring",
+				"creatures" : [
+					[
+						"rn_creature_lvl4"
+					]
+				],
+				"sounds" : {
+					"ambient" : [
+						"LOOPHYDR"
+					],
+					"visit" : [
+						"MILITARY"
+					]
+				},
+				"templates" : {
+					"default" : {
+						"animation" : "ruins/map/lvl4",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				}
+			},
+			"rn_creature_lvl5_dwelling#override" : {
+				"name" : "High Altar",
+				"creatures" : [
+					[
+						"rn_creature_lvl5"
+					]
+				],
+				"sounds" : {
+					"ambient" : [
+						"LOOPAIR"
+					],
+					"visit" : [
+						"MILITARY"
+					]
+				},
+				"templates" : {
+					"default" : {
+						"animation" : "ruins/map/lvl5",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				}
+			},
+			"rn_creature_lvl6_dwelling#override" : {
+				"name" : "River forest",
+				"creatures" : [
+					[
+						"rn_creature_lvl6"
+					]
+				],
+				"sounds" : {
+					"ambient" : [
+						"LOOPBEHE"
+					],
+					"visit" : [
+						"MILITARY"
+					]
+				},
+				"templates" : {
+					"default" : {
+						"animation" : "ruins/map/lvl6",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				}
+			},
+			"rn_creature_lvl7_dwelling#override" : {
+				"name" : "Stonehenge",
+				"creatures" : [
+					[
+						"rn_creature_lvl7"
+					]
+				],
+				"sounds" : {
+					"ambient" : [
+						"LOOPEART"
+					],
+					"visit" : [
+						"MILITARY"
+					]
+				},
+				"templates" : {
+					"default" : {
+						"animation" : "ruins/map/lvl7",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				}
+			}
+		}
+	}
 }

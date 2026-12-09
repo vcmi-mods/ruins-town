@@ -1,50 +1,50 @@
 {
-  "summonDendroids": {
-    "type": "ability",
-    "targetType": "CREATURE",
-    "name": "Summon Dendroids",
-    "school": {},
-    "level": 2,
-    "power": 50,
-    "defaultGainChance": 0,
-    "gainChance": {},
-    "animation": {},
-    "sounds": {
-      "cast": "RESURECT"
-    },
-    "levels": {
-      "base": {
-        "description": "Summons Dendroid Guards from an eligible fallen stack. Surviving summoned guards are permanent.",
-        "power": 40,
-        "cost": 1,
-        "targetModifier": {
-          "smart": true
-        },
-        "range": "0",
-        "battleEffects": {
-          "demonSummon": {
-            "id": "dendroidGuard",
-            "permanent": true,
-            "type": "core:demonSummon"
-          }
-        }
-      },
-      "none": {},
-      "basic": {},
-      "advanced": {},
-      "expert": {}
-    },
-    "flags": {
-      "rising": true,
-      "positive": true
-    },
-    "targetCondition": {
-      "noneOf": {
-        "bonus.NON_LIVING": "absolute",
-        "bonus.SIEGE_WEAPON": "absolute",
-        "bonus.UNDEAD": "absolute",
-        "bonus.GARGOYLE": "absolute"
-      }
-    }
-  }
+	"summonDendroids" : {
+		"type" : "ability",
+		"targetType" : "CREATURE",
+		"name" : "Summon Dendroids",
+		"school" : {},
+		"level" : 2,
+		"power" : 50,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"animation" : {},
+		"sounds" : {
+			"cast" : "RESURECT"
+		},
+		"levels" : {
+			"base" : {
+				"description" : "Summons Dendroid Guards from an eligible fallen stack. Surviving summoned guards are permanent.",
+				"power" : 40,
+				"cost" : 1,
+				"targetModifier" : {
+					"smart" : true
+				},
+				"range" : "0",
+				"battleEffects" : {
+					"demonSummon" : {
+						"id" : "dendroidGuard",
+						"permanent" : true,
+						"type" : "core:demonSummon"
+					}
+				}
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		},
+		"flags" : {
+			"rising" : true,
+			"positive" : true
+		},
+		"targetCondition" : {
+			"noneOf" : {
+				"bonus.NON_LIVING" : "absolute",
+				"bonus.SIEGE_WEAPON" : "absolute",
+				"bonus.UNDEAD" : "absolute",
+				"bonus.GARGOYLE" : "absolute"
+			}
+		}
+	}
 }

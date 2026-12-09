@@ -1,59 +1,59 @@
 {
-  "09rn_horae": {
-    "army": [
-      {
-        "creature": "rn_creature_lvl1",
-        "max": 25,
-        "min": 15
-      },
-      {
-        "creature": "rn_creature_lvl2",
-        "max": 9,
-        "min": 7
-      },
-      {
-        "creature": "rn_creature_lvl3",
-        "max": 6,
-        "min": 4
-      }
-    ],
-    "class": "rn_magic",
-    "spellbook": [
-      "earthquake"
-    ],
-    "images": {
-      "large": "ruins/heroes/horae_l.png",
-      "small": "ruins/heroes/horae_s.png",
-      "specialtyLarge": "ruins/heroes/horae_sl.png",
-      "specialtySmall": "ruins/heroes/horae_ss.png"
-    },
-    "skills": [
-      {
-        "level": "basic",
-        "skill": "learning"
-      },
-      {
-        "level": "basic",
-        "skill": "earthMagic"
-      }
-    ],
-    "specialty": {
-      "bonuses": {
-        "maxEarthquake": {
-          "val": 3,
-          "subtype": "earthquake",
-          "type": "SPELL"
-        }
-      }
-    },
-    "texts": {
-      "biography": "Horae's origins trace back to a castle nestled upon the boundary dividing the kingdom of Erathia and the Contested Lands. Born into nobility as the scion of a lordly lineage, he made a fateful choice to heed the beckoning call of Mother Nature. In forsaking his heritage, he faced the harsh rejection of his own kin. Seeking refuge within the leafy embrace of the Emerald Forest, he found a mentor who became not just a teacher but a cherished father figure.",
-      "name": "Horae",
-      "specialty": {
-        "description": "Casts Earthquake with Expert effects. Starts with Earthquake spell.",
-        "name": "Earthquake",
-        "tooltip": "Spell Bonus: Earthquake"
-      }
-    }
-  }
+	"09rn_horae" : {
+		"army" : [
+			{
+				"creature" : "rn_creature_lvl1",
+				"max" : 25,
+				"min" : 15
+			},
+			{
+				"creature" : "rn_creature_lvl2",
+				"max" : 9,
+				"min" : 7
+			},
+			{
+				"creature" : "rn_creature_lvl3",
+				"max" : 6,
+				"min" : 4
+			}
+		],
+		"class" : "rn_magic",
+		"spellbook" : [
+			"earthquake"
+		],
+		"images" : {
+			"large" : "ruins/heroes/horae_l.png",
+			"small" : "ruins/heroes/horae_s.png",
+			"specialtyLarge" : "ruins/heroes/horae_sl.png",
+			"specialtySmall" : "ruins/heroes/horae_ss.png"
+		},
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "learning"
+			},
+			{
+				"level" : "basic",
+				"skill" : "earthMagic"
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"maxEarthquake" : {
+					"val" : 3,
+					"subtype" : "earthquake",
+					"type" : "SPELL"
+				}
+			}
+		},
+		"texts" : {
+			"biography" : "Horae's origins trace back to a castle nestled upon the boundary dividing the kingdom of Erathia and the Contested Lands. Born into nobility as the scion of a lordly lineage, he made a fateful choice to heed the beckoning call of Mother Nature. In forsaking his heritage, he faced the harsh rejection of his own kin. Seeking refuge within the leafy embrace of the Emerald Forest, he found a mentor who became not just a teacher but a cherished father figure.",
+			"name" : "Horae",
+			"specialty" : {
+				"description" : "Casts Earthquake with Expert effects. Starts with Earthquake spell.",
+				"name" : "Earthquake",
+				"tooltip" : "Spell Bonus: Earthquake"
+			}
+		}
+	}
 }

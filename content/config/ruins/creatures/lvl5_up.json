@@ -1,70 +1,70 @@
 {
-  "rn_creature_lvl5_up": {
-    "name": {
-      "singular": "Grand Peryton",
-      "plural": "Grand Perytons"
-    },
-    "level": 5,
-    "special": false,
-    "faction": "ruins",
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 660
-    },
-    "fightValue": 718,
-    "aiValue": 1500,
-    "growth": 3,
-    "attack": 12,
-    "defense": 12,
-    "hitPoints": 50,
-    "shots": 0,
-    "speed": 11,
-    "damage": {
-      "min": 11,
-      "max": 14
-    },
-    "spellPoints": 0,
-    "advMapAmount": {
-      "max": 11,
-      "min": 8
-    },
-    "doubleWide": true,
-    "abilities": {
-      "flying": {
-        "type": "FLYING",
-        "subtype": "movementFlying"
-      },
-      "return": {
-        "type": "RETURN_AFTER_STRIKE"
-      },
-      "retaliation": {
-        "type": "BLOCKS_RETALIATION"
-      }
-    },
-    "hasDoubleWeek": false,
-    "graphics": {
-      "animation": "ruins/creatures/battle/lvl5_up.def",
-      "map": "ruins/creatures/adventure/lvl5_up.def",
-      "iconSmall": "ruins/creatures/icon/lvl5_up",
-      "iconLarge": "ruins/creatures/portrait/lvl5_up",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.8,
-        "idle": 10.0,
-        "attack": 1
-      }
-    },
-    "sound": {
-      "attack": "ruins/lvl5/PerytonATTK.wav",
-      "defend": "ruins/lvl5/PerytonDFND.wav",
-      "killed": "ruins/lvl5/PerytonKILL.wav",
-      "move": "ruins/lvl5/PerytonMOVE.wav",
-      "wince": "ruins/lvl5/PerytonWNCE.wav"
-    }
-  }
+	"rn_creature_lvl5_up" : {
+		"name" : {
+			"singular" : "Grand Peryton",
+			"plural" : "Grand Perytons"
+		},
+		"level" : 5,
+		"special" : false,
+		"faction" : "ruins",
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 660
+		},
+		"fightValue" : 718,
+		"aiValue" : 1500,
+		"growth" : 3,
+		"attack" : 12,
+		"defense" : 12,
+		"hitPoints" : 50,
+		"shots" : 0,
+		"speed" : 11,
+		"damage" : {
+			"min" : 11,
+			"max" : 14
+		},
+		"spellPoints" : 0,
+		"advMapAmount" : {
+			"max" : 11,
+			"min" : 8
+		},
+		"doubleWide" : true,
+		"abilities" : {
+			"flying" : {
+				"type" : "FLYING",
+				"subtype" : "movementFlying"
+			},
+			"return" : {
+				"type" : "RETURN_AFTER_STRIKE"
+			},
+			"retaliation" : {
+				"type" : "BLOCKS_RETALIATION"
+			}
+		},
+		"hasDoubleWeek" : false,
+		"graphics" : {
+			"animation" : "ruins/creatures/battle/lvl5_up.def",
+			"map" : "ruins/creatures/adventure/lvl5_up.def",
+			"iconSmall" : "ruins/creatures/icon/lvl5_up",
+			"iconLarge" : "ruins/creatures/portrait/lvl5_up",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.8,
+				"idle" : 10.0,
+				"attack" : 1
+			}
+		},
+		"sound" : {
+			"attack" : "ruins/lvl5/PerytonATTK.wav",
+			"defend" : "ruins/lvl5/PerytonDFND.wav",
+			"killed" : "ruins/lvl5/PerytonKILL.wav",
+			"move" : "ruins/lvl5/PerytonMOVE.wav",
+			"wince" : "ruins/lvl5/PerytonWNCE.wav"
+		}
+	}
 }

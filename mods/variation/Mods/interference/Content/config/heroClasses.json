@@ -1,12 +1,12 @@
 {
-  "ruins-town.variation:rn_might": {
-    "secondarySkills": {
-      "hota.interference:interference": 4
-    }
-  },
-  "ruins-town.variation:rn_magic": {
-    "secondarySkills": {
-      "hota.interference:interference": 7
-    }
-  }
+	"ruins-town.variation:rn_might" : {
+		"secondarySkills" : {
+			"hota.interference:interference" : 4
+		}
+	},
+	"ruins-town.variation:rn_magic" : {
+		"secondarySkills" : {
+			"hota.interference:interference" : 7
+		}
+	}
 }

@@ -1,51 +1,51 @@
 {
-	"rn092_moss": {
-		"army": [
+	"rn092_moss" : {
+		"army" : [
 			{
-				"creature": "rn092_pygmy",
-				"max": 15,
-				"min": 10
+				"creature" : "rn092_pygmy",
+				"max" : 15,
+				"min" : 10
 			}
 		],
-		"class": "hermit_092",
-		"spellbook": [
+		"class" : "hermit_092",
+		"spellbook" : [
 			"slow",
 			"quicksand"
 		],
-		"images": {
-			"large": "ruins092/heroes/moss/large.png",
-			"small": "ruins092/heroes/moss/small.png",
-			"specialtyLarge": "ruins092/heroes/moss/slarge.png",
-			"specialtySmall": "ruins092/heroes/moss/ssmall.png"
+		"images" : {
+			"large" : "ruins092/heroes/moss/large.png",
+			"small" : "ruins092/heroes/moss/small.png",
+			"specialtyLarge" : "ruins092/heroes/moss/slarge.png",
+			"specialtySmall" : "ruins092/heroes/moss/ssmall.png"
 		},
-		"skills": [
+		"skills" : [
 			{
-				"level": "advanced",
-				"skill": "earthMagic"
+				"level" : "advanced",
+				"skill" : "earthMagic"
 			}
 		],
-		"specialty": {
-			"bonuses": {
-				"quicksand2": {
-					"type": "SPELL",
-					"subtype": "spell.quicksand",
-					"val": 3,
-					"valueType": "AT_LEAST"
+		"specialty" : {
+			"bonuses" : {
+				"quicksand2" : {
+					"type" : "SPELL",
+					"subtype" : "spell.quicksand",
+					"val" : 3,
+					"valueType" : "AT_LEAST"
 				},
-				"speed": {
-					"type": "STACKS_SPEED",
-					"val": -1,
-					"propagator": "BATTLE_WIDE"
+				"speed" : {
+					"type" : "STACKS_SPEED",
+					"val" : -1,
+					"propagator" : "BATTLE_WIDE"
 				}
 			}
 		},
-		"texts": {
-			"biography": "Moss is a priestess of the people of the trees who does not conform to the haste of other peoples. The rush of civilizations, the explosive advances. Everything has its time and the time of the trees is a little slower.",
-			"name": "Moss",
-			"specialty": {
-				"description": "Casts Quicksand at Expert mastery. All units in battle lose 1 Speed. Starts with Quicksand and Slow.",
-				"name": "Stay There",
-				"tooltip": "Casts Quicksand at Expert mastery. All units in battle lose 1 Speed. Starts with Quicksand and Slow."
+		"texts" : {
+			"biography" : "Moss is a priestess of the people of the trees who does not conform to the haste of other peoples. The rush of civilizations, the explosive advances. Everything has its time and the time of the trees is a little slower.",
+			"name" : "Moss",
+			"specialty" : {
+				"description" : "Casts Quicksand at Expert mastery. All units in battle lose 1 Speed. Starts with Quicksand and Slow.",
+				"name" : "Stay There",
+				"tooltip" : "Casts Quicksand at Expert mastery. All units in battle lose 1 Speed. Starts with Quicksand and Slow."
 			}
 		}
 	}

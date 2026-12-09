@@ -1,241 +1,241 @@
 {
-	"core:creatureGeneratorCommon": {
-		"types": {
-			"rn_creature_lvl1_dwelling#override": {
-				"name": "Pygmy Village",
-				"creatures": [
+	"core:creatureGeneratorCommon" : {
+		"types" : {
+			"rn_creature_lvl1_dwelling#override" : {
+				"name" : "Pygmy Village",
+				"creatures" : [
 					[
 						"rn092_pygmy"
 					]
 				],
-				"templates": {
-					"default": {
-						"animation": "ruins092/map/pygmy",
-						"visitableFrom": [
+				"templates" : {
+					"default" : {
+						"animation" : "ruins092/map/pygmy",
+						"visitableFrom" : [
 							"---",
 							"+++",
 							"+++"
 						],
-						"mask": [
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VAA"
 						]
 					}
 				},
-				"compatibilityIdentifiers": [
+				"compatibilityIdentifiers" : [
 					"rn092_pygmyVillage"
 				],
-				"sounds": {
-					"ambient": [
+				"sounds" : {
+					"ambient" : [
 						"LOOPSWOR"
 					],
-					"visit": [
+					"visit" : [
 						"MILITARY"
 					]
 				}
 			},
-			"rn_creature_lvl2_dwelling#override": {
-				"name": "Paradise",
-				"creatures": [
+			"rn_creature_lvl2_dwelling#override" : {
+				"name" : "Paradise",
+				"creatures" : [
 					[
 						"rn092_birdStalker"
 					]
 				],
-				"sounds": {
-					"ambient": [
+				"sounds" : {
+					"ambient" : [
 						"LOOPUNIC"
 					],
-					"visit": [
+					"visit" : [
 						"MILITARY"
 					]
 				},
-				"templates": {
-					"default": {
-						"animation": "ruins092/map/paradise",
-						"visitableFrom": [
+				"templates" : {
+					"default" : {
+						"animation" : "ruins092/map/paradise",
+						"visitableFrom" : [
 							"---",
 							"+++",
 							"+++"
 						],
-						"mask": [
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VAA"
 						]
 					}
 				},
-				"compatibilityIdentifiers": [
+				"compatibilityIdentifiers" : [
 					"rn092_paradise"
 				]
 			},
-			"rn_creature_lvl3_dwelling#override": {
-				"name": "Pine Forest",
-				"creatures": [
+			"rn_creature_lvl3_dwelling#override" : {
+				"name" : "Pine Forest",
+				"creatures" : [
 					[
 						"rn092_stag"
 					]
 				],
-				"sounds": {
-					"ambient": [
+				"sounds" : {
+					"ambient" : [
 						"LOOPGARD"
 					],
-					"visit": [
+					"visit" : [
 						"MILITARY"
 					]
 				},
-				"templates": {
-					"default": {
-						"animation": "ruins092/map/forest",
-						"visitableFrom": [
+				"templates" : {
+					"default" : {
+						"animation" : "ruins092/map/forest",
+						"visitableFrom" : [
 							"---",
 							"+++",
 							"+++"
 						],
-						"mask": [
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VAA"
 						]
 					}
 				},
-				"compatibilityIdentifiers": [
+				"compatibilityIdentifiers" : [
 					"rn092_forest"
 				]
 			},
-			"rn_creature_lvl4_dwelling#override": {
-				"name": "Hermit Cavern",
-				"creatures": [
+			"rn_creature_lvl4_dwelling#override" : {
+				"name" : "Hermit Cavern",
+				"creatures" : [
 					[
 						"rn092_solitary"
 					]
 				],
-				"sounds": {
-					"ambient": [
+				"sounds" : {
+					"ambient" : [
 						"LOOPCAVE"
 					],
-					"visit": [
+					"visit" : [
 						"MILITARY"
 					]
 				},
-				"templates": {
-					"default": {
-						"animation": "ruins092/map/cavern",
-						"visitableFrom": [
+				"templates" : {
+					"default" : {
+						"animation" : "ruins092/map/cavern",
+						"visitableFrom" : [
 							"---",
 							"+++",
 							"+++"
 						],
-						"mask": [
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VAA"
 						]
 					}
 				},
-				"compatibilityIdentifiers": [
+				"compatibilityIdentifiers" : [
 					"rn092_hermitCave"
 				]
 			},
-			"rn_creature_lvl5_dwelling#override": {
-				"name": "Spider Domain",
-				"creatures": [
+			"rn_creature_lvl5_dwelling#override" : {
+				"name" : "Spider Domain",
+				"creatures" : [
 					[
 						"rn092_giantSpider"
 					]
 				],
-				"sounds": {
-					"ambient": [
+				"sounds" : {
+					"ambient" : [
 						"LOOPCAVE"
 					],
-					"visit": [
+					"visit" : [
 						"MILITARY"
 					]
 				},
-				"templates": {
-					"default": {
-						"animation": "ruins092/map/temple",
-						"visitableFrom": [
+				"templates" : {
+					"default" : {
+						"animation" : "ruins092/map/temple",
+						"visitableFrom" : [
 							"---",
 							"+++",
 							"+++"
 						],
-						"mask": [
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VAA"
 						]
 					}
 				},
-				"compatibilityIdentifiers": [
+				"compatibilityIdentifiers" : [
 					"rn092_spiderDomain"
 				]
 			},
-			"rn_creature_lvl6_dwelling#override": {
-				"name": "Ruins Nest",
-				"creatures": [
+			"rn_creature_lvl6_dwelling#override" : {
+				"name" : "Ruins Nest",
+				"creatures" : [
 					[
 						"rn092_hippogriff"
 					]
 				],
-				"sounds": {
-					"ambient": [
+				"sounds" : {
+					"ambient" : [
 						"LOOPGRIF"
 					],
-					"visit": [
+					"visit" : [
 						"MILITARY"
 					]
 				},
-				"templates": {
-					"default": {
-						"animation": "ruins092/map/cliff",
-						"visitableFrom": [
+				"templates" : {
+					"default" : {
+						"animation" : "ruins092/map/cliff",
+						"visitableFrom" : [
 							"---",
 							"+++",
 							"+++"
 						],
-						"mask": [
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VAA"
 						]
 					}
 				},
-				"compatibilityIdentifiers": [
+				"compatibilityIdentifiers" : [
 					"rn092_ruinsNest"
 				]
 			},
-			"rn_creature_lvl7_dwelling#override": {
-				"name": "Ancient Ruins",
-				"creatures": [
+			"rn_creature_lvl7_dwelling#override" : {
+				"name" : "Ancient Ruins",
+				"creatures" : [
 					[
 						"rn092_livingStone"
 					]
 				],
-				"sounds": {
-					"ambient": [
+				"sounds" : {
+					"ambient" : [
 						"LOOPGARD"
 					],
-					"visit": [
+					"visit" : [
 						"MILITARY"
 					]
 				},
-				"templates": {
-					"default": {
-						"animation": "ruins092/map/ruins",
-						"visitableFrom": [
+				"templates" : {
+					"default" : {
+						"animation" : "ruins092/map/ruins",
+						"visitableFrom" : [
 							"---",
 							"+++",
 							"+++"
 						],
-						"mask": [
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VAA"
 						]
 					}
 				},
-				"compatibilityIdentifiers": [
+				"compatibilityIdentifiers" : [
 					"rn092_ruins"
 				]
 			}

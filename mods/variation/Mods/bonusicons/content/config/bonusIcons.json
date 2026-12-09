@@ -1,350 +1,350 @@
 {
-  "ruins-town.variation:rn_creature_lvl2": {
-    "abilities": {
-      "fly": {
-        "icon": "bonuses_ruins/e_fly2.png"
-      },
-      "petrify": {
-        "icon": "bonuses_ruins/cockatricepetrify_0.png"
-      }
-    },
-    "stackExperience#override": [
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "attack"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "defence"
-        },
-        "values": [
-          0,
-          0,
-          1,
-          1,
-          2,
-          2,
-          2,
-          3,
-          3,
-          4
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACK_HEALTH",
-          "valueType": "PERCENT_TO_BASE"
-        },
-        "values": [
-          3,
-          7,
-          10,
-          14,
-          17,
-          21,
-          24,
-          28,
-          31,
-          35
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMin"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMax"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACKS_SPEED"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "SPELL_AFTER_ATTACK",
-          "subtype": "stoneGaze"
-        },
-        "values": [
-          3,
-          6,
-          9,
-          12,
-          15,
-          18,
-          21,
-          24,
-          27,
-          30
-        ]
-      }
-    ]
-  },
-  "ruins-town.variation:rn_creature_lvl2_up": {
-    "abilities": {
-      "fly": {
-        "icon": "bonuses_ruins/e_fly2.png"
-      },
-      "petrify": {
-        "icon": "bonuses_ruins/cockatricepetrify_upg_0.png"
-      }
-    },
-    "stackExperience#override": [
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "attack"
-        },
-        "values": [
-          0,
-          0,
-          1,
-          1,
-          2,
-          2,
-          2,
-          3,
-          3,
-          4
-        ]
-      },
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "defence"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACK_HEALTH",
-          "valueType": "PERCENT_TO_BASE"
-        },
-        "values": [
-          2,
-          5,
-          7,
-          10,
-          12,
-          15,
-          17,
-          20,
-          22,
-          25
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMin"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMax"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACKS_SPEED"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1
-        ]
-      },
-      {
-        "bonus": {
-          "type": "SPELL_AFTER_ATTACK",
-          "subtype": "paralyze",
-          "addInfo": [
-            3,
-            2
-          ],
-          "icon": "bonuses_ruins/paralysisattack.png"
-        },
-        "values": [
-          2,
-          4,
-          6,
-          8,
-          10,
-          12,
-          14,
-          16,
-          18,
-          20
-        ]
-      },
-      {
-        "bonus": {
-          "type": "BATTLE_EVENT_TRIGGER",
-          "subtype": "deathStare",
-          "addInfo": {
-            "situation": "melee"
-          }
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      }
-    ]
-  },
-  "ruins-town.variation:rn_creature_lvl3_up": {
-    "abilities": {
-      "trapper": {
-        "icon": "bonuses_ruins/landmine2.png"
-      }
-    }
-  },
-  "ruins-town.variation:rn_creature_lvl4_up": {
-    "abilities": {
-      "slow": {
-        "icon": "bonuses_ruins/kelpieupg0.png"
-      }
-    }
-  },
-  "ruins-town.variation:rn_creature_lvl6": {
-    "abilities": {
-      "enemyDefenceReduction": {
-        "icon": "bonuses_ruins/e_rdef_wendigo.png"
-      }
-    }
-  },
-  "ruins-town.variation:rn_creature_lvl6_up": {
-    "abilities": {
-      "frenzy": {
-        "icon": "bonuses_ruins/frenzyattack.png"
-      },
-      "enemyDefenceReduction": {
-        "icon": "bonuses_ruins/e_rdef_wendigoupg.png"
-      }
-    }
-  },
-  "ruins-town.variation:rn_creature_alternate_up": {
-    "abilities": {
-      "magic": {
-        "icon": "bonuses_ruins/bonusmagicmirror2.png"
-      },
-      "spellcaster": {
-        "icon": "bonuses_ruins/forcefield2.png"
-      }
-    }
-  },
-  "ruins-town.variation:rn_creature_cm3_up": {
-    "abilities": {
-      "trapper": {
-        "icon": "bonuses_ruins/landmine2.png"
-      }
-    }
-  }
+	"ruins-town.variation:rn_creature_lvl2" : {
+		"abilities" : {
+			"fly" : {
+				"icon" : "bonuses_ruins/e_fly2.png"
+			},
+			"petrify" : {
+				"icon" : "bonuses_ruins/cockatricepetrify_0.png"
+			}
+		},
+		"stackExperience#override" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH",
+					"valueType" : "PERCENT_TO_BASE"
+				},
+				"values" : [
+					3,
+					7,
+					10,
+					14,
+					17,
+					21,
+					24,
+					28,
+					31,
+					35
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					1
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					1
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "SPELL_AFTER_ATTACK",
+					"subtype" : "stoneGaze"
+				},
+				"values" : [
+					3,
+					6,
+					9,
+					12,
+					15,
+					18,
+					21,
+					24,
+					27,
+					30
+				]
+			}
+		]
+	},
+	"ruins-town.variation:rn_creature_lvl2_up" : {
+		"abilities" : {
+			"fly" : {
+				"icon" : "bonuses_ruins/e_fly2.png"
+			},
+			"petrify" : {
+				"icon" : "bonuses_ruins/cockatricepetrify_upg_0.png"
+			}
+		},
+		"stackExperience#override" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH",
+					"valueType" : "PERCENT_TO_BASE"
+				},
+				"values" : [
+					2,
+					5,
+					7,
+					10,
+					12,
+					15,
+					17,
+					20,
+					22,
+					25
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					1
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "SPELL_AFTER_ATTACK",
+					"subtype" : "paralyze",
+					"addInfo" : [
+						3,
+						2
+					],
+					"icon" : "bonuses_ruins/paralysisattack.png"
+				},
+				"values" : [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "deathStare",
+					"addInfo" : {
+						"situation" : "melee"
+					}
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			}
+		]
+	},
+	"ruins-town.variation:rn_creature_lvl3_up" : {
+		"abilities" : {
+			"trapper" : {
+				"icon" : "bonuses_ruins/landmine2.png"
+			}
+		}
+	},
+	"ruins-town.variation:rn_creature_lvl4_up" : {
+		"abilities" : {
+			"slow" : {
+				"icon" : "bonuses_ruins/kelpieupg0.png"
+			}
+		}
+	},
+	"ruins-town.variation:rn_creature_lvl6" : {
+		"abilities" : {
+			"enemyDefenceReduction" : {
+				"icon" : "bonuses_ruins/e_rdef_wendigo.png"
+			}
+		}
+	},
+	"ruins-town.variation:rn_creature_lvl6_up" : {
+		"abilities" : {
+			"frenzy" : {
+				"icon" : "bonuses_ruins/frenzyattack.png"
+			},
+			"enemyDefenceReduction" : {
+				"icon" : "bonuses_ruins/e_rdef_wendigoupg.png"
+			}
+		}
+	},
+	"ruins-town.variation:rn_creature_alternate_up" : {
+		"abilities" : {
+			"magic" : {
+				"icon" : "bonuses_ruins/bonusmagicmirror2.png"
+			},
+			"spellcaster" : {
+				"icon" : "bonuses_ruins/forcefield2.png"
+			}
+		}
+	},
+	"ruins-town.variation:rn_creature_cm3_up" : {
+		"abilities" : {
+			"trapper" : {
+				"icon" : "bonuses_ruins/landmine2.png"
+			}
+		}
+	}
 }

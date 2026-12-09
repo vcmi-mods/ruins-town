@@ -1,13 +1,13 @@
 {
-  "ruins-town:rn_mogh": {
-    "specialty": {
-      "stepSize": 20
-    },
-    "texts": {
-      "specialty": {
-        "description": "Wendigo / Feral Wendigo: +1 Speed; +20% Attack and Defense per 6 full hero levels.",
-        "tooltip": "Wendigo / Feral Wendigo: +1 Speed; +20% Attack and Defense per 6 full hero levels."
-      }
-    }
-  }
+	"ruins-town:rn_mogh" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Wendigo / Feral Wendigo: +1 Speed; +20% Attack and Defense per 6 full hero levels.",
+				"tooltip" : "Wendigo / Feral Wendigo: +1 Speed; +20% Attack and Defense per 6 full hero levels."
+			}
+		}
+	}
 }

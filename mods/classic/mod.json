@@ -1,83 +1,83 @@
 {
-  "name": "Classic 1.2.5",
-  "description": "Optional historical Classic edition (1.2.5). Replaces Modern. Mutually exclusive with Original and Variation.\n\nRuins town\nVersion 1.2.3 - 2020/11/27\n\nMod done with much affection, enjoy. I await your feedback.\n\n More info at http://heroescommunity.com/viewthread.php3?TID=44951",
-  "author": "Fiorin",
-  "contact": "https://fior.in",
-  "version": "1.2.5",
-  "modType": "Town",
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "chinese": {
-    "name": "遗迹 - Classic 1.2.5",
-    "translations": [
-      "translation/ruins/chinese.json"
-    ]
-  },
-  "german": {
-    "name": "Ruinen - Classic 1.2.5",
-    "description": "Optionale historische Edition. Ersetzt Modern; nicht mit Original oder Variation kombinierbar.",
-    "translations": [
-      "translation/ruins/german.json"
-    ]
-  },
-  "changelog": {
-    "1.2.5": [
-      "Chinese translation from https://www.h3wog.com/thread-77661-1-1.html"
-    ],
-    "1.2.4": [
-      "Update to vcmi-1.2"
-    ],
-    "1.2.3": [
-      "Lots od changes and fixes"
-    ],
-    "0.95": [
-      "Initial release"
-    ]
-  },
-  "factions": [
-    "config/legacyCollection/disable_factions.json",
-    "config/factions.json"
-  ],
-  "creatures": [
-    "config/legacyCollection/disable_creatures.json",
-    "config/creatures.json",
-    "config/legacyCollection/wiki.json"
-  ],
-  "heroClasses": [
-    "config/legacyCollection/disable_heroClasses.json",
-    "config/heroClasses.json"
-  ],
-  "heroes": [
-    "config/legacyCollection/disable_heroes.json",
-    "config/heroes.json"
-  ],
-  "spells": [
-    "config/legacyCollection/disable_spells.json",
-    "config/spells.json"
-  ],
-  "keepDisabled": true,
-  "conflicts": [
-    "ruins-town.legacy",
-    "ruins-town.hotahighlandsterrain",
-    "ruins-town.variation",
-    "ruins-town.hota",
-    "ruins-town.hotagamebalance",
-    "ruins-town.original",
-    "ruins-town.hotafirstaid"
-  ],
-  "skills": [
-    "config/legacyCollection/disable_skills.json"
-  ],
-  "objects": [
-    "config/dwellings.json"
-  ],
-  "polish": {
-    "translations": [
-      "translation/polish.json"
-    ]
-  },
-  "softDepends": [
-    "ruins-town.bonuses icons"
-  ]
+	"name" : "Classic 1.2.5",
+	"description" : "Optional historical Classic edition (1.2.5). Replaces Modern. Mutually exclusive with Original and Variation.\n\nRuins town\nVersion 1.2.3 - 2020/11/27\n\nMod done with much affection, enjoy. I await your feedback.\n\n More info at http://heroescommunity.com/viewthread.php3?TID=44951",
+	"author" : "Fiorin",
+	"contact" : "https://fior.in",
+	"version" : "1.2.5",
+	"modType" : "Town",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"chinese" : {
+		"name" : "遗迹 - Classic 1.2.5",
+		"translations" : [
+			"translation/ruins/chinese.json"
+		]
+	},
+	"german" : {
+		"name" : "Ruinen - Classic 1.2.5",
+		"description" : "Optionale historische Edition. Ersetzt Modern; nicht mit Original oder Variation kombinierbar.",
+		"translations" : [
+			"translation/ruins/german.json"
+		]
+	},
+	"changelog" : {
+		"1.2.5" : [
+			"Chinese translation from https://www.h3wog.com/thread-77661-1-1.html"
+		],
+		"1.2.4" : [
+			"Update to vcmi-1.2"
+		],
+		"1.2.3" : [
+			"Lots od changes and fixes"
+		],
+		"0.95" : [
+			"Initial release"
+		]
+	},
+	"factions" : [
+		"config/legacyCollection/disable_factions.json",
+		"config/factions.json"
+	],
+	"creatures" : [
+		"config/legacyCollection/disable_creatures.json",
+		"config/creatures.json",
+		"config/legacyCollection/wiki.json"
+	],
+	"heroClasses" : [
+		"config/legacyCollection/disable_heroClasses.json",
+		"config/heroClasses.json"
+	],
+	"heroes" : [
+		"config/legacyCollection/disable_heroes.json",
+		"config/heroes.json"
+	],
+	"spells" : [
+		"config/legacyCollection/disable_spells.json",
+		"config/spells.json"
+	],
+	"keepDisabled" : true,
+	"conflicts" : [
+		"ruins-town.legacy",
+		"ruins-town.hotahighlandsterrain",
+		"ruins-town.variation",
+		"ruins-town.hota",
+		"ruins-town.hotagamebalance",
+		"ruins-town.original",
+		"ruins-town.hotafirstaid"
+	],
+	"skills" : [
+		"config/legacyCollection/disable_skills.json"
+	],
+	"objects" : [
+		"config/dwellings.json"
+	],
+	"polish" : {
+		"translations" : [
+			"translation/polish.json"
+		]
+	},
+	"softDepends" : [
+		"ruins-town.bonuses icons"
+	]
 }

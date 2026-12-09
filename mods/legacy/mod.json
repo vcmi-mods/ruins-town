@@ -1,59 +1,59 @@
 {
-  "name": "Legacy view",
-  "description": "This mod restores legacy design of town and related objects.",
-  "author": "Fiorin, Stefan Ciobanu, Orc Hunter",
-  "contact": "https://fior.in",
-  "version": "1.0.2",
-  "modType": "Interface",
-  "keepDisabled": true,
-  "chinese": {
-    "name": "旧版外观",
-    "description": "此模组将使遗迹城市和其中建筑物恢复旧版外观。",
-    "translations": [
-      "translation/chinese.json"
-    ]
-  },
-  "czech": {
-    "name": "Původní vzhled",
-    "description": "Tato modifikace oboví původní vzhled města a dalších objektů",
-    "translations": [
-      "translation/czech.json"
-    ]
-  },
-  "polish": {
-    "name": "Poprzedni ekran miasta",
-    "description": "Ten submod zmienia istniejący ekran miasta na ten z poprzednich iteracji",
-    "translations": [
-      "translation/polish.json"
-    ]
-  },
-  "factions": [
-    "config/ruins/town/buildings.json",
-    "config/ruins/town/structures.json"
-  ],
-  "creatures": [
-    "config/ruins/creatures/tracker.json"
-  ],
-  "heroClasses": [
-    "config/ruins/classes/might.json",
-    "config/ruins/classes/magic.json"
-  ],
-  "objects": [
-    "config/ruins/dwellings.json"
-  ],
-  "french": {
-    "translations": [
-      "translation/french.json"
-    ]
-  },
-  "conflicts": [
-    "ruins-town.original",
-    "ruins-town.variation",
-    "ruins-town.classic"
-  ],
-  "softDepends": [
-    "ruins-town.original",
-    "ruins-town.variation",
-    "ruins-town.classic"
-  ]
+	"name" : "Legacy view",
+	"description" : "This mod restores legacy design of town and related objects.",
+	"author" : "Fiorin, Stefan Ciobanu, Orc Hunter",
+	"contact" : "https://fior.in",
+	"version" : "1.0.2",
+	"modType" : "Interface",
+	"keepDisabled" : true,
+	"chinese" : {
+		"name" : "旧版外观",
+		"description" : "此模组将使遗迹城市和其中建筑物恢复旧版外观。",
+		"translations" : [
+			"translation/chinese.json"
+		]
+	},
+	"czech" : {
+		"name" : "Původní vzhled",
+		"description" : "Tato modifikace oboví původní vzhled města a dalších objektů",
+		"translations" : [
+			"translation/czech.json"
+		]
+	},
+	"polish" : {
+		"name" : "Poprzedni ekran miasta",
+		"description" : "Ten submod zmienia istniejący ekran miasta na ten z poprzednich iteracji",
+		"translations" : [
+			"translation/polish.json"
+		]
+	},
+	"factions" : [
+		"config/ruins/town/buildings.json",
+		"config/ruins/town/structures.json"
+	],
+	"creatures" : [
+		"config/ruins/creatures/tracker.json"
+	],
+	"heroClasses" : [
+		"config/ruins/classes/might.json",
+		"config/ruins/classes/magic.json"
+	],
+	"objects" : [
+		"config/ruins/dwellings.json"
+	],
+	"french" : {
+		"translations" : [
+			"translation/french.json"
+		]
+	},
+	"conflicts" : [
+		"ruins-town.original",
+		"ruins-town.variation",
+		"ruins-town.classic"
+	],
+	"softDepends" : [
+		"ruins-town.original",
+		"ruins-town.variation",
+		"ruins-town.classic"
+	]
 }

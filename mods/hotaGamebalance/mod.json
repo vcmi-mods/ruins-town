@@ -1,67 +1,67 @@
 {
-  "name": "HotA Gamebalance connector",
-  "description": "Connects Ruins with Hota's Game Balance module",
-  "author": "Fiorin, Stefan Ciobanu, Karyoplasma",
-  "contact": "https://fior.in",
-  "version": "1.0",
-  "modType": "Compatibility",
-  "depends": [
-    "hota.gamebalance.heroes"
-  ],
-  "conflicts": [
-    "ruins-town-var",
-    "ruins-town.original",
-    "ruins-town.variation",
-    "ruins-town.classic"
-  ],
-  "compatibility": {
-    "min": "1.7.0"
-  },
-  "changelog": {
-    "1.0": [
-      "Initial release"
-    ]
-  },
-  "heroes": [
-    "config/ruins/heroes/gobni.json",
-    "config/ruins/heroes/herian.json",
-    "config/ruins/heroes/hughes.json",
-    "config/ruins/heroes/mogh.json",
-    "config/ruins/heroes/neit.json"
-  ],
-  "chinese": {
-    "translations": [
-      "translation/chinese.json"
-    ]
-  },
-  "czech": {
-    "translations": [
-      "translation/czech.json"
-    ]
-  },
-  "german": {
-    "translations": [
-      "translation/german.json"
-    ]
-  },
-  "polish": {
-    "translations": [
-      "translation/polish.json"
-    ]
-  },
-  "russian": {
-    "translations": [
-      "translation/russian.json"
-    ]
-  },
-  "french": {
-    "translations": [
-      "translation/french.json"
-    ]
-  },
-  "softDepends": [
-    "ruins-town.original",
-    "ruins-town.variation",
-    "ruins-town.classic"
-  ]
+	"name" : "HotA Gamebalance connector",
+	"description" : "Connects Ruins with Hota's Game Balance module",
+	"author" : "Fiorin, Stefan Ciobanu, Karyoplasma",
+	"contact" : "https://fior.in",
+	"version" : "1.0",
+	"modType" : "Compatibility",
+	"depends" : [
+		"hota.gamebalance.heroes"
+	],
+	"conflicts" : [
+		"ruins-town-var",
+		"ruins-town.original",
+		"ruins-town.variation",
+		"ruins-town.classic"
+	],
+	"compatibility" : {
+		"min" : "1.7.0"
+	},
+	"changelog" : {
+		"1.0" : [
+			"Initial release"
+		]
+	},
+	"heroes" : [
+		"config/ruins/heroes/gobni.json",
+		"config/ruins/heroes/herian.json",
+		"config/ruins/heroes/hughes.json",
+		"config/ruins/heroes/mogh.json",
+		"config/ruins/heroes/neit.json"
+	],
+	"chinese" : {
+		"translations" : [
+			"translation/chinese.json"
+		]
+	},
+	"czech" : {
+		"translations" : [
+			"translation/czech.json"
+		]
+	},
+	"german" : {
+		"translations" : [
+			"translation/german.json"
+		]
+	},
+	"polish" : {
+		"translations" : [
+			"translation/polish.json"
+		]
+	},
+	"russian" : {
+		"translations" : [
+			"translation/russian.json"
+		]
+	},
+	"french" : {
+		"translations" : [
+			"translation/french.json"
+		]
+	},
+	"softDepends" : [
+		"ruins-town.original",
+		"ruins-town.variation",
+		"ruins-town.classic"
+	]
 }

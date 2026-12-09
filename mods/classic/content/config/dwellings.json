@@ -1,209 +1,209 @@
 {
-  "core:creatureGeneratorCommon": {
-    "types": {
-      "rn_creature_lvl1_dwelling#override": {
-        "name": "Pygmy Village",
-        "creatures": [
-          [
-            "rn_pygmy"
-          ]
-        ],
-        "templates": {
-          "default": {
-            "animation": "ruins/map/lvl1",
-            "mask": [
-              "VVV",
-              "VVV",
-              "VBA"
-            ]
-          }
-        },
-        "sounds": {
-          "ambient": [
-            "LOOPSWOR"
-          ],
-          "visit": [
-            "MILITARY"
-          ]
-        },
-        "compatibilityIdentifiers": [
-          "rn_pygmyVillage"
-        ]
-      },
-      "rn_creature_lvl2_dwelling#override": {
-        "name": "Tents",
-        "creatures": [
-          [
-            "rn_tracker"
-          ]
-        ],
-        "sounds": {
-          "ambient": [
-            "LOOPUNIC"
-          ],
-          "visit": [
-            "MILITARY"
-          ]
-        },
-        "templates": {
-          "default": {
-            "animation": "ruins/map/lvl2",
-            "mask": [
-              "VVV",
-              "VVV",
-              "VBA"
-            ]
-          }
-        },
-        "compatibilityIdentifiers": [
-          "rn_tent"
-        ]
-      },
-      "rn_creature_lvl3_dwelling#override": {
-        "name": "Cave Nest",
-        "creatures": [
-          [
-            "rn_cockatrice"
-          ]
-        ],
-        "sounds": {
-          "ambient": [
-            "LOOPGARD"
-          ],
-          "visit": [
-            "MILITARY"
-          ]
-        },
-        "templates": {
-          "default": {
-            "animation": "ruins/map/lvl3",
-            "mask": [
-              "VVV",
-              "VVV",
-              "VBA"
-            ]
-          }
-        },
-        "compatibilityIdentifiers": [
-          "rn_cave"
-        ]
-      },
-      "rn_creature_lvl4_dwelling#override": {
-        "name": "River Forest",
-        "creatures": [
-          [
-            "rn_riverSpirit"
-          ]
-        ],
-        "sounds": {
-          "ambient": [
-            "LOOPCAVE"
-          ],
-          "visit": [
-            "MILITARY"
-          ]
-        },
-        "templates": {
-          "default": {
-            "animation": "ruins/map/lvl4",
-            "mask": [
-              "VVV",
-              "VVV",
-              "VBA"
-            ]
-          }
-        },
-        "compatibilityIdentifiers": [
-          "rn_river"
-        ]
-      },
-      "rn_creature_lvl5_dwelling#override": {
-        "name": "Ancient Altar",
-        "creatures": [
-          [
-            "rn_witch"
-          ]
-        ],
-        "sounds": {
-          "ambient": [
-            "LOOPCAVE"
-          ],
-          "visit": [
-            "MILITARY"
-          ]
-        },
-        "templates": {
-          "default": {
-            "animation": "ruins/map/lvl5",
-            "mask": [
-              "VVV",
-              "VVV",
-              "VBA"
-            ]
-          }
-        },
-        "compatibilityIdentifiers": [
-          "rn_ancientAltar"
-        ]
-      },
-      "rn_creature_lvl6_dwelling#override": {
-        "name": "High Stones",
-        "creatures": [
-          [
-            "rn_peryton"
-          ]
-        ],
-        "sounds": {
-          "ambient": [
-            "LOOPGRIF"
-          ],
-          "visit": [
-            "MILITARY"
-          ]
-        },
-        "templates": {
-          "default": {
-            "animation": "ruins/map/lvl6",
-            "mask": [
-              "VVV",
-              "VVV",
-              "VBA"
-            ]
-          }
-        },
-        "compatibilityIdentifiers": [
-          "rn_highStones"
-        ]
-      },
-      "rn_creature_lvl7_dwelling#override": {
-        "name": "Stonehenge",
-        "creatures": [
-          [
-            "rn_walkingStones"
-          ]
-        ],
-        "sounds": {
-          "ambient": [
-            "LOOPGARD"
-          ],
-          "visit": [
-            "MILITARY"
-          ]
-        },
-        "templates": {
-          "default": {
-            "animation": "ruins/map/lvl7",
-            "mask": [
-              "VVV",
-              "VVV",
-              "VBA"
-            ]
-          }
-        },
-        "compatibilityIdentifiers": [
-          "rn_stonehenge"
-        ]
-      }
-    }
-  }
+	"core:creatureGeneratorCommon" : {
+		"types" : {
+			"rn_creature_lvl1_dwelling#override" : {
+				"name" : "Pygmy Village",
+				"creatures" : [
+					[
+						"rn_pygmy"
+					]
+				],
+				"templates" : {
+					"default" : {
+						"animation" : "ruins/map/lvl1",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				},
+				"sounds" : {
+					"ambient" : [
+						"LOOPSWOR"
+					],
+					"visit" : [
+						"MILITARY"
+					]
+				},
+				"compatibilityIdentifiers" : [
+					"rn_pygmyVillage"
+				]
+			},
+			"rn_creature_lvl2_dwelling#override" : {
+				"name" : "Tents",
+				"creatures" : [
+					[
+						"rn_tracker"
+					]
+				],
+				"sounds" : {
+					"ambient" : [
+						"LOOPUNIC"
+					],
+					"visit" : [
+						"MILITARY"
+					]
+				},
+				"templates" : {
+					"default" : {
+						"animation" : "ruins/map/lvl2",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				},
+				"compatibilityIdentifiers" : [
+					"rn_tent"
+				]
+			},
+			"rn_creature_lvl3_dwelling#override" : {
+				"name" : "Cave Nest",
+				"creatures" : [
+					[
+						"rn_cockatrice"
+					]
+				],
+				"sounds" : {
+					"ambient" : [
+						"LOOPGARD"
+					],
+					"visit" : [
+						"MILITARY"
+					]
+				},
+				"templates" : {
+					"default" : {
+						"animation" : "ruins/map/lvl3",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				},
+				"compatibilityIdentifiers" : [
+					"rn_cave"
+				]
+			},
+			"rn_creature_lvl4_dwelling#override" : {
+				"name" : "River Forest",
+				"creatures" : [
+					[
+						"rn_riverSpirit"
+					]
+				],
+				"sounds" : {
+					"ambient" : [
+						"LOOPCAVE"
+					],
+					"visit" : [
+						"MILITARY"
+					]
+				},
+				"templates" : {
+					"default" : {
+						"animation" : "ruins/map/lvl4",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				},
+				"compatibilityIdentifiers" : [
+					"rn_river"
+				]
+			},
+			"rn_creature_lvl5_dwelling#override" : {
+				"name" : "Ancient Altar",
+				"creatures" : [
+					[
+						"rn_witch"
+					]
+				],
+				"sounds" : {
+					"ambient" : [
+						"LOOPCAVE"
+					],
+					"visit" : [
+						"MILITARY"
+					]
+				},
+				"templates" : {
+					"default" : {
+						"animation" : "ruins/map/lvl5",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				},
+				"compatibilityIdentifiers" : [
+					"rn_ancientAltar"
+				]
+			},
+			"rn_creature_lvl6_dwelling#override" : {
+				"name" : "High Stones",
+				"creatures" : [
+					[
+						"rn_peryton"
+					]
+				],
+				"sounds" : {
+					"ambient" : [
+						"LOOPGRIF"
+					],
+					"visit" : [
+						"MILITARY"
+					]
+				},
+				"templates" : {
+					"default" : {
+						"animation" : "ruins/map/lvl6",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				},
+				"compatibilityIdentifiers" : [
+					"rn_highStones"
+				]
+			},
+			"rn_creature_lvl7_dwelling#override" : {
+				"name" : "Stonehenge",
+				"creatures" : [
+					[
+						"rn_walkingStones"
+					]
+				],
+				"sounds" : {
+					"ambient" : [
+						"LOOPGARD"
+					],
+					"visit" : [
+						"MILITARY"
+					]
+				},
+				"templates" : {
+					"default" : {
+						"animation" : "ruins/map/lvl7",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				},
+				"compatibilityIdentifiers" : [
+					"rn_stonehenge"
+				]
+			}
+		}
+	}
 }
