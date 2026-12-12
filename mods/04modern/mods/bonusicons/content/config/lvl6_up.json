@@ -1,0 +1,12 @@
+{
+	"ruins-town.04modern:rn_creature_lvl6_up" : {
+		"abilities" : {
+			"frenzy" : {
+				"icon" : "bonuses_ruins/frenzyattack.png"
+			},
+			"enemyDefenceReduction" : {
+				"icon" : "bonuses_ruins/e_rdef_wendigoupg.png"
+			}
+		}
+	}
+}

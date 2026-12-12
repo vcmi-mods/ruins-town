@@ -1,9 +1,0 @@
-{
-	"ruins-town:rn_creature_cm3_up" : {
-		"abilities" : {
-			"trapper" : {
-				"icon" : "bonuses_ruins/landmine2.png"
-			}
-		}
-	}
-}

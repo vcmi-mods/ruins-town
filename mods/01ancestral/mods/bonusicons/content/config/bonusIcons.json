@@ -1,0 +1,16 @@
+{
+	"ruins-town.01ancestral:rn092_hippogriff" : {
+		"abilities" : {
+			"magicMirror" : {
+				"icon" : "bonuses_ruins/bonusmagicmirror2.png"
+			}
+		}
+	},
+	"ruins-town.01ancestral:rn092_greatHippogriff" : {
+		"abilities" : {
+			"magicMirror" : {
+				"icon" : "bonuses_ruins/bonusmagicmirror2.png"
+			}
+		}
+	}
+}

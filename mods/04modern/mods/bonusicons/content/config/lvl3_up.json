@@ -1,0 +1,9 @@
+{
+	"ruins-town.04modern:rn_creature_lvl3_up" : {
+		"abilities" : {
+			"trapper" : {
+				"icon" : "bonuses_ruins/landmine2.png"
+			}
+		}
+	}
+}

@@ -1,0 +1,28 @@
+{
+	"hota.highlandsterrain:hermitsShack" : {
+		"types" : {
+			"hermitsShack" : {
+				"rewards" : {
+					"append" : {
+						"limiter" : {
+							"noneOf" : [
+								{
+									"secondary" : {
+										"ruins-town.04modern:evasion" : 3
+									}
+								}
+							],
+							"secondary" : {
+								"ruins-town.04modern:evasion" : 1
+							}
+						},
+						"secondary" : {
+							"ruins-town.04modern:evasion" : 1
+						},
+						"message" : "{Hermit's Shack}\n\nOn entering the shack you see nobody home, but the walls appear lined with pages from scholarly books. You copy some useful information from a sheet near the fireplace."
+					}
+				}
+			}
+		}
+	}
+}
