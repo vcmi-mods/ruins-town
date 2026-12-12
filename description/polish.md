@@ -1,6 +1,6 @@
 # Ruiny - wybór edycji
 
-Modern (2.0.37) jest wersją domyślną po włączeniu Ruin. Original (0.92.2), Classic (1.2.5) oraz Variation (1.0.1) to opcjonalne, wzajemnie wykluczające się submody historyczne. Włącz jeden z nich, aby zastąpić Modern, lub wyłącz wszystkie trzy, aby powrócić do Modern. Wybierz edycję przed rozpoczęciem nowej gry; nie przełączaj edycji w istniejącym zapisie. Legacy View to osobny wariant wyglądu Modern. Doświadczenie oddziałów jest opcjonalne dla Modern i Variation. Łączniki HotA wymagają odpowiednich modułów HotA.
+Cztery grywalne edycje Ruin: Ancestral Ruins (0.92.2), Stone Guardians (1.2.5), Wildlands (1.0.1) i Modern (2.0.37, domyślna). Włącz dokładnie jedną edycję. Legacy View to dodatek do Modern. Rozpocznij nową grę: zapisy sprzed reorganizacji nie są kompatybilne.
 
 ---
 

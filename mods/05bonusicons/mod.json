@@ -1,0 +1,16 @@
+{
+	"name": "Additional bonuses icons",
+	"description": "Additional icons for creatures abilities.",
+	"version": "1.0.0",
+	"author": "Kurek",
+	"contact": "",
+	"modType": "Graphical",
+	"czech": {
+		"name": "Ikony bonusů",
+		"description": "Ikony pro schopnosti jednotek."
+	},
+	"german": {
+		"name": "Zusätzliche Bonussymbole",
+		"description": "Fügt Bonussymbole für die Fähigkeiten der Kreaturen hinzu."
+	}
+}

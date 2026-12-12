@@ -1,0 +1,12 @@
+{
+	"ruins-town.03wildlands:rn_might" : {
+		"secondarySkills" : {
+			"hota.interference:interference" : 4
+		}
+	},
+	"ruins-town.03wildlands:rn_magic" : {
+		"secondarySkills" : {
+			"hota.interference:interference" : 7
+		}
+	}
+}

@@ -1,0 +1,9 @@
+{
+	"ruins-town.04modern:rn_creature_alternate" : {
+		"abilities" : {
+			"quick" : {
+				"icon" : "bonuses_ruins/enchantedairshield.png"
+			}
+		}
+	}
+}

@@ -1,0 +1,25 @@
+{
+	"name": "Modern – Additional bonuses icons connector",
+	"description": "Applies the existing bonus icons to Modern when Additional bonuses icons is enabled.",
+	"author": "Kurek",
+	"version": "1.0.0",
+	"modType": "Compatibility",
+	"depends": [
+		"ruins-town.04modern",
+		"ruins-town.05bonusicons"
+	],
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"creatures": [
+		"config/lvl2.json",
+		"config/lvl2_up.json",
+		"config/lvl3_up.json",
+		"config/lvl4_up.json",
+		"config/lvl6.json",
+		"config/lvl6_up.json",
+		"config/alternate_up.json",
+		"config/cm3_up.json",
+		"config/stackExperience.json"
+	]
+}

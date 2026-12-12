@@ -1,9 +1,0 @@
-{
-	"ruins-town:rn_creature_lvl6" : {
-		"abilities" : {
-			"enemyDefenceReduction" : {
-				"icon" : "bonuses_ruins/e_rdef_wendigo.png"
-			}
-		}
-	}
-}

@@ -1,0 +1,9 @@
+{
+	"ruins-town.04modern:rn_creature_lvl4_up" : {
+		"abilities" : {
+			"slow" : {
+				"icon" : "bonuses_ruins/kelpieupg0.png"
+			}
+		}
+	}
+}

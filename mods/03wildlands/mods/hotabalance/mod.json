@@ -1,0 +1,36 @@
+{
+	"name": "Wildlands – hotabalance",
+	"author": "Fiorin, Stefan Ciobanu, Валентин",
+	"version": "1.0",
+	"modType": "Compatibility",
+	"keepDisabled": true,
+	"depends": [
+		"hota.gamebalance.heroes"
+	],
+	"heroes": [
+		"config/heroes.json"
+	],
+	"german": {
+		"translations": [
+			"translation/german.json"
+		]
+	},
+	"chinese": {
+		"translations": [
+			"translation/chinese.json"
+		]
+	},
+	"polish": {
+		"translations": [
+			"translation/balancePolish.json"
+		]
+	},
+	"russian": {
+		"translations": [
+			"translation/russian.json"
+		]
+	},
+	"translations": [
+		"translation/balanceEnglish.json"
+	]
+}

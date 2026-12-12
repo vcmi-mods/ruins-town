@@ -1,6 +1,6 @@
 # Ruins - choose your edition
 
-Modern (2.0.37) is the default when you enable Ruins. Original (0.92.2), Classic (1.2.5) and Variation (1.0.1) are optional, mutually exclusive historical submods. Enable only one to replace Modern, or disable all three to return to Modern. Choose an edition before starting a new game; do not switch editions in an existing saved game. Legacy View is a separate Modern visual option. Stack Experience tables are built into Modern and Variation and take effect when the engine's Stack Experience module is active. Original and Classic have no dedicated tables. HotA connectors require their respective HotA modules.
+Four playable editions of Ruins: Ancestral Ruins (0.92.2), Stone Guardians (1.2.5), Wildlands (1.0.1) and Modern (2.0.37, default). Enable exactly one edition. Legacy View is a Modern add-on. Start a new game: pre-reorganization saves are not compatible.
 
 ---
 

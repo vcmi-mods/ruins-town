@@ -1,0 +1,72 @@
+{
+	"core:creatureGeneratorCommon": {
+		"types": {
+			"rn_creature_lvl1_dwelling": {
+				"kingdomOverviewImage": "ruins/map/flagports/lruinsdw1.def",
+				"templates": {
+					"default": {
+						"mask": [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				}
+			},
+			"rn_creature_lvl2_dwelling": {
+				"kingdomOverviewImage": "ruins/map/flagports/lruinsdw2.def"
+			},
+			"rn_creature_lvl3_dwelling": {
+				"kingdomOverviewImage": "ruins/map/flagports/lruinsdw3.def"
+			},
+			"rn_creature_lvl4_dwelling": {
+				"kingdomOverviewImage": "ruins/map/flagports/lruinsdw4.def",
+				"templates": {
+					"default": {
+						"mask": [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				}
+			},
+			"rn_creature_lvl5_dwelling": {
+				"kingdomOverviewImage": "ruins/map/flagports/lruinsdw5.def",
+				"templates": {
+					"default": {
+						"mask": [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				}
+			},
+			"rn_creature_lvl6_dwelling": {
+				"kingdomOverviewImage": "ruins/map/flagports/lruinsdw6.def",
+				"templates": {
+					"default": {
+						"mask": [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				}
+			},
+			"rn_creature_lvl7_dwelling": {
+				"kingdomOverviewImage": "ruins/map/flagports/lruinsdw7.def",
+				"templates": {
+					"default": {
+						"mask": [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				}
+			}
+		}
+	}
+}

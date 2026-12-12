@@ -5,7 +5,7 @@ local key = "ruinsJailRetreat"
 function Script:onBattleSetup(server, battle, unit, other)
     if unit:getSide() ~= ENUM.BattleSide.defender then return end
     local town = battle:getDefendedTown()
-    if not town or town:getFaction():getJsonKey() ~= "ruins-town:ruins" then return end
+    if not town or town:getFaction():getJsonKey() ~= "ruins-town.04modern:ruins" then return end
     -- Native retreat rules ignore negative permission bonuses without an enemy hero.
     if not town:getVisitingHero() and not town:getGarrisonHero() then return end
     local hasJail = false

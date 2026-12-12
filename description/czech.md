@@ -1,6 +1,6 @@
 # Ruiny - výběr edice
 
-Modern (2.0.37) je výchozí edice. Original (0.92.2), Classic (1.2.5) a Variation (1.0.1) jsou volitelné historické submody, které se vzájemně vylučují. Zapněte nejvýše jeden z nich, nebo všechny tři vypněte pro návrat k Modern. Edici vyberte před zahájením nové hry; neměňte ji u rozehrané hry. Legacy View je samostatná grafická volba pro Modern. Zkušenosti jednotek jsou volitelné v Modern a Variation. Konektory HotA vyžadují odpovídající moduly HotA.
+Čtyři hratelné edice Ruin: Ancestral Ruins (0.92.2), Stone Guardians (1.2.5), Wildlands (1.0.1) a Modern (2.0.37, výchozí). Zapněte právě jednu edici. Legacy View je doplněk pro Modern. Začněte novou hru; staré uložené hry nejsou kompatibilní.
 
 ---
 
