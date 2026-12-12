@@ -1,15 +1,15 @@
 {
-	"name": "01 - Ruin Ancestral",
-	"description": "Playable Ruins edition Ancestral Ruins (0.92.2). Enable exactly one edition.",
-	"author": "Fiorin",
-	"contact": "https://fior.in",
-	"version": "0.92.2",
-	"modType": "Town",
-	"compatibility": {
-		"min": "1.8.0"
+	"name" : "01 - Ruin Ancestral",
+	"description" : "Playable Ruins edition Ancestral Ruins (0.92.2). Enable exactly one edition.",
+	"author" : "Fiorin",
+	"contact" : "https://fior.in",
+	"version" : "0.92.2",
+	"modType" : "Town",
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"changelog": {
-		"0.92.2": [
+	"changelog" : {
+		"0.92.2" : [
 			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST, INDEPENDENT_MIN -> AT_MOST.",
 			"Migrated Fear to a 10% FEARFUL aura targeting living enemies.",
 			"Replaced non-evil alignment mixing with good and neutral ALIGNMENT_MIX bonuses.",
@@ -17,14 +17,14 @@
 			"Updated bonus propagators: PLAYER_PROPAGATOR -> PLAYER.",
 			"Updated creature limiters to named creature and includeUpgrades fields."
 		],
-		"0.92.1": [
+		"0.92.1" : [
 			"Update to vcmi-1.5 format"
 		],
-		"0.92.0": [
+		"0.92.0" : [
 			"Initial release"
 		]
 	},
-	"factions": [
+	"factions" : [
 		"config/ruins092/town/buildings.json",
 		"config/ruins092/town/faction.json",
 		"config/ruins092/town/siege.json",
@@ -32,7 +32,7 @@
 		"config/ruins092/town/structures.json",
 		"config/ruins092/town/puzzle.json"
 	],
-	"creatures": [
+	"creatures" : [
 		"config/ruins092/creatures/pygmy.json",
 		"config/ruins092/creatures/pygmyWarrior.json",
 		"config/ruins092/creatures/birdStalker.json",
@@ -52,12 +52,12 @@
 		"config/ruins092/creatures/livingRuin.json",
 		"config/legacyCollection/wiki.json"
 	],
-	"heroClasses": [
+	"heroClasses" : [
 		"config/ruins092/classes/guardian.json",
 		"config/ruins092/classes/runemaster.json",
 		"config/ruins092/classes/hermit.json"
 	],
-	"heroes": [
+	"heroes" : [
 		"config/ruins092/heroes/peryt.json",
 		"config/ruins092/heroes/ehecat.json",
 		"config/ruins092/heroes/wuor.json",
@@ -83,26 +83,26 @@
 		"config/ruins092/heroes/huldra.json",
 		"config/ruins092/heroes/olun.json"
 	],
-	"objects": [
+	"objects" : [
 		"config/ruins092/dwellings"
 	],
-	"spells": [
+	"spells" : [
 		"config/ruins092/spells/summonDendroids.json"
 	],
-	"keepDisabled": true,
-	"conflicts": [
+	"keepDisabled" : true,
+	"conflicts" : [
 		"ruins-town.02guardians",
 		"ruins-town.03wildlands",
 		"ruins-town.04modern"
 	],
-	"skills": [],
-	"polish": {
-		"translations": [
+	"skills" : [],
+	"polish" : {
+		"translations" : [
 			"translation/polish.json"
 		],
-		"name": "01 - Ruin Ancestral"
+		"name" : "01 - Ruin Ancestral"
 	},
-	"softDepends": [
+	"softDepends" : [
 		"ruins-town.05bonusicons"
 	]
 }

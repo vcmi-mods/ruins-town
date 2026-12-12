@@ -1,32 +1,32 @@
 {
-	"name": "Legacy view",
-	"description": "Brings the Wildlands visual style to Ruin Modern: town screen, building artwork, hero appearance and all seven adventure-map dwellings with matching entrance positions and kingdom-overview icons. Modern balance, recruitment, commanders, building rules and Stack Experience are unchanged. Not a separate edition.",
-	"author": "Fiorin, Stefan Ciobanu, Orc Hunter",
-	"contact": "https://fior.in",
-	"version": "1.0.2",
-	"modType": "Interface",
-	"keepDisabled": true,
-	"chinese": {
-		"name": "旧版外观",
-		"description": "此模组将使遗迹城市和其中建筑物恢复旧版外观。"
+	"name" : "Legacy view",
+	"description" : "Brings the Wildlands visual style to Ruin Modern: town screen, building artwork, hero appearance and all seven adventure-map dwellings with matching entrance positions and kingdom-overview icons. Modern balance, recruitment, commanders, building rules and Stack Experience are unchanged. Not a separate edition.",
+	"author" : "Fiorin, Stefan Ciobanu, Orc Hunter",
+	"contact" : "https://fior.in",
+	"version" : "1.0.2",
+	"modType" : "Interface",
+	"keepDisabled" : true,
+	"chinese" : {
+		"name" : "旧版外观",
+		"description" : "此模组将使遗迹城市和其中建筑物恢复旧版外观。"
 	},
-	"czech": {
-		"name": "Původní vzhled",
-		"description": "Tato modifikace oboví původní vzhled města a dalších objektů"
+	"czech" : {
+		"name" : "Původní vzhled",
+		"description" : "Tato modifikace oboví původní vzhled města a dalších objektů"
 	},
-	"polish": {
-		"name": "Poprzedni ekran miasta",
-		"description": "Ten submod zmienia istniejący ekran miasta na ten z poprzednich iteracji"
+	"polish" : {
+		"name" : "Poprzedni ekran miasta",
+		"description" : "Ten submod zmienia istniejący ekran miasta na ten z poprzednich iteracji"
 	},
-	"factions": [
+	"factions" : [
 		"config/ruins/town/buildings.json",
 		"config/ruins/town/structures.json"
 	],
-	"heroClasses": [
+	"heroClasses" : [
 		"config/ruins/classes/might.json",
 		"config/ruins/classes/magic.json"
 	],
-	"objects": [
+	"objects" : [
 		"config/ruins/dwellings.json"
 	]
 }

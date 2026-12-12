@@ -1,55 +1,55 @@
 {
-	"name": "03 - Ruin Wildlands",
-	"description": "Playable Ruins edition Wildlands (1.0.1). Enable exactly one edition.",
-	"author": "Fiorin, Stefan Ciobanu, Валентин",
-	"contact": "https://fior.in",
-	"version": "1.0.1",
-	"modType": "Town",
-	"conflicts": [
+	"name" : "03 - Ruin Wildlands",
+	"description" : "Playable Ruins edition Wildlands (1.0.1). Enable exactly one edition.",
+	"author" : "Fiorin, Stefan Ciobanu, Валентин",
+	"contact" : "https://fior.in",
+	"version" : "1.0.1",
+	"modType" : "Town",
+	"conflicts" : [
 		"ruins-town.01ancestral",
 		"ruins-town.02guardians",
 		"ruins-town.04modern"
 	],
-	"compatibility": {
-		"min": "1.8.0"
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"german": {
-		"name": "03 - Ruin Wildlands",
-		"description": "Optionale historische Edition mit früherer Stadtansicht. Ersetzt Modern; nicht mit Original oder Classic kombinierbar.",
-		"translations": [
+	"german" : {
+		"name" : "03 - Ruin Wildlands",
+		"description" : "Optionale historische Edition mit früherer Stadtansicht. Ersetzt Modern; nicht mit Original oder Classic kombinierbar.",
+		"translations" : [
 			"translation/ruins/german.json"
 		]
 	},
-	"chinese": {
-		"name": "03 - Ruin Wildlands",
-		"description": "遗迹有着浓厚的原始氛围，兵种主要来自凯尔特神话和阿尔冈昆传说。更多信息请访问http://heroescommunity.com/viewthread.php3?TID=44951进行反馈。 可选历史版本，启用后替代 Modern，不能与 Original 或 Classic 同时启用。",
-		"translations": [
+	"chinese" : {
+		"name" : "03 - Ruin Wildlands",
+		"description" : "遗迹有着浓厚的原始氛围，兵种主要来自凯尔特神话和阿尔冈昆传说。更多信息请访问http://heroescommunity.com/viewthread.php3?TID=44951进行反馈。 可选历史版本，启用后替代 Modern，不能与 Original 或 Classic 同时启用。",
+		"translations" : [
 			"translation/ruins/chinese.json"
 		]
 	},
-	"polish": {
-		"name": "03 - Ruin Wildlands",
-		"description": "Opcjonalna historyczna edycja z dawnym ekranem miasta i rosterem Wildlands. Zastępuje Modern; wyklucza Ancestral Ruins i Stone Guardians.",
-		"translations": [
+	"polish" : {
+		"name" : "03 - Ruin Wildlands",
+		"description" : "Opcjonalna historyczna edycja z dawnym ekranem miasta i rosterem Wildlands. Zastępuje Modern; wyklucza Ancestral Ruins i Stone Guardians.",
+		"translations" : [
 			"translation/ruins/polish.json"
 		]
 	},
-	"russian": {
-		"name": "03 - Ruin Wildlands",
-		"description": "Новый город Руины от Tok, в основе которого лежит кельтская мифология. Подробнее на http://heroescommunity.com/viewthread.php3?TID=44951 Дополнительная историческая редакция, заменяет Modern; несовместима с Ancestral Ruins и Stone Guardians.",
-		"translations": [
+	"russian" : {
+		"name" : "03 - Ruin Wildlands",
+		"description" : "Новый город Руины от Tok, в основе которого лежит кельтская мифология. Подробнее на http://heroescommunity.com/viewthread.php3?TID=44951 Дополнительная историческая редакция, заменяет Modern; несовместима с Ancestral Ruins и Stone Guardians.",
+		"translations" : [
 			"translation/ruins/russian.json"
 		]
 	},
-	"changelog": {
-		"1.0.1": [
+	"changelog" : {
+		"1.0.1" : [
 			"Update to vcmi-1.6 format"
 		],
-		"1.0.0": [
+		"1.0.0" : [
 			"Initial release"
 		]
 	},
-	"factions": [
+	"factions" : [
 		"config/ruins/town/faction.json",
 		"config/ruins/town/buildings.json",
 		"config/ruins/town/structures.json",
@@ -57,7 +57,7 @@
 		"config/ruins/town/spells.json",
 		"config/ruins/town/puzzle.json"
 	],
-	"creatures": [
+	"creatures" : [
 		"config/ruins/creatures/lvl1.json",
 		"config/ruins/creatures/lvl1_up.json",
 		"config/ruins/creatures/lvl2.json",
@@ -80,11 +80,11 @@
 		"config/ruins/creatures/wiki.json",
 		"config/stackExperience.json"
 	],
-	"heroClasses": [
+	"heroClasses" : [
 		"config/ruins/classes/might.json",
 		"config/ruins/classes/magic.json"
 	],
-	"heroes": [
+	"heroes" : [
 		"config/ruins/heroes/bellona.json",
 		"config/ruins/heroes/gobni.json",
 		"config/ruins/heroes/grimm.json",
@@ -102,21 +102,21 @@
 		"config/ruins/heroes/neit.json",
 		"config/ruins/heroes/woden.json"
 	],
-	"objects": [
+	"objects" : [
 		"config/ruins/dwellings.json"
 	],
-	"spells": [
+	"spells" : [
 		"config/spells/grapple/grapple.json",
 		"config/spells/wallcrasher/wallcrasher.json"
 	],
-	"skills": [
+	"skills" : [
 		"config/skills/evasion.json"
 	],
-	"keepDisabled": true,
-	"softDepends": [
+	"keepDisabled" : true,
+	"softDepends" : [
 		"ruins-town.05bonusicons"
 	],
-	"translations": [
+	"translations" : [
 		"translation/english.json"
 	]
 }

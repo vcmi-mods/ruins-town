@@ -9,5 +9,6 @@
 	"mod.03wildlands.description": "Optionale historische Edition mit früherer Stadtansicht. Ersetzt Modern; nicht mit Original oder Classic kombinierbar.",
 	"mod.description": "Vier spielbare Ruinen-Editionen: Ancestral Ruins (0.92.2), Stone Guardians (1.2.5), Wildlands (1.0.1) und Modern (2.0.37, Standard). Genau eine Edition aktivieren. Legacy View ist ein Modern-Zusatz. Ein neues Spiel ist erforderlich; alte Spielstände sind inkompatibel.",
 	"mod.01ancestral.name": "01 - Ruin Ancestral",
-	"mod.04modern.name": "04 - Ruin Modern"
+	"mod.04modern.name": "04 - Ruin Modern",
+	"mod.04modern.description": "Ruinen Stadt"
 }

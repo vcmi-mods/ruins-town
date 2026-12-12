@@ -1,9 +1,9 @@
 {
-	"ruins-town.04modern:rn_magic": {
-		"mapObject": {
-			"templates": {
-				"default": {
-					"animation": "ruins/classes/magic/adventureold.def"
+	"ruins-town.04modern:rn_magic" : {
+		"mapObject" : {
+			"templates" : {
+				"default" : {
+					"animation" : "ruins/classes/magic/adventureold.def"
 				}
 			}
 		}

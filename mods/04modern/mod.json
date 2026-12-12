@@ -1,44 +1,44 @@
 {
-	"name": "04 - Ruin Modern",
-	"author": "Fiorin, Stefan Ciobanu",
-	"contact": "https://fior.in http://heroescommunity.com/viewthread.php3?TID=44951",
-	"version": "2.0.38",
-	"modType": "Town",
-	"compatibility": {
-		"min": "1.8.0"
+	"name" : "04 - Ruin Modern",
+	"author" : "Fiorin, Stefan Ciobanu",
+	"contact" : "https://fior.in http://heroescommunity.com/viewthread.php3?TID=44951",
+	"version" : "2.0.38",
+	"modType" : "Town",
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"german": {
-		"name": "04 - Ruin Modern",
-		"description": "Ruinen Stadt",
-		"translations": [
+	"german" : {
+		"name" : "04 - Ruin Modern",
+		"description" : "Ruinen Stadt",
+		"translations" : [
 			"translation/german.json"
 		]
 	},
-	"chinese": {
-		"name": "04 - Ruin Modern",
-		"translations": [
+	"chinese" : {
+		"name" : "04 - Ruin Modern",
+		"translations" : [
 			"translation/chinese.json"
 		]
 	},
-	"polish": {
-		"name": "04 - Ruin Modern",
-		"translations": [
+	"polish" : {
+		"name" : "04 - Ruin Modern",
+		"translations" : [
 			"translation/polish.json"
 		]
 	},
-	"russian": {
-		"name": "04 - Ruin Modern",
-		"translations": [
+	"russian" : {
+		"name" : "04 - Ruin Modern",
+		"translations" : [
 			"translation/russian.json"
 		]
 	},
-	"czech": {
-		"name": "04 - Ruin Modern",
-		"translations": [
+	"czech" : {
+		"name" : "04 - Ruin Modern",
+		"translations" : [
 			"translation/czech.json"
 		]
 	},
-	"factions": [
+	"factions" : [
 		"config/ruins/town/faction.json",
 		"config/ruins/town/buildings.json",
 		"config/ruins/town/structures.json",
@@ -46,7 +46,7 @@
 		"config/ruins/town/spells.json",
 		"config/ruins/town/puzzle.json"
 	],
-	"creatures": [
+	"creatures" : [
 		"config/ruins/creatures/lvl1.json",
 		"config/ruins/creatures/lvl1_up.json",
 		"config/ruins/creatures/lvl2.json",
@@ -68,11 +68,11 @@
 		"config/ruins/creatures/wiki.json",
 		"config/stackExperience.json"
 	],
-	"heroClasses": [
+	"heroClasses" : [
 		"config/ruins/classes/might.json",
 		"config/ruins/classes/magic.json"
 	],
-	"heroes": [
+	"heroes" : [
 		"config/ruins/heroes/bellona.json",
 		"config/ruins/heroes/gobni.json",
 		"config/ruins/heroes/grimm.json",
@@ -90,30 +90,30 @@
 		"config/ruins/heroes/neit.json",
 		"config/ruins/heroes/woden.json"
 	],
-	"objects": [
+	"objects" : [
 		"config/ruins/dwellings.json"
 	],
-	"spells": [
+	"spells" : [
 		"config/spells/grapple/grapple.json",
 		"config/spells/wallcrasher/wallcrasher.json"
 	],
-	"skills": [
+	"skills" : [
 		"config/skills/evasion.json"
 	],
-	"french": {
-		"translations": [
+	"french" : {
+		"translations" : [
 			"translation/french.json"
 		],
-		"name": "04 - Ruin Modern"
+		"name" : "04 - Ruin Modern"
 	},
-	"description": "Latest audited Ruins edition (2.0.37 baseline). Enabled by default; enable exactly one edition.",
-	"keepDisabled": false,
-	"conflicts": [
+	"description" : "Latest audited Ruins edition (2.0.37 baseline). Enabled by default; enable exactly one edition.",
+	"keepDisabled" : false,
+	"conflicts" : [
 		"ruins-town.01ancestral",
 		"ruins-town.02guardians",
 		"ruins-town.03wildlands"
 	],
-	"translations": [
+	"translations" : [
 		"translation/english.json"
 	]
 }
