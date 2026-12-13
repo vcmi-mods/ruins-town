@@ -112,8 +112,5 @@
 		"ruins-town.01ancestral",
 		"ruins-town.02guardians",
 		"ruins-town.03wildlands"
-	],
-	"translations" : [
-		"translation/english.json"
 	]
 }
